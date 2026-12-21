@@ -1,0 +1,52 @@
+// Nội dung trang pháp lý (T23, AC-24, AC-29, AC-30). Bản nháp, cần anh/chị đọc lại trước khi ra mắt.
+type Doc = { title: string; body: string[] };
+export const LEGAL: Record<'about' | 'privacy' | 'disclaimer' | 'affiliate', { en: Doc; vi: Doc }> = {
+  about: {
+    en: { title: 'About Gym A4', body: [
+      'Gym A4 is a free web app with workouts you can do anywhere: at home, at the office, in the park or at the gym.',
+      'There are no accounts and no login. Settings and your workout log stay on your own device.',
+      'Articles are drafted with the help of AI and reviewed by people before publishing. Translations into other languages are machine-made at first and marked as such until a native speaker reviews them.',
+      '## Contact', 'Found a mistake or a bad translation? Open an issue at github.com/cva4com/gym.' ] },
+    vi: { title: 'Giới thiệu Gym A4', body: [
+      'Gym A4 là web app miễn phí hướng dẫn tập luyện ở mọi nơi: ở nhà, văn phòng, công viên hay phòng gym.',
+      'Không có tài khoản, không cần đăng nhập. Cài đặt và nhật ký tập chỉ lưu trên máy của bạn.',
+      'Bài viết được soạn với sự hỗ trợ của AI và được người duyệt trước khi đăng. Bản dịch sang ngôn ngữ khác ban đầu là dịch máy và được ghi rõ cho đến khi người bản xứ duyệt.',
+      '## Liên hệ', 'Thấy nội dung sai hoặc bản dịch chưa tốt? Hãy tạo issue tại github.com/cva4com/gym.' ] },
+  },
+  privacy: {
+    en: { title: 'Privacy policy', body: [
+      'Gym A4 has no login and does not collect your name, email or other personal information.',
+      '## Data on your device', 'Your theme, language, illustration choice and workout log are stored in your browser (localStorage / IndexedDB). You can delete them at any time by clearing site data.',
+      '## Camera', 'The rep counter uses your camera only after you allow it. Video frames are processed entirely on your device and are never uploaded or recorded.',
+      '## Statistics', 'We may count page views with a privacy-friendly, cookie-free analytics service. No tracking cookies are used.',
+      '## Third parties', 'Videos are embedded from YouTube (privacy-enhanced mode) and only load when you tap play. Shop links lead to third-party stores with their own privacy policies.' ] },
+    vi: { title: 'Chính sách quyền riêng tư', body: [
+      'Gym A4 không có đăng nhập và không thu thập tên, email hay thông tin cá nhân của bạn.',
+      '## Dữ liệu trên máy của bạn', 'Theme, ngôn ngữ, lựa chọn hình minh họa và nhật ký tập được lưu trong trình duyệt (localStorage / IndexedDB). Bạn có thể xóa bất cứ lúc nào bằng cách xóa dữ liệu trang web.',
+      '## Camera', 'Chức năng đếm rep chỉ dùng camera sau khi bạn cho phép. Hình ảnh được xử lý hoàn toàn trên máy, không bao giờ được tải lên hay ghi lại.',
+      '## Thống kê', 'Chúng tôi có thể đếm lượt xem bằng dịch vụ thống kê không dùng cookie. Không dùng cookie theo dõi.',
+      '## Bên thứ ba', 'Video được nhúng từ YouTube (chế độ bảo vệ quyền riêng tư) và chỉ tải khi bạn bấm phát. Link mua sắm dẫn tới cửa hàng bên thứ ba có chính sách riêng.' ] },
+  },
+  disclaimer: {
+    en: { title: 'Medical disclaimer', body: [
+      'The content on Gym A4 is for general information and education only. It is not medical advice and does not replace advice from a doctor or qualified professional.',
+      'Talk to a health professional before starting a new exercise program, especially if you are pregnant, have a heart condition, high blood pressure, joint problems or are recovering from an injury.',
+      'Stop exercising immediately if you feel pain, dizziness, chest pain or shortness of breath.',
+      'The camera rep counter and calculators give estimates only.' ] },
+    vi: { title: 'Miễn trừ trách nhiệm y tế', body: [
+      'Nội dung trên Gym A4 chỉ nhằm cung cấp thông tin chung và giáo dục. Đây không phải lời khuyên y tế và không thay thế ý kiến của bác sĩ hay chuyên gia.',
+      'Hãy hỏi ý kiến chuyên gia y tế trước khi bắt đầu chương trình tập mới, đặc biệt khi bạn đang mang thai, có bệnh tim mạch, huyết áp cao, bệnh xương khớp hoặc đang hồi phục chấn thương.',
+      'Dừng tập ngay nếu thấy đau, chóng mặt, đau ngực hoặc khó thở.',
+      'Chức năng đếm rep bằng camera và các công cụ tính chỉ cho kết quả ước tính.' ] },
+  },
+  affiliate: {
+    en: { title: 'Affiliate disclosure', body: [
+      'Some links in the Gym A4 shop are affiliate links. If you buy through them, Gym A4 may earn a small commission at no extra cost to you.',
+      'Affiliate links are labelled and marked rel="sponsored". Commissions help keep Gym A4 free and ad-free.',
+      'Prices shown are for reference and may change on the store’s website.' ] },
+    vi: { title: 'Công bố affiliate', body: [
+      'Một số link trong Cửa hàng Gym A4 là link affiliate. Khi bạn mua qua các link này, Gym A4 có thể nhận hoa hồng nhỏ, giá của bạn không đổi.',
+      'Link affiliate được ghi nhãn rõ và gắn rel="sponsored". Hoa hồng giúp Gym A4 luôn miễn phí và không quảng cáo.',
+      'Giá hiển thị chỉ để tham khảo và có thể thay đổi trên trang của cửa hàng.' ] },
+  },
+};

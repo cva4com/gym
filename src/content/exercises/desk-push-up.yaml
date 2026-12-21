@@ -1,0 +1,36 @@
+places: [office, home]
+equipment: [bench]
+primary: [chest]
+secondary: [shoulders, triceps]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 10", intermediate: "3 × 20" }
+camera: false
+order: 11
+i18n:
+  en:
+    title: Desk incline push-up
+    summary: An office-friendly push-up using the edge of a sturdy desk. No sweat, no change of clothes.
+    steps:
+      - Place your hands on the edge of a stable desk, shoulder-width apart.
+      - Step back until your body is straight and leaning at an angle.
+      - Lower your chest toward the desk edge.
+      - Push back to the start.
+    mistakes:
+      - Using a desk that can slide or tip
+      - Letting the hips drop
+    easier: Use a wall instead of a desk
+    harder: Regular push-up on the floor
+  vi:
+    title: Hít đất nghiêng trên bàn
+    summary: Bài hít đất cho dân văn phòng, dùng mép bàn chắc chắn. Không ra mồ hôi, không cần thay đồ.
+    steps:
+      - Đặt hai tay lên mép bàn chắc chắn, rộng bằng vai.
+      - Lùi chân ra sau đến khi người thẳng và nghiêng.
+      - Hạ ngực về phía mép bàn.
+      - Đẩy người trở về vị trí ban đầu.
+    mistakes:
+      - Dùng bàn dễ trượt hoặc dễ đổ
+      - Để võng hông
+    easier: Chống tay vào tường thay vì bàn
+    harder: Hít đất thường trên sàn

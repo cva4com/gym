@@ -1,0 +1,18 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { t, ENABLED_LOCALES } from '../../../i18n/ui';
+import { LEGAL } from '../../../lib/legal';
+export function getStaticPaths() {
+  return ENABLED_LOCALES.flatMap((l) => Object.keys(LEGAL).map((p) => ({ params: { lang: l.code, page: p } })));
+}
+const { lang, page } = Astro.params as { lang: string; page: keyof typeof LEGAL };
+const doc = LEGAL[page][lang as 'en' | 'vi'] ?? LEGAL[page].en;
+---
+<Base lang={lang} section="more" title={doc.title}>
+  <article class="wrap prose">
+    <h1>{doc.title}</h1>
+    <p class="muted small">{t(lang, 'legal.updated')}: 2026-12-21</p>
+    {doc.body.map((p) => (p.startsWith('## ') ? <h2>{p.slice(3)}</h2> : <p>{p}</p>))}
+  </article>
+</Base>
+<style>.prose{max-width:760px;padding-top:28px;padding-bottom:24px}.prose h2{margin-top:22px}</style>

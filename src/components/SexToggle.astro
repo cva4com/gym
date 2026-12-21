@@ -1,0 +1,8 @@
+---
+import { t } from '../i18n/ui';
+const { lang } = Astro.props as { lang: string };
+---
+<div class="seg" role="group" aria-label={t(lang, 'ex.figure')}>
+  <button type="button" data-sex-btn="m" aria-pressed="true">{t(lang, 'ex.male')}</button>
+  <button type="button" data-sex-btn="f" aria-pressed="false">{t(lang, 'ex.female')}</button>
+</div>

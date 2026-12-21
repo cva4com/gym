@@ -1,0 +1,21 @@
+---
+import { t, ENABLED_LOCALES } from '../i18n/ui';
+import { href, swapLang } from '../lib/url';
+import { NAV } from '../lib/nav';
+const { lang, section } = Astro.props as { lang: string; section: string };
+const path = Astro.url.pathname;
+---
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href={href(lang)} aria-label="Gym A4">Gym <b>A4</b></a>
+    <nav class="main" aria-label="Menu">
+      {NAV.map((n) => <a href={href(lang, n.path)} aria-current={section === n.section ? 'page' : undefined}>{t(lang, n.key)}</a>)}
+    </nav>
+    <div class="tools-bar">
+      <select class="pill" data-lang-picker aria-label={t(lang, 'ui.language')}>
+        {ENABLED_LOCALES.map((l) => <option value={l.code} data-href={swapLang(path, l.code)} selected={l.code === lang}>🌐 {l.name}</option>)}
+      </select>
+      <button class="iconbtn" type="button" data-theme-toggle aria-label={t(lang, 'ui.theme')} title={t(lang, 'ui.theme')}>☾</button>
+    </div>
+  </div>
+</header>

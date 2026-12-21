@@ -1,0 +1,132 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { t, langPaths } from '../../../i18n/ui';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+const asian = ['vi', 'zh-hans', 'zh-hant', 'ja', 'ko', 'hi', 'th', 'id', 'ms'].includes(lang);
+const L = (k: string) => t(lang, k as any);
+const i18n = { under: L('t.bmi.under'), normal: L('t.bmi.normal'), over: L('t.bmi.over'), obese: L('t.bmi.obese'),
+  work: L('t.phaseWork'), rest: L('t.phaseRest'), ready: L('t.phaseReady'), done: L('t.phaseDone'), round: L('t.round'),
+  start: L('t.startTimer'), pause: L('t.pause'), bmr: L('t.tdee.bmr'), tdee: L('t.tdee.tdee'), cut: L('t.tdee.cut'), bulk: L('t.tdee.bulk'), est: L('t.1rm.est') };
+---
+<Base lang={lang} section="tools" title={L('tools.title')}>
+  <div class="wrap" style="padding-top:24px">
+    <h1>{L('tools.title')}</h1>
+    <p class="muted">{L('tools.lead')}</p>
+    <nav class="jump">
+      <a class="pill" href="#hiit">⏱ {L('tools.hiit')}</a><a class="pill" href="#bmi">⚖ {L('tools.bmi')}</a>
+      <a class="pill" href="#tdee">🔥 {L('tools.tdee')}</a><a class="pill" href="#orm">🏋 {L('tools.1rm')}</a>
+    </nav>
+    <div class="grid cols2" style="margin:18px 0 32px" data-i18n={JSON.stringify(i18n)} data-asian={String(asian)} id="tools">
+      <section class="card tool" id="hiit">
+        <h2>⏱ {L('tools.hiit')}</h2><p class="muted small">{L('tools.hiit.d')}</p>
+        <div class="row3">
+          <label class="field">{L('t.work')}<input id="hw" type="number" min="5" value="20" inputmode="numeric" /></label>
+          <label class="field">{L('t.rest')}<input id="hr" type="number" min="0" value="10" inputmode="numeric" /></label>
+          <label class="field">{L('t.rounds')}<input id="hn" type="number" min="1" value="8" inputmode="numeric" /></label>
+        </div>
+        <div class="timer" id="tbox" data-phase="ready"><div id="tphase">{L('t.phaseReady')}</div><div id="ttime">00:20</div><div id="tround" class="small"></div></div>
+        <div style="display:flex;gap:8px"><button class="btn primary" id="tstart" type="button">{L('t.startTimer')}</button><button class="btn ghost" id="treset" type="button">{L('t.reset')}</button></div>
+      </section>
+
+      <section class="card tool" id="bmi">
+        <h2>⚖ {L('tools.bmi')}</h2><p class="muted small">{L('tools.bmi.d')}</p>
+        <form id="fbmi" class="row3">
+          <label class="field">{L('t.weight')}<input name="kg" type="number" step="0.1" min="20" value="70" required /></label>
+          <label class="field">{L('t.height')}<input name="cm" type="number" min="100" value="170" required /></label>
+          <button class="btn primary" style="align-self:end">{L('t.calc')}</button>
+        </form>
+        <output id="obmi" class="out" aria-live="polite"></output>
+        {asian && <p class="muted small">{L('t.bmi.note')}</p>}
+      </section>
+
+      <section class="card tool" id="tdee">
+        <h2>🔥 {L('tools.tdee')}</h2><p class="muted small">{L('tools.tdee.d')}</p>
+        <form id="ftdee" class="row3">
+          <label class="field">{L('t.sex')}<select name="sex"><option value="m">{L('t.male')}</option><option value="f">{L('t.female')}</option></select></label>
+          <label class="field">{L('t.age')}<input name="age" type="number" min="12" max="100" value="30" required /></label>
+          <label class="field">{L('t.weight')}<input name="kg" type="number" step="0.1" value="65" required /></label>
+          <label class="field">{L('t.height')}<input name="cm" type="number" value="168" required /></label>
+          <label class="field" >{L('t.activity')}<select name="act">{[1, 2, 3, 4, 5].map((i) => <option value={i - 1} selected={i === 2}>{L(`t.act${i}`)}</option>)}</select></label>
+          <button class="btn primary">{L('t.calc')}</button>
+        </form>
+        <output id="otdee" class="out" aria-live="polite"></output>
+      </section>
+
+      <section class="card tool" id="orm">
+        <h2>🏋 {L('tools.1rm')}</h2><p class="muted small">{L('tools.1rm.d')}</p>
+        <form id="form" class="row3">
+          <label class="field">{L('t.lifted')}<input name="w" type="number" step="0.5" value="40" required /></label>
+          <label class="field">{L('t.reps')}<input name="r" type="number" min="1" max="20" value="8" required /></label>
+          <button class="btn primary" style="align-self:end">{L('t.calc')}</button>
+        </form>
+        <output id="oorm" class="out" aria-live="polite"></output>
+      </section>
+    </div>
+  </div>
+</Base>
+<script>
+  import { bmi, bmiClass, bmr, ACTIVITY, oneRm } from '../../../lib/calc';
+  const root = document.getElementById('tools')!;
+  const T = JSON.parse(root.dataset.i18n!);
+  const asian = root.dataset.asian === 'true';
+  const num = (f: HTMLFormElement, n: string) => Number((f.elements.namedItem(n) as HTMLInputElement).value);
+  const fmt = (n: number, d = 0) => n.toLocaleString(document.documentElement.lang, { maximumFractionDigits: d, minimumFractionDigits: d });
+
+  const fb = document.getElementById('fbmi') as HTMLFormElement;
+  fb.addEventListener('submit', (e) => { e.preventDefault(); const v = bmi(num(fb, 'kg'), num(fb, 'cm'));
+    document.getElementById('obmi')!.innerHTML = `<b>${fmt(v, 1)}</b> · ${T[bmiClass(v, asian)]}`; });
+  const ft = document.getElementById('ftdee') as HTMLFormElement;
+  ft.addEventListener('submit', (e) => { e.preventDefault();
+    const b = bmr((ft.elements.namedItem('sex') as HTMLSelectElement).value as 'm' | 'f', num(ft, 'kg'), num(ft, 'cm'), num(ft, 'age'));
+    const td = b * ACTIVITY[num(ft, 'act')];
+    document.getElementById('otdee')!.innerHTML = `${T.bmr}: <b>${fmt(b)}</b> kcal<br>${T.tdee}: <b>${fmt(td)}</b> kcal<br>${T.cut}: ${fmt(td - 500)} kcal · ${T.bulk}: ${fmt(td + 300)} kcal`; });
+  const fo = document.getElementById('form') as HTMLFormElement;
+  fo.addEventListener('submit', (e) => { e.preventDefault(); const r = oneRm(num(fo, 'w'), num(fo, 'r'));
+    const pct = [90, 80, 70, 60].map((p) => `${p}%: ${fmt(r * p / 100, 1)} kg`).join(' · ');
+    document.getElementById('oorm')!.innerHTML = `${T.est}: <b>${fmt(r, 1)} kg</b><br><span class="small">${pct}</span>`; });
+  [fb, ft, fo].forEach((f) => f.requestSubmit());
+
+  // HIIT timer
+  const $ = (id: string) => document.getElementById(id)!;
+  const val = (id: string) => Math.max(0, Number(($(id) as HTMLInputElement).value) || 0);
+  let timer: number | undefined, phase: 'ready' | 'work' | 'rest' | 'done' = 'ready', left = 0, round = 1, running = false;
+  let actx: AudioContext | undefined;
+  function beep(f = 880, ms = 160) { try { actx ??= new AudioContext(); const o = actx.createOscillator(), g = actx.createGain(); o.frequency.value = f; o.connect(g); g.connect(actx.destination); g.gain.value = .15; o.start(); o.stop(actx.currentTime + ms / 1000); } catch {} }
+  const mmss = (s: number) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+  function render() {
+    $('tbox').dataset.phase = phase; $('tphase').textContent = T[phase]; $('ttime').textContent = mmss(left);
+    $('tround').textContent = phase === 'ready' || phase === 'done' ? '' : T.round.replace('{a}', round).replace('{b}', val('hn'));
+    $('tstart').textContent = running ? T.pause : T.start;
+  }
+  function tick() {
+    left--;
+    if (left <= 3 && left > 0) beep(660, 90);
+    if (left > 0) return render();
+    if (phase === 'ready') { phase = 'work'; left = val('hw'); beep(990, 300); }
+    else if (phase === 'work') { if (round >= val('hn')) { phase = 'done'; stop(); beep(990, 600); } else if (val('hr') > 0) { phase = 'rest'; left = val('hr'); beep(440, 300); } else { round++; left = val('hw'); beep(990, 300); } }
+    else if (phase === 'rest') { round++; phase = 'work'; left = val('hw'); beep(990, 300); }
+    render();
+  }
+  function stop() { running = false; clearInterval(timer); render(); }
+  function reset() { stop(); phase = 'ready'; round = 1; left = val('hw'); render(); }
+  $('tstart').addEventListener('click', () => {
+    if (running) return stop();
+    if (phase === 'done') reset();
+    if (phase === 'ready' && left === val('hw')) left = 3;
+    running = true; timer = window.setInterval(tick, 1000); render();
+  });
+  $('treset').addEventListener('click', reset);
+  ['hw', 'hr', 'hn'].forEach((id) => $(id).addEventListener('change', () => { if (!running) reset(); }));
+  reset();
+</script>
+<style>
+  .jump{display:flex;gap:8px;flex-wrap:wrap}
+  .tool{padding:18px;scroll-margin-top:80px}
+  .row3{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:10px 0;align-items:end}
+  .out{display:block;background:var(--surface2);border-radius:12px;padding:12px 14px;font-size:15px;min-height:46px}
+  .timer{text-align:center;border-radius:16px;padding:18px;margin:10px 0;background:var(--surface2)}
+  .timer[data-phase=work]{background:var(--brand);color:var(--brand-ink)}.timer[data-phase=rest]{background:var(--accent);color:#fff}
+  #tphase{font-weight:700;letter-spacing:1px}#ttime{font-size:64px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+  @media (max-width:760px){:global(#tools){grid-template-columns:1fr}.row3{grid-template-columns:1fr 1fr}}
+</style>

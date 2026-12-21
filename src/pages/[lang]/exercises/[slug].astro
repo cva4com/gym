@@ -1,0 +1,103 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Figure from '../../../components/Figure.astro';
+import SexToggle from '../../../components/SexToggle.astro';
+import ExerciseCard from '../../../components/ExerciseCard.astro';
+import { t, ENABLED_LOCALES } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { allExercises, exText } from '../../../lib/exercises';
+export async function getStaticPaths() {
+  const exs = await allExercises();
+  return ENABLED_LOCALES.flatMap((l) => exs.map((ex) => ({ params: { lang: l.code, slug: ex.id }, props: { ex } })));
+}
+const { lang } = Astro.params as { lang: string };
+const { ex } = Astro.props;
+const d = ex.data;
+const tx = exText(ex, lang);
+const mname = (m: string) => t(lang, `m.${m}` as any);
+const related = (await allExercises()).filter((e) => e.id !== ex.id && e.data.primary.some((p) => d.primary.includes(p))).slice(0, 3);
+const showMt = tx.fallback || tx.translation === 'machine';
+---
+<Base lang={lang} section="exercises" title={tx.title} description={tx.summary}>
+  <div class="wrap" style="padding-top:18px">
+    <a class="muted small" href={href(lang, 'exercises')}>{t(lang, 'ui.back')} · {t(lang, 'lib.title')}</a>
+    <div class="det">
+      <div>
+        <div class="stage">
+          <span class="lbl">{t(lang, 'ex.front')} · {t(lang, 'ex.backView')}</span>
+          <div class="figs"><Figure views={['front', 'back']} primary={d.primary} secondary={d.secondary} label={tx.title} slug={ex.id} override={d.illustration} /></div>
+          <div class="ctl"><SexToggle lang={lang} /></div>
+        </div>
+        <div class="legend"><span><i style="background:#ee5b33"></i>{t(lang, 'ex.legendPrimary')}</span><span><i style="background:#f7ae88"></i>{t(lang, 'ex.legendSecondary')}</span></div>
+
+        {d.youtube ? (
+          <button class="video" type="button" data-yt={d.youtube} aria-label={t(lang, 'ex.playVideo')}><span class="play">▶</span><small>{t(lang, 'ex.video')}</small></button>
+        ) : null}
+
+        <h2 style="margin-top:20px">{t(lang, 'ex.how')}</h2>
+        <ol class="steps">{tx.steps.map((s) => <li>{s}</li>)}</ol>
+        {tx.mistakes.length > 0 && (<><h2>{t(lang, 'ex.mistakes')}</h2><ul>{tx.mistakes.map((m) => <li>{m}</li>)}</ul></>)}
+      </div>
+      <div>
+        {d.primary.map((m) => <span class="tag">{mname(m)}</span>)}
+        <span class="tag acc">{t(lang, `lvl.${d.level}` as any)}</span>
+        <span class="tag">{d.places.map((p) => t(lang, `place.${p}` as any)).join(' · ')}</span>
+        <h1>{tx.title}</h1>
+        {showMt && <p><span class="mt">{t(lang, 'mt.notice')}</span></p>}
+        <p class="muted">{tx.summary}</p>
+
+        {d.camera && (
+          <div class="card box">
+            <div class="cam">
+              <div><b>{t(lang, 'ex.cameraTitle')}</b><div class="muted small">{t(lang, 'ex.cameraHint')}</div></div>
+              <a class="btn primary" href={href(lang, `counter`) + `?ex=${ex.id}`}>{t(lang, 'ex.start')}</a>
+            </div>
+          </div>
+        )}
+
+        <dl class="facts">
+          <div><dt>{t(lang, 'ex.primary')}</dt><dd>{d.primary.map(mname).join(', ')}</dd></div>
+          {d.secondary.length > 0 && <div><dt>{t(lang, 'ex.secondary')}</dt><dd>{d.secondary.map(mname).join(', ')}</dd></div>}
+          <div><dt>{t(lang, 'ex.equipment')}</dt><dd>{d.equipment.map((e) => t(lang, `eq.${e}` as any)).join(', ')}</dd></div>
+          <div><dt>{t(lang, 'ex.sets')}</dt><dd>{t(lang, 'lvl.beginner')}: {d.sets.beginner} · {t(lang, 'lvl.intermediate')}: {d.sets.intermediate}</dd></div>
+        </dl>
+
+        {(tx.easier || tx.harder) && (
+          <><h3 style="margin-top:16px">{t(lang, 'ex.variations')}</h3>
+          <div class="chips">{tx.easier && <span class="pill">{t(lang, 'ex.easier')}: {tx.easier}</span>}{tx.harder && <span class="pill">{t(lang, 'ex.harder')}: {tx.harder}</span>}</div></>
+        )}
+        <p class="warn" style="margin-top:18px">⚠ {t(lang, 'ex.safety')}</p>
+      </div>
+    </div>
+
+    {related.length > 0 && (
+      <section class="sec"><h2>{t(lang, 'ex.related')}</h2><div class="grid cols3">{related.map((r) => <ExerciseCard ex={r} lang={lang} />)}</div></section>
+    )}
+  </div>
+</Base>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-yt]').forEach((b) => b.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt!)}?autoplay=1`;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; f.title = b.getAttribute('aria-label') ?? 'video';
+    f.className = 'video'; b.replaceWith(f);
+  }));
+</script>
+<style>
+  .det{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;padding:14px 0}
+  .stage{background:#fff;border:1px solid var(--border);border-radius:18px;position:relative;padding:34px 12px 56px}
+  .figs{display:flex;justify-content:center;gap:4px}.figs :global(.sex-m),.figs :global(.sex-f){gap:4px}
+  .figs :global(.body-svg){height:420px;width:auto}
+  .lbl{position:absolute;inset-inline-start:14px;top:10px;font-size:12px;color:#666}
+  .ctl{position:absolute;inset-inline-end:12px;bottom:12px}
+  .legend{display:flex;gap:16px;font-size:13px;margin:10px 0}.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-inline-end:6px;vertical-align:-1px}
+  .video{display:grid;place-items:center;aspect-ratio:16/9;width:100%;border:0;border-radius:16px;background:#000;color:#fff;position:relative;cursor:pointer;margin-top:12px}
+  .video .play{width:64px;height:64px;border-radius:50%;background:var(--brand);display:grid;place-items:center;font-size:24px}
+  .video small{position:absolute;bottom:10px;inset-inline-start:12px;opacity:.75}
+  .steps li{margin-bottom:8px}
+  .box{padding:16px;margin:16px 0}.cam{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .facts{margin:0}.facts div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px}
+  .facts dt{color:var(--muted)}.facts dd{margin:0;font-weight:600;text-align:end}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  @media (max-width:760px){.det{grid-template-columns:1fr}.det>div:last-child{order:-1}.figs :global(.body-svg){height:300px}}
+</style>

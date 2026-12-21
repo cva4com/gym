@@ -1,0 +1,37 @@
+---
+// /gym/ → tự chuyển sang ngôn ngữ phù hợp (AC-10). Có link dự phòng khi tắt JavaScript.
+import { ENABLED_LOCALES } from '../i18n/ui';
+import { href } from '../lib/url';
+const codes = ENABLED_LOCALES.map((l) => l.code);
+const base = href(null);
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gym A4</title>
+  {ENABLED_LOCALES.map((l) => <link rel="alternate" hreflang={l.hreflang} href={new URL(href(l.code), Astro.site).href} />)}
+  <link rel="alternate" hreflang="x-default" href={new URL(href('en'), Astro.site).href} />
+  <script is:inline define:vars={{ codes, base }}>
+    (function(){
+      var pick=null;
+      try{pick=localStorage.getItem('gymA4.lang');}catch(e){}
+      if(!pick||codes.indexOf(pick)<0){
+        var langs=(navigator.languages||[navigator.language||'en']).map(function(x){return x.toLowerCase();});
+        for(var i=0;i<langs.length&&!pick;i++){
+          var l=langs[i];
+          if(codes.indexOf(l)>=0){pick=l;break;}
+          if(l.indexOf('zh')===0){var z=/(tw|hk|mo|hant)/.test(l)?'zh-hant':'zh-hans';if(codes.indexOf(z)>=0){pick=z;break;}}
+          if(l.indexOf('pt')===0&&codes.indexOf('pt-br')>=0){pick='pt-br';break;}
+          var s=l.split('-')[0];if(codes.indexOf(s)>=0){pick=s;}
+        }
+      }
+      location.replace(base+(pick||'en')+'/');
+    })();
+  </script>
+  <style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:90vh}a{display:block;padding:6px}</style>
+</head>
+<body>
+  <nav>{ENABLED_LOCALES.map((l) => <a href={href(l.code)} lang={l.hreflang}>{l.name}</a>)}</nav>
+</body>
+</html>

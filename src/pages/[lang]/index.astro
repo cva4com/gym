@@ -1,0 +1,79 @@
+---
+import Base from '../../layouts/Base.astro';
+import ExerciseCard from '../../components/ExerciseCard.astro';
+import Figure from '../../components/Figure.astro';
+import SexToggle from '../../components/SexToggle.astro';
+import { t, langPaths } from '../../i18n/ui';
+import { href } from '../../lib/url';
+import { allExercises, MUSCLE_GROUPS } from '../../lib/exercises';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+const exs = await allExercises();
+const featured = exs.filter((e) => e.data.featured).slice(0, 4);
+const count = (p: string) => exs.filter((e) => e.data.places.includes(p as any)).length;
+const places = [
+  { id: 'home', icon: '⌂' }, { id: 'office', icon: '▣' }, { id: 'outdoor', icon: '♣' }, { id: 'gym', icon: '◆' },
+];
+const groups = MUSCLE_GROUPS.slice(0, 6);
+---
+<Base lang={lang} section="home">
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <span class="tag acc">{t(lang, 'home.badge')}</span>
+        <h1 class="hero-title">{t(lang, 'home.title1')} <em>{t(lang, 'home.titleEm')}</em>,<br />{t(lang, 'home.title2')}</h1>
+        <p class="muted lead">{t(lang, 'home.lead')}</p>
+        <div class="ctas">
+          <a class="btn primary" href={href(lang, 'exercises')}>{t(lang, 'home.ctaStart')}</a>
+          <a class="btn ghost" href={href(lang, 'counter')}>{t(lang, 'home.ctaCounter')}</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-fig"><Figure view="front" primary={['quads', 'glutes']} secondary={['abs', 'calves']} /></div>
+        <div class="counter"><big>12</big>{t(lang, 'home.counting')}</div>
+      </div>
+    </section>
+
+    <section class="sec" style="padding-top:8px">
+      <div class="sechead"><h2>{t(lang, 'home.where')}</h2></div>
+      <div class="grid cols4">
+        {places.map((p) => (
+          <a class="card place" href={href(lang, 'exercises') + `?place=${p.id}`}>
+            <span class="ic" aria-hidden="true">{p.icon}</span>
+            <div><b>{t(lang, `place.${p.id}` as any)}</b><div class="muted small">{t(lang, `place.${p.id}.sub` as any)} · {count(p.id)}</div></div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sechead"><h2>{t(lang, 'home.featured')}</h2><a class="muted small" href={href(lang, 'exercises')}>{t(lang, 'ui.seeAll')}</a></div>
+      <div class="grid cols4">{featured.map((ex) => <ExerciseCard ex={ex} lang={lang} />)}</div>
+    </section>
+
+    <section class="sec">
+      <div class="sechead"><h2>{t(lang, 'home.muscles')}</h2><div style="display:flex;gap:10px;align-items:center"><SexToggle lang={lang} /><a class="muted small" href={href(lang, 'exercises/muscles')}>{t(lang, 'ui.seeAll')}</a></div></div>
+      <div class="grid cols6">
+        {groups.map((g) => (
+          <a class="card mcard" href={href(lang, 'exercises') + `?muscle=${g.id}`}>
+            <div class="fig"><Figure view={g.view} primary={[g.id]} label={t(lang, `m.${g.id}` as any)} /></div>
+            <b>{t(lang, `m.${g.id}` as any)}</b>
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+</Base>
+<style>
+  .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding:40px 0 24px}
+  .hero-title{font-size:46px;letter-spacing:-1.2px}.hero-title em{font-style:normal;color:var(--brand)}
+  .lead{font-size:17px;max-width:540px}.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  .hero-art{border-radius:24px;aspect-ratio:5/4;background:linear-gradient(140deg,#C2410C 0%,#F59F00 100%);position:relative;display:grid;place-items:center;overflow:hidden}
+  .hero-fig :global(.body-svg){height:300px;width:auto;filter:drop-shadow(0 10px 20px rgba(0,0,0,.25))}
+  .counter{position:absolute;inset-inline-start:18px;bottom:18px;background:rgba(0,0,0,.6);color:#fff;border-radius:14px;padding:10px 14px;font-weight:700}
+  .counter big{font-size:34px;display:block;line-height:1}
+  .place{padding:16px;display:flex!important;gap:12px;align-items:center}
+  .place .ic{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:22px;flex:none}
+  .mcard{text-align:center;padding-bottom:10px}.mcard b{display:block;margin-top:8px}
+  @media (max-width:760px){.hero{grid-template-columns:1fr;padding:20px 0}.hero-title{font-size:32px}.hero-art{aspect-ratio:16/11}.hero-fig :global(.body-svg){height:220px}}
+</style>

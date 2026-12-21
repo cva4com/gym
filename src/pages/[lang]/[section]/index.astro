@@ -1,0 +1,20 @@
+---
+// Các mục thuộc giai đoạn sau: hiện trang "Sắp có" để link trong menu không bị lỗi 404.
+import Base from '../../../layouts/Base.astro';
+import { t, ENABLED_LOCALES } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { SOON_SECTIONS } from '../../../lib/nav';
+export function getStaticPaths() {
+  return ENABLED_LOCALES.flatMap((l) => SOON_SECTIONS.map((s) => ({ params: { lang: l.code, section: s } })));
+}
+const { lang, section } = Astro.params as { lang: string; section: string };
+const key = (section === 'counter' ? 'nav.counter' : section === 'log' ? 'nav.log' : `nav.${section}`) as any;
+---
+<Base lang={lang} section={section} title={t(lang, key)} noindex>
+  <div class="wrap" style="padding:60px 24px;text-align:center;max-width:640px">
+    <div style="font-size:48px" aria-hidden="true">🚧</div>
+    <h1>{t(lang, key)}</h1>
+    <p class="muted">{section === 'counter' ? t(lang, 'ex.counterSoon') : t(lang, 'soon.text')}</p>
+    <a class="btn primary" href={href(lang, 'exercises')}>{t(lang, 'nav.exercises')}</a>
+  </div>
+</Base>

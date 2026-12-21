@@ -1,0 +1,39 @@
+places: [outdoor, gym, home]
+equipment: [pullupbar]
+primary: [back]
+secondary: [biceps, forearms, shoulders]
+level: intermediate
+minutes: 4
+sets: { beginner: "3 × 3–5", intermediate: "4 × 8" }
+camera: true
+featured: true
+order: 3
+i18n:
+  en:
+    title: Pull-up
+    summary: The king of bodyweight back exercises. Any park bar or a doorway bar will do.
+    steps:
+      - Hang from the bar with hands slightly wider than shoulders, palms facing away.
+      - Pull your shoulder blades down and back before bending your arms.
+      - Pull until your chin passes the bar, keeping your body still.
+      - Lower slowly to a full hang.
+    mistakes:
+      - Swinging or kicking to get up
+      - Stopping short of a full hang
+      - Shrugging shoulders up to the ears
+    easier: Negative pull-ups or band-assisted pull-ups
+    harder: Weighted pull-up
+  vi:
+    title: Kéo xà đơn
+    summary: Bài tập lưng tay không hiệu quả nhất. Dùng xà ở công viên hoặc xà gắn cửa đều được.
+    steps:
+      - Treo người trên xà, hai tay rộng hơn vai một chút, lòng bàn tay hướng ra trước.
+      - Kéo hai bả vai xuống và ra sau trước khi gập tay.
+      - Kéo đến khi cằm qua xà, giữ người không đung đưa.
+      - Hạ người chậm về tư thế treo thẳng tay.
+    mistakes:
+      - Đung đưa hoặc đạp chân để lên
+      - Không hạ thẳng tay hoàn toàn
+      - Nhún vai lên sát tai
+    easier: Kéo xà chậm chiều xuống hoặc có dây kháng lực hỗ trợ
+    harder: Kéo xà đeo tạ

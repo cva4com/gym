@@ -1,0 +1,39 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [hamstrings, abs]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 12", intermediate: "4 × 20" }
+camera: true
+featured: true
+order: 1
+i18n:
+  en:
+    title: Bodyweight squat
+    summary: A foundational lower-body move that needs no equipment and fits into a 2-minute break at work.
+    steps:
+      - Stand with feet shoulder-width apart, toes turned slightly out.
+      - Breathe in, push your hips back and lower as if sitting into a chair, keeping your back straight.
+      - Go down until your thighs are about parallel to the floor.
+      - Breathe out and drive through your heels to stand back up.
+    mistakes:
+      - Knees caving inward on the way up
+      - Heels lifting off the floor
+      - Rounding the lower back at the bottom
+    easier: Box squat to a chair
+    harder: Jump squat
+  vi:
+    title: Squat tay không
+    summary: Bài tập nền tảng cho thân dưới, không cần dụng cụ, tập được trong 2 phút giữa giờ làm việc.
+    steps:
+      - Đứng thẳng, hai chân rộng bằng vai, mũi chân hơi mở ra ngoài.
+      - Hít vào, đẩy hông ra sau và hạ người như ngồi xuống ghế, giữ lưng thẳng.
+      - Hạ đến khi đùi gần song song mặt sàn.
+      - Thở ra, đạp gót chân đứng lên vị trí ban đầu.
+    mistakes:
+      - Đầu gối chụm vào trong khi đứng lên
+      - Nhón gót, dồn trọng lượng lên mũi chân
+      - Cong lưng dưới khi xuống sâu
+    easier: Squat ngồi ghế
+    harder: Squat nhảy

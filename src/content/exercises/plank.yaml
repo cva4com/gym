@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [abs]
+secondary: [shoulders, glutes]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 20 s", intermediate: "3 × 60 s" }
+order: 7
+i18n:
+  en:
+    title: Plank
+    summary: A static hold that builds a strong core and protects your lower back.
+    steps:
+      - Rest on your forearms, elbows under your shoulders.
+      - Extend your legs and lift your body into a straight line.
+      - Squeeze your abs and glutes and breathe steadily.
+      - Hold for the target time.
+    mistakes:
+      - Hips sagging toward the floor
+      - Holding your breath
+    easier: Plank on knees
+    harder: Plank with shoulder taps
+  vi:
+    title: Plank
+    summary: Bài giữ tĩnh giúp cơ trung tâm khỏe và bảo vệ lưng dưới.
+    steps:
+      - Chống cẳng tay xuống sàn, khuỷu tay ngay dưới vai.
+      - Duỗi thẳng chân, nâng người thành một đường thẳng.
+      - Siết cơ bụng và cơ mông, thở đều.
+      - Giữ trong thời gian mục tiêu.
+    mistakes:
+      - Võng hông xuống sàn
+      - Nín thở
+    easier: Plank chống gối
+    harder: Plank chạm vai

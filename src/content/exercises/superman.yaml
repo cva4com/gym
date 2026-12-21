@@ -1,0 +1,35 @@
+places: [home, gym]
+equipment: [none]
+primary: [back]
+secondary: [glutes, hamstrings]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 10", intermediate: "3 × 15" }
+order: 14
+i18n:
+  en:
+    title: Superman
+    summary: Strengthens the lower back and posture muscles that weaken from sitting.
+    steps:
+      - Lie face down with arms stretched overhead.
+      - Lift your arms, chest and legs a few centimetres off the floor.
+      - Hold for 2 seconds while looking at the floor.
+      - Lower slowly.
+    mistakes:
+      - Lifting the head and straining the neck
+      - Jerking up quickly
+    easier: Lift opposite arm and leg only
+    harder: Hold for 5 seconds each rep
+  vi:
+    title: Siêu nhân
+    summary: Tăng sức mạnh lưng dưới và các cơ giữ tư thế bị yếu do ngồi nhiều.
+    steps:
+      - Nằm sấp, duỗi thẳng hai tay về phía trước.
+      - Nâng tay, ngực và chân lên khỏi sàn vài cm.
+      - Giữ 2 giây, mắt nhìn xuống sàn.
+      - Hạ người chậm xuống.
+    mistakes:
+      - Ngửa đầu gây căng cổ
+      - Giật người lên nhanh
+    easier: Chỉ nâng tay và chân đối diện
+    harder: Giữ 5 giây mỗi lần

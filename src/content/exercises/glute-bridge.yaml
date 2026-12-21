@@ -1,0 +1,35 @@
+places: [home, gym]
+equipment: [none]
+primary: [glutes]
+secondary: [hamstrings, abs]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 12", intermediate: "4 × 20" }
+order: 9
+i18n:
+  en:
+    title: Glute bridge
+    summary: Wakes up the glutes after long hours of sitting and supports the lower back.
+    steps:
+      - Lie on your back with knees bent and feet flat, hip-width apart.
+      - Press through your heels and lift your hips until your body forms a straight line from shoulders to knees.
+      - Squeeze your glutes at the top for one second.
+      - Lower slowly.
+    mistakes:
+      - Arching the lower back instead of using the glutes
+      - Feet too far from the hips
+    easier: Smaller range of motion
+    harder: Single-leg glute bridge
+  vi:
+    title: Nâng hông
+    summary: Kích hoạt cơ mông sau nhiều giờ ngồi, hỗ trợ lưng dưới.
+    steps:
+      - Nằm ngửa, co gối, bàn chân đặt trên sàn rộng bằng hông.
+      - Đạp gót chân, nâng hông lên đến khi vai, hông, gối thành một đường thẳng.
+      - Siết cơ mông ở điểm cao nhất 1 giây.
+      - Hạ hông chậm xuống.
+    mistakes:
+      - Ưỡn lưng dưới thay vì dùng cơ mông
+      - Đặt chân quá xa hông
+    easier: Nâng hông biên độ ngắn
+    harder: Nâng hông một chân

@@ -1,0 +1,90 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ExerciseCard from '../../../components/ExerciseCard.astro';
+import SexToggle from '../../../components/SexToggle.astro';
+import { t, langPaths } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { allExercises } from '../../../lib/exercises';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+const exs = await allExercises();
+const groups = [
+  { key: 'place', label: 'f.place', items: ['home', 'office', 'outdoor', 'gym'].map((v) => [v, `place.${v}`]) },
+  { key: 'equipment', label: 'f.equipment', items: ['none', 'dumbbell', 'kettlebell', 'pullupbar', 'band', 'bench', 'bike', 'running'].map((v) => [v, `eq.${v}`]) },
+  { key: 'muscle', label: 'f.muscle', items: ['chest', 'back', 'shoulders', 'triceps', 'biceps', 'forearms', 'abs', 'glutes', 'quads', 'hamstrings', 'calves', 'cardio'].map((v) => [v, `m.${v}`]) },
+  { key: 'level', label: 'f.level', items: ['beginner', 'intermediate', 'advanced'].map((v) => [v, `lvl.${v}`]) },
+  { key: 'duration', label: 'f.duration', items: ['short', 'medium', 'long'].map((v) => [v, `dur.${v}`]) },
+] as const;
+const countTpl = t(lang, 'lib.count');
+---
+<Base lang={lang} section="exercises" title={t(lang, 'lib.title')}>
+  <div class="wrap layout">
+    <aside class="filters" aria-label="Filters">
+      {groups.map((g) => (
+        <fieldset>
+          <legend>{t(lang, g.label as any)}</legend>
+          {g.items.map(([v, k]) => <label class="chk"><input type="checkbox" name={g.key} value={v} /> {t(lang, k as any)}</label>)}
+        </fieldset>
+      ))}
+    </aside>
+    <div>
+      <div class="sechead" style="margin-bottom:6px">
+        <h1>{t(lang, 'lib.title')}</h1>
+        <div style="display:flex;gap:8px;align-items:center"><a class="pill" href={href(lang, 'exercises/muscles')}>{t(lang, 'nav.muscles')}</a><SexToggle lang={lang} /></div>
+      </div>
+      <div class="toolbar">
+        <input id="q" class="search" type="search" placeholder={t(lang, 'lib.searchPh')} aria-label={t(lang, 'ui.search')} />
+        <button class="pill" type="button" id="toggleFilters" aria-expanded="false">⚙ {t(lang, 'f.place')} / {t(lang, 'f.equipment')}…</button>
+        <button class="pill" type="button" id="reset">{t(lang, 'lib.reset')} ✕</button>
+      </div>
+      <p class="muted small" id="count" data-tpl={countTpl} aria-live="polite">{countTpl.replace('{n}', String(exs.length))}</p>
+      <div class="grid cols3" id="list">{exs.map((ex) => <ExerciseCard ex={ex} lang={lang} />)}</div>
+      <p id="empty" class="note" hidden>{t(lang, 'lib.empty')}</p>
+    </div>
+  </div>
+</Base>
+<script>
+  const boxes = [...document.querySelectorAll<HTMLInputElement>('.filters input[type=checkbox]')];
+  const cards = [...document.querySelectorAll<HTMLElement>('.ex-card')];
+  const q = document.getElementById('q') as HTMLInputElement;
+  const countEl = document.getElementById('count')!;
+  const empty = document.getElementById('empty')!;
+  const attr: Record<string, string> = { place: 'places', equipment: 'equipment', muscle: 'muscles', level: 'level', duration: 'duration' };
+  const params = new URLSearchParams(location.search);
+  boxes.forEach((b) => { if (params.getAll(b.name).includes(b.value)) b.checked = true; });
+  function apply() {
+    const sel: Record<string, string[]> = {};
+    boxes.filter((b) => b.checked).forEach((b) => (sel[b.name] ??= []).push(b.value));
+    const term = q.value.trim().toLowerCase();
+    let n = 0;
+    for (const c of cards) {
+      let ok = !term || (c.dataset.search ?? '').includes(term);
+      for (const [k, vals] of Object.entries(sel)) {
+        const have = (c.dataset[attr[k]] ?? '').split(' ');
+        if (!vals.some((v) => have.includes(v))) ok = false;
+      }
+      c.hidden = !ok; if (ok) n++;
+    }
+    countEl.textContent = (countEl.dataset.tpl ?? '{n}').replace('{n}', String(n));
+    empty.hidden = n > 0;
+    const p = new URLSearchParams();
+    Object.entries(sel).forEach(([k, vs]) => vs.forEach((v) => p.append(k, v)));
+    history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+  }
+  boxes.forEach((b) => b.addEventListener('change', apply));
+  q.addEventListener('input', apply);
+  document.getElementById('reset')!.addEventListener('click', () => { boxes.forEach((b) => (b.checked = false)); q.value = ''; apply(); });
+  const tf = document.getElementById('toggleFilters')!;
+  tf.addEventListener('click', () => { const open = document.body.classList.toggle('show-filters'); tf.setAttribute('aria-expanded', String(open)); });
+  apply();
+</script>
+<style>
+  .layout{display:grid;grid-template-columns:230px 1fr;gap:28px;padding-top:24px;padding-bottom:24px}
+  fieldset{border:0;padding:0;margin:0 0 18px}legend{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin-bottom:6px;font-weight:600}
+  .chk{display:flex;gap:8px;align-items:center;font-size:14px;padding:3px 0;cursor:pointer}.chk input{accent-color:var(--brand);width:16px;height:16px}
+  .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+  .search{flex:1;min-width:200px;border:1px solid var(--border);background:var(--surface);border-radius:12px;padding:10px 14px;color:var(--text)}
+  #toggleFilters{display:none}
+  .ex-card[hidden]{display:none}
+  @media (max-width:760px){.layout{grid-template-columns:1fr}.filters{display:none}:global(body.show-filters) .filters{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}#toggleFilters{display:inline-flex}}
+</style>

@@ -1,0 +1,28 @@
+// @ts-check
+import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
+import { LOCALES, ENABLED_LOCALES, DEFAULT_LOCALE } from './src/i18n/locales.mjs';
+
+// SITE và BASE đổi qua biến môi trường để chuyển GitHub Pages ↔ Cloudflare Pages không cần sửa code (AC-2).
+const SITE = process.env.SITE_URL ?? 'https://cva4.com';
+const BASE = process.env.BASE_PATH ?? '/gym';
+
+export default defineConfig({
+  site: SITE,
+  base: BASE,
+  trailingSlash: 'always',
+  output: 'static',
+  i18n: {
+    locales: ENABLED_LOCALES.map((l) => l.code),
+    defaultLocale: DEFAULT_LOCALE,
+    routing: { prefixDefaultLocale: true, redirectToDefaultLocale: false },
+  },
+  integrations: [
+    sitemap({
+      i18n: {
+        defaultLocale: DEFAULT_LOCALE,
+        locales: Object.fromEntries(ENABLED_LOCALES.map((l) => [l.code, l.hreflang])),
+      },
+    }),
+  ],
+});

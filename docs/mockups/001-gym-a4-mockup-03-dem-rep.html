@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Đếm rep — Mockup Gym A4</title>
+<script>(function(){var p=new URLSearchParams(location.search).get('theme');var t=p||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;})()</script>
+<style>
+:root{--bg:#FAFAF7;--surface:#FFFFFF;--surface2:#F1F2EE;--text:#16181D;--muted:#5B6170;--border:#E2E4DE;--brand:#D9480F;--brand-ink:#FFFFFF;--brand-soft:#FFE8DC;--accent:#0B7A5C;--accent-soft:#DDF3EA;--shadow:0 1px 2px rgba(0,0,0,.06),0 4px 16px rgba(0,0,0,.05)}
+[data-theme=dark]{--bg:#0F1115;--surface:#171A21;--surface2:#1F232C;--text:#EDEEF0;--muted:#A3A9B6;--border:#2A2F3A;--brand:#FF7A3D;--brand-ink:#16181D;--brand-soft:#3A2218;--accent:#3CCB9A;--accent-soft:#12312A;--shadow:0 1px 2px rgba(0,0,0,.4)}
+*{box-sizing:border-box}html,body{margin:0}body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.5;font-size:15px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;letter-spacing:-.5px}
+.logo b{background:var(--brand);color:var(--brand-ink);border-radius:8px;padding:2px 7px;font-size:15px}
+nav.main{display:flex;gap:18px;font-size:14px;color:var(--muted);flex:1}nav.main a.on{color:var(--text);font-weight:600}
+.tools{display:flex;gap:8px;align-items:center}
+.pill{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text);cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.pill.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+.iconbtn{width:36px;height:36px;border-radius:10px;border:1px solid var(--border);background:var(--surface);display:grid;place-items:center;cursor:pointer;color:var(--text);font-size:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:12px 18px;font-weight:600;border:1px solid transparent;cursor:pointer;font-size:15px}
+.btn.primary{background:var(--brand);color:var(--brand-ink)}.btn.ghost{border-color:var(--border);background:var(--surface);color:var(--text)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--surface2);color:var(--muted);margin:0 4px 4px 0}
+.tag.brand{background:var(--brand-soft);color:var(--brand)}.tag.acc{background:var(--accent-soft);color:var(--accent)}
+h1,h2,h3{line-height:1.2;margin:0 0 8px;letter-spacing:-.3px}h2{font-size:22px}h3{font-size:16px}
+.muted{color:var(--muted)}.small{font-size:13px}
+.grid{display:grid;gap:16px}
+.thumb{aspect-ratio:4/3;background:linear-gradient(135deg,var(--brand-soft),var(--accent-soft));display:grid;place-items:center;color:var(--brand)}
+.thumb svg{width:46%;height:auto}
+.sec{padding:36px 0}.sechead{display:flex;justify-content:space-between;align-items:end;margin-bottom:14px}
+footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:13px}
+.tabbar{display:none}
+.mock-note{position:fixed;right:12px;bottom:12px;z-index:50;font:12px system-ui;background:#111;color:#fff;padding:6px 10px;border-radius:8px;opacity:.85}
+@media (max-width:760px){nav.main,.hide-m{display:none!important}.wrap{padding:0 16px}
+.tabbar{display:flex;position:fixed;bottom:0;left:0;right:0;background:var(--surface);border-top:1px solid var(--border);justify-content:space-around;padding:6px 0 10px;z-index:9}
+.tabbar a{display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--muted);gap:2px}.tabbar a.on{color:var(--brand);font-weight:600}.tabbar span{font-size:20px}
+body{padding-bottom:70px}}
+
+body{background:var(--bg)}.scr{display:none;min-height:100vh;max-width:430px;margin:0 auto;position:relative}.scr.show{display:block}
+.cam{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,#3b4150,#0b0d12);overflow:hidden}
+.cam svg.sk{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:78%;color:#3CCB9A}
+.ov{position:absolute;left:0;right:0;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;color:#fff}
+.ov.top{top:0;background:linear-gradient(#000a,#0000)}.ov.bot{bottom:0;background:linear-gradient(#0000,#000c);flex-direction:column;gap:14px;padding-bottom:26px}
+.big{font-size:120px;font-weight:800;line-height:1;text-shadow:0 4px 20px #0008}
+.say{background:#ffffff22;border-radius:999px;padding:6px 14px;font-size:15px}
+.rbtn{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:22px;border:0;cursor:pointer}
+.chipw{background:#ffffff26;color:#fff;border-radius:999px;padding:5px 11px;font-size:13px}
+.pad{padding:22px 18px}.center{text-align:center}
+.shield{width:84px;height:84px;border-radius:24px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:40px;margin:30px auto 16px}
+.li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px}.li b{min-width:22px;color:var(--brand)}
+.stat{padding:14px;text-align:center}.stat b{font-size:28px;display:block}
+.statebar{position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:60;display:flex;gap:6px}.statebar a{font:12px system-ui;background:#111c;color:#fff;padding:4px 8px;border-radius:6px}
+</style></head><body><div class="statebar"><a href="#xin-quyen">1 Xin quyền</a><a href="#dang-dem">2 Đang đếm</a><a href="#ket-qua">3 Kết quả</a></div>
+<section class="scr" id="s-xin-quyen"><div class="pad"><a class="muted small" href="#">← Squat tay không</a>
+<div class="shield">🛡</div><h2 class="center">Đếm squat bằng camera</h2><p class="muted center">Hình ảnh chỉ được xử lý ngay trên điện thoại của bạn, không gửi đi đâu và không được lưu lại.</p>
+<div class="card" style="padding:6px 14px;margin:18px 0"><div class="li"><b>1</b>Đặt điện thoại nghiêng 45°, cách khoảng 2 m, thấy toàn thân</div><div class="li"><b>2</b>Chọn nơi đủ sáng, nền không quá rối</div><div class="li"><b>3</b>Bật âm thanh để nghe đếm "một, hai, ba…"</div><div class="li" style="border:0"><b>⚠</b>Dừng lại nếu thấy đau. Nội dung không thay thế lời khuyên y tế.</div></div>
+<div style="display:flex;gap:8px;margin-bottom:12px"><span class="pill on">Giọng: Tiếng Việt</span><span class="pill">Mục tiêu: 20 lần</span></div>
+<a class="btn primary" style="width:100%;justify-content:center" href="#dang-dem">Cho phép camera và bắt đầu</a>
+<p class="muted small center" style="margin-top:10px">Lần đầu tải bộ nhận dạng tư thế khoảng 6 MB, sau đó dùng được khi không có mạng.</p></div></section>
+<section class="scr" id="s-dang-dem"><div class="cam"><svg class="sk" viewBox="0 0 200 300" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><circle cx="100" cy="40" r="18" stroke="#fff"/><path d="M100 60 L92 140 L130 180 L112 260 M92 140 L60 190 L74 262 M98 80 L150 96 M98 80 L48 100"/><g fill="#fff" stroke="none"><circle cx="92" cy="140" r="6"/><circle cx="130" cy="180" r="6"/><circle cx="60" cy="190" r="6"/><circle cx="112" cy="260" r="6"/><circle cx="74" cy="262" r="6"/></g><path d="M118 172 A18 18 0 0 1 136 192" stroke="#FF7A3D" stroke-width="4"/><text x="142" y="176" fill="#FF7A3D" stroke="none" font-size="16" font-family="system-ui">88°</text></svg></div>
+<div class="ov top"><span class="chipw">✕ Thoát</span><span class="chipw">Squat · Mục tiêu 20</span><span class="chipw">🔊</span></div>
+<div class="ov bot"><div class="say">🔊 "mười hai"</div><div class="big">12</div><div style="width:80%;height:8px;background:#ffffff33;border-radius:9px"><div style="width:60%;height:100%;background:#3CCB9A;border-radius:9px"></div></div>
+<div style="display:flex;gap:22px;align-items:center"><button class="rbtn" style="background:#ffffff26;color:#fff">−1</button><button class="rbtn" style="background:#fff;color:#111">❚❚</button><a href="#ket-qua" class="rbtn" style="background:#FF7A3D;color:#111">■</a></div>
+<div class="small" style="opacity:.8">Tư thế tốt · Hạ sâu hơn một chút để được tính</div></div></section>
+<section class="scr" id="s-ket-qua"><div class="pad"><div class="shield" style="background:var(--brand-soft);color:var(--brand)">✓</div><h2 class="center">Hoàn thành!</h2><p class="muted center">Squat tay không · hôm nay 07:42</p>
+<div class="grid" style="grid-template-columns:1fr 1fr 1fr;margin:18px 0"><div class="card stat"><b>20</b><span class="muted small">lần</span></div><div class="card stat"><b>1:34</b><span class="muted small">phút</span></div><div class="card stat"><b>~6</b><span class="muted small">kcal</span></div></div>
+<div class="card" style="padding:14px;margin-bottom:14px"><b>Tuần này</b><div class="muted small">4 buổi · 186 lần squat · tăng 22% so với tuần trước</div></div>
+<a class="btn primary" style="width:100%;justify-content:center;margin-bottom:10px" href="#dang-dem">Tập hiệp tiếp theo</a><a class="btn ghost" style="width:100%;justify-content:center">Xem nhật ký</a>
+<p class="muted small center" style="margin-top:10px">Kết quả chỉ lưu trên máy này. Có thể xuất file để chuyển máy.</p></div></section>
+<button id="themeBtn" style="display:none"></button>
+<script>function sh(){var h=(location.hash||'#dang-dem').slice(1);document.querySelectorAll('.scr').forEach(function(s){s.classList.toggle('show',s.id==='s-'+h)})}addEventListener('hashchange',sh);sh();if(location.search.indexOf('shot')>0)document.querySelector('.statebar').style.display='none';</script></body></html>

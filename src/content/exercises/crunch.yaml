@@ -1,0 +1,36 @@
+places: [home, gym]
+equipment: [none]
+primary: [abs]
+secondary: []
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 15", intermediate: "4 × 25" }
+camera: true
+order: 4
+i18n:
+  en:
+    title: Crunch
+    summary: A simple core exercise to strengthen the abs, done on a mat at home.
+    steps:
+      - Lie on your back, knees bent, feet flat on the floor.
+      - Place your hands lightly beside your head or crossed on your chest.
+      - Breathe out and curl your shoulders off the floor using your abs.
+      - Lower back down slowly.
+    mistakes:
+      - Pulling on the neck with your hands
+      - Using momentum instead of the abs
+    easier: Partial crunch with hands on thighs
+    harder: Bicycle crunch
+  vi:
+    title: Gập bụng
+    summary: Bài tập đơn giản giúp săn chắc cơ bụng, tập trên thảm tại nhà.
+    steps:
+      - Nằm ngửa, co gối, bàn chân đặt trên sàn.
+      - Đặt nhẹ hai tay cạnh đầu hoặc bắt chéo trước ngực.
+      - Thở ra, dùng cơ bụng nâng vai khỏi sàn.
+      - Hạ người chậm xuống.
+    mistakes:
+      - Dùng tay kéo cổ
+      - Lấy đà thay vì dùng cơ bụng
+    easier: Gập bụng biên độ ngắn, tay đặt trên đùi
+    harder: Gập bụng đạp xe

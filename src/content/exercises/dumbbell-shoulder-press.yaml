@@ -1,0 +1,35 @@
+places: [home, gym]
+equipment: [dumbbell]
+primary: [shoulders]
+secondary: [triceps, traps]
+level: intermediate
+minutes: 4
+sets: { beginner: "3 × 10", intermediate: "4 × 10" }
+order: 16
+i18n:
+  en:
+    title: Dumbbell shoulder press
+    summary: Builds strong, rounded shoulders. Can be done seated on a chair.
+    steps:
+      - Sit or stand tall with a dumbbell in each hand at shoulder height, palms forward.
+      - Brace your core.
+      - Press the weights overhead until your arms are almost straight.
+      - Lower slowly back to shoulder height.
+    mistakes:
+      - Arching the lower back
+      - Pressing the weights forward instead of straight up
+    easier: One arm at a time
+    harder: Standing press with slow lowering
+  vi:
+    title: Đẩy tạ đơn qua đầu
+    summary: Giúp vai to, khỏe. Có thể ngồi trên ghế để tập.
+    steps:
+      - Ngồi hoặc đứng thẳng, mỗi tay cầm tạ ngang vai, lòng bàn tay hướng ra trước.
+      - Siết cơ bụng.
+      - Đẩy tạ lên cao đến khi tay gần thẳng.
+      - Hạ tạ chậm về ngang vai.
+    mistakes:
+      - Ưỡn lưng dưới
+      - Đẩy tạ ra trước thay vì thẳng lên
+    easier: Đẩy từng tay
+    harder: Đứng đẩy, hạ tạ chậm

@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [calves]
+secondary: []
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 15", intermediate: "4 × 25" }
+order: 13
+i18n:
+  en:
+    title: Calf raise
+    summary: Strengthens the calves and ankles. Great while waiting for the coffee machine.
+    steps:
+      - Stand tall, feet hip-width apart, holding a wall or desk lightly for balance.
+      - Rise up onto the balls of your feet as high as you can.
+      - Pause for one second at the top.
+      - Lower your heels slowly.
+    mistakes:
+      - Bouncing quickly without control
+      - Rolling onto the outer edge of the foot
+    easier: Seated calf raise
+    harder: Single-leg calf raise on a step
+  vi:
+    title: Nhón gót
+    summary: Tăng sức mạnh bắp chân và cổ chân. Tập ngay khi đứng chờ pha cà phê.
+    steps:
+      - Đứng thẳng, hai chân rộng bằng hông, vịn nhẹ tường hoặc bàn.
+      - Nhón gót lên cao nhất có thể.
+      - Giữ 1 giây ở điểm cao nhất.
+      - Hạ gót chân chậm xuống.
+    mistakes:
+      - Nhún nhanh, không kiểm soát
+      - Lật cổ chân ra ngoài
+    easier: Ngồi nhón gót
+    harder: Nhón gót một chân trên bậc thang

@@ -1,0 +1,21 @@
+---
+import Figure from './Figure.astro';
+import { t } from '../i18n/ui';
+import { href } from '../lib/url';
+import { exText, mainView, durationBucket, type Ex } from '../lib/exercises';
+const { ex, lang } = Astro.props as { ex: Ex; lang: string };
+const tx = exText(ex, lang);
+const d = ex.data;
+---
+<a class="card ex-card" href={href(lang, `exercises/${ex.id}`)}
+  data-places={d.places.join(' ')} data-equipment={d.equipment.join(' ')}
+  data-muscles={[...d.primary, ...d.secondary].join(' ')} data-level={d.level}
+  data-duration={durationBucket(d.minutes)} data-search={`${tx.title} ${ex.id}`.toLowerCase()}>
+  <div class="fig"><Figure view={mainView(ex)} primary={d.primary} secondary={d.secondary} label={tx.title} slug={ex.id} override={d.illustration} /></div>
+  <div class="cbody">
+    <h3>{tx.title}</h3>
+    <span class="tag">{d.primary.filter((m) => m !== 'cardio').concat(d.primary.includes('cardio') ? ['cardio'] : []).map((m) => t(lang, `m.${m}` as any)).join(' · ')}</span>
+    <span class="tag acc">{t(lang, `lvl.${d.level}` as any)}</span>
+    {d.camera && <span class="tag brand">{t(lang, 'ex.camera')}</span>}
+  </div>
+</a>

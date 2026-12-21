@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [running]
+primary: [cardio, quads]
+secondary: [calves, abs]
+level: intermediate
+minutes: 2
+sets: { beginner: "4 × 20 s", intermediate: "6 × 40 s" }
+order: 15
+i18n:
+  en:
+    title: High knees
+    summary: Running in place with high knees. A cardio burst with no space needed.
+    steps:
+      - Stand tall with arms bent at 90°.
+      - Run in place, driving each knee up to hip height.
+      - Pump your arms in rhythm with your legs.
+      - Stay light on the balls of your feet.
+    mistakes:
+      - Leaning backward
+      - Knees not reaching hip height
+    easier: Marching in place
+    harder: Sprint intervals outdoors
+  vi:
+    title: Chạy bước cao tại chỗ
+    summary: Chạy tại chỗ nâng cao gối. Tăng nhịp tim nhanh mà không cần chỗ rộng.
+    steps:
+      - Đứng thẳng, hai tay gập 90°.
+      - Chạy tại chỗ, nâng gối lên ngang hông.
+      - Đánh tay nhịp nhàng theo chân.
+      - Tiếp đất nhẹ bằng mũi chân.
+    mistakes:
+      - Ngả người ra sau
+      - Gối không nâng đến ngang hông
+    easier: Đi bộ nâng gối tại chỗ
+    harder: Chạy nước rút ngoài trời

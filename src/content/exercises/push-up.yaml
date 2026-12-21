@@ -1,0 +1,39 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [chest]
+secondary: [shoulders, triceps, abs]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 8", intermediate: "4 × 15" }
+camera: true
+featured: true
+order: 2
+i18n:
+  en:
+    title: Push-up
+    summary: The classic upper-body exercise for chest, shoulders and triceps. No equipment needed.
+    steps:
+      - Place your hands slightly wider than shoulder-width, body in a straight line from head to heels.
+      - Brace your core and squeeze your glutes.
+      - Bend your elbows to about 45° from your body and lower your chest close to the floor.
+      - Push the floor away to return to the start.
+    mistakes:
+      - Hips sagging or piking up
+      - Elbows flaring straight out to the sides
+      - Only doing half the range of motion
+    easier: Incline push-up on a desk or bench
+    harder: Diamond push-up
+  vi:
+    title: Hít đất
+    summary: Bài tập cơ bản cho ngực, vai và tay sau, không cần dụng cụ.
+    steps:
+      - Đặt hai tay rộng hơn vai một chút, người thẳng một đường từ đầu đến gót.
+      - Siết cơ bụng và cơ mông.
+      - Gập khuỷu tay khoảng 45° so với thân, hạ ngực xuống gần sàn.
+      - Đẩy mạnh sàn để trở về vị trí ban đầu.
+    mistakes:
+      - Võng hông hoặc chổng mông
+      - Khuỷu tay bẻ ngang ra hai bên
+      - Chỉ xuống được nửa biên độ
+    easier: Hít đất nghiêng trên bàn hoặc ghế
+    harder: Hít đất kim cương

@@ -1,0 +1,37 @@
+places: [home, office, outdoor, gym]
+equipment: [bench]
+primary: [triceps]
+secondary: [chest, shoulders]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 8", intermediate: "4 × 15" }
+order: 10
+i18n:
+  en:
+    title: Bench dip
+    summary: Works the back of the arms using a sturdy chair, bench or park step.
+    steps:
+      - Sit on the edge of a stable chair or bench, hands next to your hips, fingers forward.
+      - Slide your hips off the edge with legs bent.
+      - Bend your elbows straight back to lower your body to about 90°.
+      - Press back up until your arms are straight.
+    mistakes:
+      - Using a chair with wheels
+      - Elbows flaring out to the sides
+      - Dropping too low and straining the shoulders
+    easier: Feet closer, knees bent more
+    harder: Legs straight, feet on another chair
+  vi:
+    title: Chống đẩy trên ghế
+    summary: Tập tay sau với ghế chắc chắn, ghế đá hoặc bậc thang ở công viên.
+    steps:
+      - Ngồi ở mép ghế chắc chắn, hai tay đặt cạnh hông, ngón tay hướng ra trước.
+      - Trượt hông ra khỏi mép ghế, chân co.
+      - Gập khuỷu tay thẳng ra sau, hạ người đến khoảng 90°.
+      - Đẩy người lên đến khi duỗi thẳng tay.
+    mistakes:
+      - Dùng ghế có bánh xe
+      - Khuỷu tay mở rộng sang hai bên
+      - Hạ quá sâu gây đau vai
+    easier: Chân đặt gần, gập gối nhiều hơn
+    harder: Duỗi thẳng chân, gác lên ghế khác

@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { t } from '../i18n/ui';
+import { href } from '../lib/url';
+const lang = 'en';
+---
+<Base lang={lang} title={t(lang, '404.title')} noindex>
+  <div class="wrap" style="padding:60px 24px;text-align:center">
+    <div style="font-size:56px;font-weight:800;color:var(--brand)">404</div>
+    <h1>{t(lang, '404.title')} · {t('vi', '404.title')}</h1>
+    <p class="muted">{t(lang, '404.text')}</p>
+    <a class="btn primary" href={href(null)}>{t(lang, '404.home')}</a>
+  </div>
+</Base>

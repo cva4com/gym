@@ -1,0 +1,92 @@
+# Test: 001 — Gym A4
+
+- Đồng bộ với spec: CR-3
+
+## Test tự động
+- **Framework:** dự án mới, chưa có. Đề xuất **Vitest** (logic: đếm rep, trình tạo lịch, công cụ tính, chọn sàn affiliate) và **Playwright** (kiểm tra giao diện, i18n, theme). Chỉ thêm khi bắt đầu T2, sau khi anh/chị đồng ý.
+- **Test sẽ viết:**
+  - Đếm rep: cho chuỗi điểm khớp ghi sẵn từ video mẫu → số lần đúng, cho cả 6 bài (AC-22)
+  - Công cụ BMI/TDEE/1RM: so với công thức chuẩn (AC-25)
+  - Trình tạo lịch: không xếp bài cần dụng cụ người dùng không có (AC-16)
+  - Chọn sàn affiliate theo quốc gia và dự phòng (AC-28)
+  - Mọi trang build ra đều có hreflang đủ 20 ngôn ngữ; không có link thiếu tiền tố `/gym` (AC-1, AC-13)
+- **Lệnh chạy:** `npm test` (Vitest), `npx playwright test`
+
+## Kiểm thử tự động — Bruno
+Không áp dụng: Gym A4 là site tĩnh, không có API riêng.
+
+## Checklist test thủ công
+
+### Triển khai
+Lần test gần nhất: chưa test
+
+| # | Mục kiểm thử | Kết quả | Thời gian | Ghi chú |
+|---|---|---|---|---|
+| DEP-1 | Mở https://cva4.com/gym → hiện trang chủ, ảnh và CSS tải đủ (AC-1) | ⬜ Chưa test | | |
+| DEP-2 | Mở https://cva4.com → trang chính cũ vẫn bình thường (AC-1) | ⬜ Chưa test | | |
+| DEP-3 | Mở https://cva4.com/gym/vi/khong-ton-tai → trang 404 của Gym A4 (AC-1) | ⬜ Chưa test | | |
+| DEP-4 | Build thử với `base` khác (giả lập Cloudflare) → site chạy, không sửa code (AC-2) | ⬜ Chưa test | | |
+| DEP-5 | Kiểm tra hóa đơn GitHub: không phát sinh phí (AC-4) | ⬜ Chưa test | | |
+
+### FE / UI
+Lần test gần nhất: chưa test
+
+| # | Mục kiểm thử | Kết quả | Thời gian | Ghi chú |
+|---|---|---|---|---|
+| FE-1 | Không có nút/trang đăng nhập, không có ô nhập email ở bất kỳ đâu (AC-3) | ⬜ Chưa test | | |
+| FE-2 | Thiết bị để chế độ tối → web mở theme tối; bấm nút đổi theme → sáng; tải lại vẫn sáng, không nháy (AC-5) | ⬜ Chưa test | | |
+| FE-3 | Xem trên điện thoại 360px, máy tính bảng, máy tính: không tràn ngang, chữ đọc được (AC-6) | ⬜ Chưa test | | |
+| FE-4 | Dùng phím Tab đi qua menu, bộ lọc, nút → thấy rõ ô đang chọn, thao tác được hết (AC-7) | ⬜ Chưa test | | |
+| FE-5 | Chạy Lighthouse mobile trang chủ và trang bài tập: đạt ngưỡng AC-8 (AC-8) | ⬜ Chưa test | | |
+| FE-6 | Trình duyệt để tiếng Nhật, mở `/gym/` → chuyển sang `/gym/ja/` (AC-10) | ⬜ Chưa test | | |
+| FE-7 | Đổi ngôn ngữ sang Deutsch ở menu → đang ở trang nào chuyển sang đúng trang đó bản tiếng Đức, tải lại vẫn giữ (AC-10) | ⬜ Chưa test | | |
+| FE-8 | Kiểm tra đủ 20 ngôn ngữ trong danh sách chọn (AC-9) | ⬜ Chưa test | | |
+| FE-9 | Mở `/gym/ar/` → bố cục từ phải sang trái, menu và nút đúng phía (AC-12) | ⬜ Chưa test | | |
+| FE-10 | Xem mã nguồn trang → có thẻ `hreflang` cho các ngôn ngữ; sitemap có đủ (AC-13) | ⬜ Chưa test | | |
+| FE-11 | Bài viết bản tiếng Ba Lan chưa duyệt → có dòng "Bản dịch tự động" (AC-11) | ⬜ Chưa test | | |
+| FE-12 | Thư viện bài tập: lọc "Văn phòng" + "Tay không" → chỉ hiện bài phù hợp; bỏ lọc → hiện lại đủ (AC-14) | ⬜ Chưa test | | |
+| FE-13 | Lọc theo dụng cụ "Xà đơn", nhóm cơ "Lưng", cấp độ "Mới tập" → kết quả đúng; không có kết quả → hiện thông báo rỗng (AC-14) | ⬜ Chưa test | | |
+| FE-14 | Mở chi tiết "Squat": có các bước, ảnh, video, lỗi thường gặp, biến thể, lưu ý an toàn, nút "Đếm bằng camera" (AC-15) | ⬜ Chưa test | | |
+| FE-25 | Trang chọn nhóm cơ: bấm "Mông" → danh sách bài tập mông; đổi Nữ → mọi hình chuyển sang hình nữ, tải lại vẫn giữ (AC-31) | ⬜ Chưa test | | |
+| FE-26 | Chi tiết "Hít đất": ngực tô đỏ (cơ chính), vai trước và tay sau tô cam nhạt (cơ phụ), có mặt trước và sau (AC-31) | ⬜ Chưa test | | |
+| FE-27 | Đổi cấu hình `illustrations` sang giá trị khác và build lại → hình đổi theo, trang không lỗi; bài chưa có hình mới tự dùng hình vector (AC-32) | ⬜ Chưa test | | |
+| FE-15 | Tạo lịch: mục tiêu giảm mỡ, nơi tập văn phòng, không dụng cụ, 3 buổi/tuần → lịch chỉ có bài tay không, đủ 3 buổi (AC-16) | ⬜ Chưa test | | |
+| FE-16 | Mục Xu hướng có cả nhóm truyền thống và hiện đại (AC-17) | ⬜ Chưa test | | |
+| FE-17 | Mục Đối tượng có đủ 6 nhóm (AC-18) | ⬜ Chưa test | | |
+| FE-18 | Blog có bài, ảnh, video; video chỉ tải khi bấm; mục Dinh dưỡng có thực đơn cho 3 mục tiêu (AC-19) | ⬜ Chưa test | | |
+| FE-19 | Tìm "plank" ở bản tiếng Anh và "hít đất" ở bản tiếng Việt → có kết quả đúng ngôn ngữ; tắt mạng sau khi đã mở trang vẫn tìm được (AC-21) | ⬜ Chưa test | | |
+| FE-20 | Hẹn giờ Tabata 20s/10s × 8 vòng chạy đúng, có âm báo; BMI 70kg 175cm = 22,9; TDEE và 1RM ra số hợp lý (AC-25) | ⬜ Chưa test | | |
+| FE-21 | Nhật ký: thêm 3 buổi → xem theo tuần đúng; xuất file, xóa hết, nhập lại → dữ liệu quay về đủ (AC-26) | ⬜ Chưa test | | |
+| FE-22 | Cửa hàng: chọn quốc gia Việt Nam → link Shopee/Lazada; chọn Mỹ → Amazon US; sản phẩm không có link cho quốc gia đó bị ẩn (AC-28) | ⬜ Chưa test | | |
+| FE-23 | Link sản phẩm có nhãn "Link affiliate", mở tab mới; xem mã có `rel="sponsored noopener"` (AC-29) | ⬜ Chưa test | | |
+| FE-24 | Có đủ trang miễn trừ y tế, quyền riêng tư, công bố affiliate, giới thiệu, liên hệ; không có bảng hỏi cookie và trình duyệt không lưu cookie theo dõi (AC-30) | ⬜ Chưa test | | |
+
+### Camera và PWA (test trên điện thoại thật: 1 iPhone, 1 Android tầm trung)
+Lần test gần nhất: chưa test
+
+| # | Mục kiểm thử | Kết quả | Thời gian | Ghi chú |
+|---|---|---|---|---|
+| CAM-1 | Bấm "Đếm bằng camera" lần đầu → hiện thông báo "Hình ảnh chỉ xử lý trên máy" và miễn trừ y tế trước khi trình duyệt hỏi quyền (AC-24, AC-30) | ⬜ Chưa test | | |
+| CAM-2 | Từ chối quyền camera → hiện hướng dẫn bật lại, không lỗi trắng trang (AC-24) | ⬜ Chưa test | | |
+| CAM-3 | Squat 20 lần → app đếm 19–21 (AC-22) | ⬜ Chưa test | | |
+| CAM-4 | Hít đất 20 lần → đếm 19–21 (AC-22) | ⬜ Chưa test | | |
+| CAM-5 | Gập bụng 20 lần → đếm 19–21 (AC-22) | ⬜ Chưa test | | |
+| CAM-6 | Kéo xà 10 lần → đếm 9–11 (AC-22) | ⬜ Chưa test | | |
+| CAM-7 | Nhảy dang tay chân 20 lần → đếm 19–21 (AC-22) | ⬜ Chưa test | | |
+| CAM-8 | Cuốn tạ tay 20 lần → đếm 19–21 (AC-22) | ⬜ Chưa test | | |
+| CAM-9 | Đứng yên 30 giây trước camera → không đếm thêm lần nào (AC-22) | ⬜ Chưa test | | |
+| CAM-10 | Ngôn ngữ tiếng Anh → đọc "one, two, three"; tiếng Việt → "một, hai, ba" (AC-23) | ⬜ Chưa test | | |
+| CAM-11 | Thiết bị không có giọng đọc của ngôn ngữ đang chọn → có tiếng bíp và số lớn (AC-23) | ⬜ Chưa test | | |
+| CAM-12 | Mở tab Network khi đang đếm → không có ảnh/video nào gửi ra ngoài (AC-24) | ⬜ Chưa test | | |
+| CAM-13 | Màn hình không tự tắt khi đang đếm; kết thúc → kết quả lưu vào nhật ký (AC-22, AC-26) | ⬜ Chưa test | | |
+| PWA-1 | "Thêm vào màn hình chính" trên iPhone và Android → mở như ứng dụng (AC-27) | ⬜ Chưa test | | |
+| PWA-2 | Đã mở đếm rep 1 lần, bật chế độ máy bay → vẫn đếm được; trang đã xem vẫn mở được (AC-27) | ⬜ Chưa test | | |
+
+### Nội dung
+Lần test gần nhất: chưa test
+
+| # | Mục kiểm thử | Kết quả | Thời gian | Ghi chú |
+|---|---|---|---|---|
+| CT-1 | Mọi bài đã đăng có `reviewed: true` (AC-11, AC-20) | ⬜ Chưa test | | |
+| CT-2 | Người bản xứ duyệt xong bản en, vi, zh-Hans của các bài chính (AC-11) | ⬜ Chưa test | | |
+| CT-3 | Đổi 1 bài AI sang bài tự viết → đường dẫn không đổi (AC-20) | ⬜ Chưa test | | |

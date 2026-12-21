@@ -1,0 +1,15 @@
+---
+import { t } from '../i18n/ui';
+import { href } from '../lib/url';
+const { lang, section } = Astro.props as { lang: string; section: string };
+const items = [
+  { s: 'home', p: '', icon: '⌂', k: 'nav.home' },
+  { s: 'exercises', p: 'exercises', icon: '☰', k: 'nav.exercises' },
+  { s: 'counter', p: 'counter', icon: '◉', k: 'nav.counter' },
+  { s: 'tools', p: 'tools', icon: '⏱', k: 'nav.tools' },
+  { s: 'more', p: 'legal/about', icon: '⋯', k: 'nav.more' },
+] as const;
+---
+<nav class="tabbar" aria-label="Menu">
+  {items.map((i) => <a href={href(lang, i.p)} aria-current={section === i.s ? 'page' : undefined}><span aria-hidden="true">{i.icon}</span>{t(lang, i.k)}</a>)}
+</nav>

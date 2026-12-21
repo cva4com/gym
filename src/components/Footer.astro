@@ -1,0 +1,22 @@
+---
+import { t } from '../i18n/ui';
+import { href } from '../lib/url';
+const { lang } = Astro.props as { lang: string };
+---
+<footer class="foot">
+  <div class="wrap" style="display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between">
+    <div style="max-width:480px">
+      <div class="logo" style="font-size:16px">Gym <b>A4</b></div>
+      <p>{t(lang, 'footer.disclaimer')}</p>
+    </div>
+    <div>
+      <nav aria-label="Footer">
+        <a href={href(lang, 'legal/about')}>{t(lang, 'footer.about')}</a>
+        <a href={href(lang, 'legal/privacy')}>{t(lang, 'footer.privacy')}</a>
+        <a href={href(lang, 'legal/disclaimer')}>{t(lang, 'footer.disclaimerLink')}</a>
+        <a href={href(lang, 'legal/affiliate')}>{t(lang, 'footer.affiliate')}</a>
+      </nav>
+      <p>{t(lang, 'footer.noLogin')} · © {new Date().getFullYear()} cva4.com</p>
+    </div>
+  </div>
+</footer>

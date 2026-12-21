@@ -1,0 +1,35 @@
+places: [office, home, outdoor]
+equipment: [none]
+primary: [quads]
+secondary: [glutes, calves]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 20 s", intermediate: "3 × 60 s" }
+order: 12
+i18n:
+  en:
+    title: Wall sit
+    summary: A silent leg burner you can do against any wall, even in a meeting-room break.
+    steps:
+      - Stand with your back against a wall, feet about 50 cm in front of you.
+      - Slide down until your knees are bent about 90°.
+      - Keep your back flat on the wall and weight in your heels.
+      - Hold for the target time.
+    mistakes:
+      - Knees going past the toes
+      - Resting hands on the thighs
+    easier: Sit less deep (knees at 120°)
+    harder: Lift one foot off the floor
+  vi:
+    title: Ngồi xổm dựa tường
+    summary: Bài đốt cơ đùi không gây tiếng ồn, tập được ở bất kỳ bức tường nào.
+    steps:
+      - Đứng dựa lưng vào tường, bàn chân cách tường khoảng 50 cm.
+      - Trượt người xuống đến khi gối gập khoảng 90°.
+      - Giữ lưng áp sát tường, dồn trọng lượng vào gót chân.
+      - Giữ trong thời gian mục tiêu.
+    mistakes:
+      - Gối vượt quá mũi chân
+      - Chống tay lên đùi
+    easier: Ngồi nông hơn (gối 120°)
+    harder: Nhấc một chân khỏi sàn

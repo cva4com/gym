@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [hamstrings, calves]
+level: intermediate
+minutes: 4
+sets: { beginner: "3 × 8 each leg", intermediate: "4 × 12 each leg" }
+order: 8
+i18n:
+  en:
+    title: Reverse lunge
+    summary: Trains each leg separately and improves balance, gentle on the knees.
+    steps:
+      - Stand tall with feet hip-width apart.
+      - Step one foot back and lower until both knees are bent about 90°.
+      - Keep your front knee over your ankle.
+      - Push through the front heel to return. Alternate legs.
+    mistakes:
+      - Front knee collapsing inward
+      - Leaning the torso too far forward
+    easier: Hold a chair for balance
+    harder: Hold dumbbells
+  vi:
+    title: Lunge lùi
+    summary: Tập từng chân riêng, cải thiện thăng bằng, ít áp lực lên gối.
+    steps:
+      - Đứng thẳng, hai chân rộng bằng hông.
+      - Bước một chân ra sau, hạ người đến khi hai gối gập khoảng 90°.
+      - Giữ gối chân trước thẳng trên cổ chân.
+      - Đạp gót chân trước để trở về. Đổi chân.
+    mistakes:
+      - Gối chân trước đổ vào trong
+      - Nghiêng thân người quá nhiều về trước
+    easier: Vịn ghế để giữ thăng bằng
+    harder: Cầm tạ đơn

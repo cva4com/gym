@@ -1,0 +1,37 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [cardio, calves]
+secondary: [shoulders, glutes]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 30 s", intermediate: "4 × 60 s" }
+camera: true
+featured: false
+order: 5
+i18n:
+  en:
+    title: Jumping jack
+    summary: A quick full-body warm-up that raises your heart rate in seconds.
+    steps:
+      - Stand tall with feet together and arms by your sides.
+      - Jump your feet out wide while raising your arms overhead.
+      - Jump back to the start position.
+      - Keep a steady rhythm and land softly.
+    mistakes:
+      - Landing hard on the heels
+      - Arms only half raised
+    easier: Step jack (no jump)
+    harder: Seal jack
+  vi:
+    title: Nhảy dang tay chân
+    summary: Bài khởi động toàn thân giúp tăng nhịp tim chỉ sau vài giây.
+    steps:
+      - Đứng thẳng, hai chân khép, tay xuôi theo người.
+      - Bật nhảy dang rộng chân đồng thời đưa hai tay lên cao.
+      - Bật nhảy về tư thế ban đầu.
+      - Giữ nhịp đều, tiếp đất nhẹ nhàng.
+    mistakes:
+      - Tiếp đất mạnh bằng gót chân
+      - Chỉ đưa tay lên nửa chừng
+    easier: Bước dang chân, không nhảy
+    harder: Nhảy dang tay vỗ trước ngực
