@@ -4,13 +4,20 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/copy-mediapipe.mjs",
     "dev": "astro dev",
+    "prebuild": "node scripts/copy-mediapipe.mjs",
     "build": "astro build",
     "preview": "astro preview",
+    "test": "vitest run",
     "check": "astro check"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
+    "@mediapipe/tasks-vision": "^1.5.0",
     "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
   }
 }

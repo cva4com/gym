@@ -1,0 +1,258 @@
+---
+// Đếm rep bằng camera (T16, AC-22, AC-23, AC-24). Toàn bộ xử lý chạy trên máy người dùng.
+import Base from '../../../layouts/Base.astro';
+import { t, langPaths, localeInfo } from '../../../i18n/ui';
+import { href, asset } from '../../../lib/url';
+import { allExercises, exText } from '../../../lib/exercises';
+import { SUPPORTED, RULES } from '../../../lib/repcounter';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+const L = (k: string, v?: any) => t(lang, k as any, v);
+const exs = (await allExercises()).filter((e) => (SUPPORTED as string[]).includes(e.id));
+const opts = exs.map((e) => ({ id: e.id, title: exText(e, lang).title, view: RULES[e.id as keyof typeof RULES].view }));
+const cfg = {
+  lang: localeInfo(lang).hreflang,
+  wasm: asset('mediapipe/wasm'),
+  model: asset('models/pose_landmarker_lite.task'),
+  logHref: href(lang, 'log'),
+  i18n: {
+    notVisible: L('c.notVisible'), goDeeper: L('c.goDeeper'), extend: L('c.extend'), good: L('c.good'),
+    pause: L('c.pause'), resume: L('c.resume'), noCamera: L('c.noCamera'), noSupport: L('c.noSupport'), loading: L('c.loading'),
+    tipSide: L('c.tipSide'), tipFront: L('c.tipFront'),
+  },
+};
+---
+<Base lang={lang} section="counter" title={L('c.title')}>
+  <div class="wrap counter-page" data-cfg={JSON.stringify(cfg)} data-opts={JSON.stringify(opts)}>
+    <!-- 1. Giới thiệu + xin quyền -->
+    <section id="intro" class="pad">
+      <div class="shield" aria-hidden="true">🛡</div>
+      <h1 class="center">{L('c.title')}</h1>
+      <p class="muted center">{L('c.privacy')}</p>
+      <label class="field" style="margin:16px 0 10px">{L('c.pick')}
+        <select id="ex">{opts.map((o) => <option value={o.id}>{o.title}</option>)}</select>
+      </label>
+      <ol class="card tips">
+        <li>{L('c.tip1')} <span id="tipView"></span></li>
+        <li>{L('c.tip2')}</li>
+        <li>{L('c.tip3')}</li>
+        <li class="warn-li">⚠ {L('ex.safety')}</li>
+      </ol>
+      <div class="row">
+        <label class="chk"><input type="checkbox" id="voice" checked /> 🔊 {L('c.voiceOn')}</label>
+        <label class="field" style="flex-direction:row;align-items:center;gap:8px">{L('c.target')} <input id="target" type="number" min="1" max="500" value="20" style="width:80px" /></label>
+      </div>
+      <button class="btn primary full" id="startBtn" type="button">{L('c.start')}</button>
+      <p class="muted small center" id="status" aria-live="polite">{L('c.desktop')}</p>
+    </section>
+
+    <!-- 2. Đang đếm -->
+    <section id="run" hidden>
+      <div class="stage">
+        <video id="video" playsinline muted></video>
+        <canvas id="overlay"></canvas>
+        <div class="ov top">
+          <button class="chipw" id="exitBtn" type="button">{L('c.exit')}</button>
+          <span class="chipw" id="exName"></span>
+          <span style="display:flex;gap:6px"><button class="chipw" id="flipBtn" type="button" aria-label={L('c.flip')}>⟲</button><button class="chipw" id="muteBtn" type="button" aria-label={L('c.voice')}>🔊</button></span>
+        </div>
+        <div class="ov bot">
+          <div class="say" id="say" aria-hidden="true"></div>
+          <div class="big" id="count" aria-live="assertive">0</div>
+          <div class="bar"><i id="prog"></i></div>
+          <div class="ctrls">
+            <button class="rbtn ghostw" id="minusBtn" type="button" aria-label="-1">{L('c.minus')}</button>
+            <button class="rbtn white" id="pauseBtn" type="button" aria-label={L('c.pause')}>❚❚</button>
+            <button class="rbtn orange" id="finishBtn" type="button" aria-label={L('c.finish')}>■</button>
+            <button class="rbtn ghostw" id="plusBtn" type="button" aria-label="+1">{L('c.plus')}</button>
+          </div>
+          <div class="small fb" id="feedback"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Kết quả -->
+    <section id="result" class="pad" hidden>
+      <div class="shield done" aria-hidden="true">✓</div>
+      <h1 class="center">{L('c.done')}</h1>
+      <p class="muted center" id="resName"></p>
+      <div class="grid stats">
+        <div class="card stat"><b id="resReps">0</b><span class="muted small">{L('c.reps')}</span></div>
+        <div class="card stat"><b id="resTime">0:00</b><span class="muted small">{L('c.time')}</span></div>
+        <div class="card stat"><b id="resKcal">0</b><span class="muted small">{L('c.kcal')}</span></div>
+      </div>
+      <p class="muted small center">{L('c.saved')}</p>
+      <button class="btn primary full" id="againBtn" type="button">{L('c.again')}</button>
+      <a class="btn ghost full" href={href(lang, 'log')} style="margin-top:10px">{L('c.viewLog')}</a>
+    </section>
+  </div>
+</Base>
+<script>
+  import { RepCounter, type Exercise } from '../../../lib/repcounter';
+  import { addLog } from '../../../lib/log';
+
+  const root = document.querySelector<HTMLElement>('.counter-page')!;
+  const cfg = JSON.parse(root.dataset.cfg!);
+  const opts: { id: Exercise; title: string; view: 'side' | 'front' }[] = JSON.parse(root.dataset.opts!);
+  const T = cfg.i18n;
+  const $ = <E extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as E;
+  const exSel = $<HTMLSelectElement>('ex');
+  const qEx = new URLSearchParams(location.search).get('ex');
+  if (qEx && opts.some((o) => o.id === qEx)) exSel.value = qEx;
+  const tip = () => { const o = opts.find((x) => x.id === exSel.value)!; $('tipView').textContent = o.view === 'side' ? T.tipSide : T.tipFront; };
+  exSel.addEventListener('change', tip); tip();
+
+  const KCAL: Record<string, number> = { squat: 0.32, 'push-up': 0.36, crunch: 0.25, 'pull-up': 1.0, 'jumping-jack': 0.2, 'dumbbell-curl': 0.25 };
+  let landmarker: any = null, stream: MediaStream | null = null, counter: RepCounter | null = null;
+  let running = false, paused = false, raf = 0, startedAt = 0, pausedMs = 0, pauseStart = 0, facing: 'user' | 'environment' = 'user';
+  let voiceOn = true, target = 20, wakeLock: any = null, lastVideoTime = -1;
+  const video = $<HTMLVideoElement>('video'), canvas = $<HTMLCanvasElement>('overlay'), ctx = canvas.getContext('2d')!;
+
+  // ---- Giọng đọc (AC-23)
+  let actx: AudioContext | null = null;
+  function beep() { try { actx ??= new AudioContext(); const o = actx.createOscillator(), g = actx.createGain(); o.frequency.value = 880; g.gain.value = 0.2; o.connect(g); g.connect(actx.destination); o.start(); o.stop(actx.currentTime + 0.15); } catch {} }
+  function hasVoice() {
+    if (!('speechSynthesis' in window)) return false;
+    const base = cfg.lang.toLowerCase().split('-')[0];
+    return speechSynthesis.getVoices().some((v) => v.lang.toLowerCase().replace('_', '-').startsWith(base));
+  }
+  function announce(n: number) {
+    $('say').textContent = `🔊 ${n}`;
+    if (!voiceOn) return;
+    if (hasVoice()) {
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(String(n));
+      u.lang = cfg.lang; u.rate = 1.15;
+      const base = cfg.lang.toLowerCase().split('-')[0];
+      const v = speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().replace('_', '-').startsWith(base));
+      if (v) u.voice = v;
+      speechSynthesis.speak(u);
+    } else beep();
+  }
+
+  // ---- Camera + MediaPipe
+  async function loadModel() {
+    if (landmarker) return landmarker;
+    $('status').textContent = T.loading;
+    const vision = await import('@mediapipe/tasks-vision');
+    const fileset = await vision.FilesetResolver.forVisionTasks(cfg.wasm);
+    const make = (delegate: 'GPU' | 'CPU') => vision.PoseLandmarker.createFromOptions(fileset, {
+      baseOptions: { modelAssetPath: cfg.model, delegate }, runningMode: 'VIDEO', numPoses: 1,
+      minPoseDetectionConfidence: 0.5, minPosePresenceConfidence: 0.5, minTrackingConfidence: 0.5,
+    });
+    try { landmarker = await make('GPU'); } catch { landmarker = await make('CPU'); }
+    return landmarker;
+  }
+  async function openCamera() {
+    stream?.getTracks().forEach((t) => t.stop());
+    stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, width: { ideal: 640 }, height: { ideal: 480 } }, audio: false });
+    video.srcObject = stream; await video.play();
+    video.classList.toggle('mirror', facing === 'user'); canvas.classList.toggle('mirror', facing === 'user');
+  }
+  const EDGES = [[11, 12], [11, 13], [13, 15], [12, 14], [14, 16], [11, 23], [12, 24], [23, 24], [23, 25], [25, 27], [24, 26], [26, 28]];
+  function draw(lm: any[] | undefined) {
+    canvas.width = video.videoWidth; canvas.height = video.videoHeight;
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    if (!lm) return;
+    const W = canvas.width, H = canvas.height;
+    ctx.lineWidth = Math.max(3, W / 160); ctx.strokeStyle = '#3CCB9A'; ctx.fillStyle = '#fff';
+    for (const [a, b] of EDGES) { if ((lm[a].visibility ?? 1) < 0.4 || (lm[b].visibility ?? 1) < 0.4) continue; ctx.beginPath(); ctx.moveTo(lm[a].x * W, lm[a].y * H); ctx.lineTo(lm[b].x * W, lm[b].y * H); ctx.stroke(); }
+    for (const i of [11, 12, 13, 14, 15, 16, 23, 24, 25, 26, 27, 28]) { if ((lm[i].visibility ?? 1) < 0.4) continue; ctx.beginPath(); ctx.arc(lm[i].x * W, lm[i].y * H, ctx.lineWidth * 1.4, 0, 7); ctx.fill(); }
+  }
+  function loop() {
+    if (!running) return;
+    raf = requestAnimationFrame(loop);
+    if (paused || video.readyState < 2 || video.currentTime === lastVideoTime) return;
+    lastVideoTime = video.currentTime;
+    const now = performance.now();
+    const res = landmarker.detectForVideo(video, now);
+    const lm = res?.landmarks?.[0];
+    draw(lm);
+    const r = counter!.push(lm, now);
+    if (r.repped) { $('count').textContent = String(r.count); announce(r.count); progress(); if (r.count === target) navigator.vibrate?.(200); }
+    $('feedback').textContent = r.feedback === 'not-visible' ? T.notVisible : r.feedback === 'go-deeper' ? T.goDeeper : r.feedback === 'extend' ? T.extend : T.good;
+  }
+  function progress() { $('prog').style.width = `${Math.min(100, (counter!.count / target) * 100)}%`; }
+
+  async function start() {
+    if (!navigator.mediaDevices?.getUserMedia) { $('status').textContent = T.noSupport; return; }
+    voiceOn = $<HTMLInputElement>('voice').checked; target = Math.max(1, Number($<HTMLInputElement>('target').value) || 20);
+    // iOS: phải "mở khoá" âm thanh trong thao tác bấm của người dùng
+    try { speechSynthesis.speak(new SpeechSynthesisUtterance('')); } catch {} try { actx ??= new AudioContext(); actx.resume(); } catch {}
+    $<HTMLButtonElement>('startBtn').disabled = true;
+    try { await openCamera(); } catch { $('status').textContent = T.noCamera; $<HTMLButtonElement>('startBtn').disabled = false; return; }
+    try { await loadModel(); } catch (e) { console.error(e); $('status').textContent = T.noSupport; $<HTMLButtonElement>('startBtn').disabled = false; return; }
+    $<HTMLButtonElement>('startBtn').disabled = false;
+    $('status').textContent = '';
+    counter = new RepCounter(exSel.value as Exercise);
+    $('exName').textContent = `${opts.find((o) => o.id === exSel.value)!.title} · ${target}`;
+    $('count').textContent = '0'; $('say').textContent = ''; progress();
+    $('muteBtn').textContent = voiceOn ? '🔊' : '🔇';
+    $('intro').hidden = true; $('result').hidden = true; $('run').hidden = false;
+    document.body.classList.add('counting');
+    running = true; paused = false; startedAt = performance.now(); pausedMs = 0; lastVideoTime = -1;
+    try { wakeLock = await (navigator as any).wakeLock?.request('screen'); } catch {}
+    loop();
+  }
+  function stopCamera() {
+    running = false; cancelAnimationFrame(raf);
+    stream?.getTracks().forEach((t) => t.stop()); stream = null;
+    try { wakeLock?.release(); } catch {} wakeLock = null;
+    document.body.classList.remove('counting');
+  }
+  function finish() {
+    const secs = Math.round((performance.now() - startedAt - pausedMs - (paused ? performance.now() - pauseStart : 0)) / 1000);
+    const reps = counter?.count ?? 0;
+    stopCamera();
+    if (reps > 0) addLog({ ex: counter!.exercise, reps, seconds: secs, source: 'camera' });
+    $('resName').textContent = `${opts.find((o) => o.id === counter!.exercise)!.title} · ${new Date().toLocaleTimeString(cfg.lang, { hour: '2-digit', minute: '2-digit' })}`;
+    $('resReps').textContent = String(reps);
+    $('resTime').textContent = `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`;
+    $('resKcal').textContent = `~${Math.max(0, Math.round(reps * (KCAL[counter!.exercise] ?? 0.3)))}`;
+    $('run').hidden = true; $('result').hidden = false;
+  }
+  $('startBtn').addEventListener('click', start);
+  $('againBtn').addEventListener('click', start);
+  $('finishBtn').addEventListener('click', finish);
+  $('exitBtn').addEventListener('click', () => { stopCamera(); $('run').hidden = true; $('intro').hidden = false; });
+  $('pauseBtn').addEventListener('click', () => {
+    paused = !paused;
+    if (paused) pauseStart = performance.now(); else pausedMs += performance.now() - pauseStart;
+    $('pauseBtn').textContent = paused ? '▶' : '❚❚'; $('pauseBtn').setAttribute('aria-label', paused ? T.resume : T.pause);
+    if (paused) $('feedback').textContent = T.pause;
+  });
+  $('minusBtn').addEventListener('click', () => { counter?.correct(-1); $('count').textContent = String(counter?.count ?? 0); progress(); });
+  $('plusBtn').addEventListener('click', () => { counter?.correct(1); $('count').textContent = String(counter?.count ?? 0); progress(); });
+  $('muteBtn').addEventListener('click', () => { voiceOn = !voiceOn; $('muteBtn').textContent = voiceOn ? '🔊' : '🔇'; });
+  $('flipBtn').addEventListener('click', async () => { facing = facing === 'user' ? 'environment' : 'user'; try { await openCamera(); } catch {} });
+  document.addEventListener('visibilitychange', async () => { if (document.visibilityState === 'visible' && running) { try { wakeLock = await (navigator as any).wakeLock?.request('screen'); } catch {} } });
+  if ('speechSynthesis' in window) speechSynthesis.getVoices();
+</script>
+<style>
+  .counter-page{max-width:520px}
+  .pad{padding:22px 0}.center{text-align:center}
+  .shield{width:84px;height:84px;border-radius:24px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:40px;margin:16px auto}
+  .shield.done{background:var(--brand-soft);color:var(--brand)}
+  .tips{padding:8px 16px 8px 34px;margin:12px 0;font-size:14px}.tips li{padding:6px 0;border-bottom:1px solid var(--border)}.tips li:last-child{border:0}
+  .warn-li{list-style:none;margin-inline-start:-18px}
+  .row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0 14px}
+  .chk{display:flex;gap:8px;align-items:center;font-size:14px}.chk input{accent-color:var(--brand);width:18px;height:18px}
+  .full{width:100%;justify-content:center}
+  .stats{grid-template-columns:repeat(3,1fr);margin:18px 0}.stat{padding:14px;text-align:center}.stat b{font-size:28px;display:block}
+  #run{position:fixed;inset:0;z-index:50;background:#000}
+  .stage{position:absolute;inset:0;overflow:hidden}
+  #video,#overlay{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  :global(.mirror){transform:scaleX(-1)}
+  .ov{position:absolute;left:0;right:0;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;color:#fff}
+  .ov.top{top:0;background:linear-gradient(#000a,#0000);padding-top:calc(14px + env(safe-area-inset-top))}
+  .ov.bot{bottom:0;background:linear-gradient(#0000,#000d);flex-direction:column;gap:12px;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+  .chipw{background:#ffffff26;color:#fff;border:0;border-radius:999px;padding:6px 12px;font-size:14px;cursor:pointer}
+  .big{font-size:120px;font-weight:800;line-height:1;text-shadow:0 4px 20px #0008;font-variant-numeric:tabular-nums}
+  .say:empty{visibility:hidden}.say{background:#ffffff22;border-radius:999px;padding:4px 14px;font-size:15px;min-height:28px}
+  .bar{width:80%;height:8px;background:#ffffff33;border-radius:9px}.bar i{display:block;height:100%;width:0;background:#3CCB9A;border-radius:9px;transition:width .2s}
+  .ctrls{display:flex;gap:18px;align-items:center}
+  .rbtn{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:20px;border:0;cursor:pointer;font-weight:700}
+  .ghostw{background:#ffffff26;color:#fff}.white{background:#fff;color:#111}.orange{background:#FF7A3D;color:#111}
+  .fb{opacity:.85;min-height:18px}
+  :global(body.counting) :global(.tabbar),:global(body.counting) :global(header.top){display:none}
+</style>

@@ -63,6 +63,20 @@ const en = {
   '404.title': 'Page not found', '404.text': 'The page you are looking for does not exist.', '404.home': 'Go to home page',
   'soon.title': 'Coming soon', 'soon.text': 'This section is part of the next phase of Gym A4.',
   'mt.notice': 'Machine translation',
+  'c.title': 'Camera rep counter', 'c.pick': 'Exercise', 'c.privacy': 'Video is processed only on your phone. It is never uploaded or recorded.',
+  'c.tip1': 'Place your phone about 2 m away so your whole body is in the frame.', 'c.tipSide': 'Film from the side (about 45°).', 'c.tipFront': 'Face the camera.',
+  'c.tip2': 'Choose a well-lit spot with a plain background.', 'c.tip3': 'Turn the sound on to hear the count.',
+  'c.voice': 'Voice', 'c.voiceOn': 'Count out loud', 'c.target': 'Target reps', 'c.start': 'Allow camera and start',
+  'c.loading': 'Loading pose detector (about 6 MB the first time)…', 'c.noCamera': 'Camera not available. Please allow camera access in your browser settings and try again.',
+  'c.noSupport': 'This browser cannot run the rep counter. Try the latest Chrome or Safari.',
+  'c.notVisible': 'Step back so your whole body is visible', 'c.goDeeper': 'Go a bit deeper to count', 'c.extend': 'Good, now return fully', 'c.good': 'Good form',
+  'c.exit': '✕ Exit', 'c.flip': 'Switch camera', 'c.pause': 'Pause', 'c.resume': 'Resume', 'c.finish': 'Finish', 'c.minus': '−1', 'c.plus': '+1',
+  'c.done': 'Done!', 'c.reps': 'reps', 'c.time': 'time', 'c.kcal': 'kcal (est.)', 'c.again': 'Next set', 'c.viewLog': 'View log', 'c.saved': 'Saved to the log on this device.',
+  'c.paused': 'Paused', 'c.desktop': 'Works best on a phone, but you can also use a laptop webcam.',
+  'log.title': 'Workout log', 'log.lead': 'Stored only on this device. Export a file to move it to another device.',
+  'log.thisWeek': 'This week', 'log.sessions': 'sessions', 'log.totalReps': 'total reps', 'log.empty': 'No workouts yet. Use the camera counter or add a set manually.',
+  'log.add': 'Add a set', 'log.export': 'Export file', 'log.import': 'Import file', 'log.clear': 'Delete all', 'log.confirmClear': 'Delete all workouts on this device?',
+  'log.imported': '{n} entries imported.', 'log.badFile': 'This file is not a Gym A4 log.', 'log.delete': 'Delete', 'log.week': 'Week of {d}', 'log.month': 'By month',
 };
 type Dict = typeof en;
 export type UIKey = keyof Dict;
@@ -124,6 +138,20 @@ const vi: Partial<Dict> = {
   '404.title': 'Không tìm thấy trang', '404.text': 'Trang bạn tìm không tồn tại.', '404.home': 'Về trang chủ',
   'soon.title': 'Sắp có', 'soon.text': 'Mục này thuộc giai đoạn tiếp theo của Gym A4.',
   'mt.notice': 'Bản dịch tự động',
+  'c.title': 'Đếm rep bằng camera', 'c.pick': 'Bài tập', 'c.privacy': 'Hình ảnh chỉ được xử lý ngay trên điện thoại của bạn, không gửi đi đâu và không được lưu lại.',
+  'c.tip1': 'Đặt điện thoại cách khoảng 2 m, thấy toàn thân.', 'c.tipSide': 'Quay từ bên cạnh (nghiêng khoảng 45°).', 'c.tipFront': 'Đứng đối diện camera.',
+  'c.tip2': 'Chọn nơi đủ sáng, nền không quá rối.', 'c.tip3': 'Bật âm thanh để nghe đếm "một, hai, ba…".',
+  'c.voice': 'Giọng', 'c.voiceOn': 'Đọc số thành tiếng', 'c.target': 'Mục tiêu (lần)', 'c.start': 'Cho phép camera và bắt đầu',
+  'c.loading': 'Đang tải bộ nhận dạng tư thế (lần đầu khoảng 6 MB)…', 'c.noCamera': 'Không mở được camera. Hãy cho phép quyền camera trong cài đặt trình duyệt rồi thử lại.',
+  'c.noSupport': 'Trình duyệt này chưa chạy được chức năng đếm rep. Hãy dùng Chrome hoặc Safari bản mới.',
+  'c.notVisible': 'Lùi ra xa để thấy toàn thân', 'c.goDeeper': 'Xuống sâu hơn một chút để được tính', 'c.extend': 'Tốt, giờ trở về hết biên độ', 'c.good': 'Tư thế tốt',
+  'c.exit': '✕ Thoát', 'c.flip': 'Đổi camera', 'c.pause': 'Tạm dừng', 'c.resume': 'Tiếp tục', 'c.finish': 'Kết thúc', 'c.minus': '−1', 'c.plus': '+1',
+  'c.done': 'Hoàn thành!', 'c.reps': 'lần', 'c.time': 'thời gian', 'c.kcal': 'kcal (ước tính)', 'c.again': 'Tập hiệp tiếp theo', 'c.viewLog': 'Xem nhật ký', 'c.saved': 'Đã lưu vào nhật ký trên máy này.',
+  'c.paused': 'Đang tạm dừng', 'c.desktop': 'Dùng trên điện thoại là tốt nhất, nhưng webcam máy tính cũng được.',
+  'log.title': 'Nhật ký tập', 'log.lead': 'Chỉ lưu trên máy này. Xuất file để chuyển sang máy khác.',
+  'log.thisWeek': 'Tuần này', 'log.sessions': 'buổi', 'log.totalReps': 'tổng số lần', 'log.empty': 'Chưa có buổi tập nào. Hãy dùng đếm rep bằng camera hoặc thêm hiệp bằng tay.',
+  'log.add': 'Thêm hiệp', 'log.export': 'Xuất file', 'log.import': 'Nhập file', 'log.clear': 'Xóa tất cả', 'log.confirmClear': 'Xóa toàn bộ nhật ký tập trên máy này?',
+  'log.imported': 'Đã nhập {n} bản ghi.', 'log.badFile': 'File này không phải nhật ký Gym A4.', 'log.delete': 'Xóa', 'log.week': 'Tuần từ {d}', 'log.month': 'Theo tháng',
 };
 
 const dicts: Record<string, Partial<Dict>> = { en, vi };

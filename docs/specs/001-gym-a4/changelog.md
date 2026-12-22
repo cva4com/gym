@@ -102,6 +102,7 @@ Github Pages sau này có thể sẽ chuyển sang Cloudflare Pages
 - test: tạo Checklist FE, PWA/Camera, Nội dung, Triển khai
 
 ## Nhật ký triển khai
+- 2026-12-22 13:15 — T15, T16, T14 hoàn thành (Opus 5.5). Thêm Vitest, 13 test đạt. Workflow chạy `npm test` trước build
 - 2026-12-22 00:10 — T2, T4, T5, T6, T7, T8, T9, T13, T23, T26, T27 hoàn thành; T21 16/60 bài (Opus 5.5) · CR-3. Còn T15–T16 (đếm rep camera)
 - 2026-12-21 23:47 — Người dùng duyệt mockup M1–M5, yêu cầu lưu vào G:\GitHub\gym và bắt đầu code FE/UI
 - 2026-12-21 23:47 — Chốt hình vector, cấu hình đổi được (Opus 5.5) · CR-3

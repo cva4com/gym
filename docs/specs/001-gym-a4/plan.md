@@ -153,17 +153,17 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 #### T13. Hẹn giờ HIIT/Tabata, BMI, TDEE, 1RM `[SONNET]`
 - **AC:** AC-25 · **Công sức:** 3 · **Phụ thuộc:** T6 · **Trạng thái:** ✅ Hoàn thành
 #### T14. Nhật ký tập trên máy, xuất/nhập/xóa `[SONNET]`
-- **AC:** AC-26 · **Công sức:** 3 · **Phụ thuộc:** T6 · **Trạng thái:** ⬜ Chưa làm
+- **AC:** AC-26 · **Công sức:** 3 · **Phụ thuộc:** T6 · **Trạng thái:** ✅ Hoàn thành (localStorage, xuất/nhập JSON, biểu đồ tuần)
 #### T15. Thuật toán đếm rep 6 bài `[OPUS]`
 - **AC:** AC-22 · **Công sức:** 8 · **Phụ thuộc:** T1
 - **Lý do cần Opus:** thuật toán phức tạp, cần đo đạc độ chính xác
 - **Mô tả:** module thuần (không phụ thuộc giao diện): nhận điểm khớp → trả số lần; bộ dữ liệu test bằng video mẫu.
 - **Tiêu chí hoàn thành:** sai số ≤ 1/20 trên bộ video mẫu cho cả 6 bài.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành (src/lib/repcounter.ts, 13 test tự động đạt; cần test trên điện thoại thật CAM-3…CAM-9)
 #### T16. Màn hình camera, giọng đọc đa ngôn ngữ `[OPUS]`
 - **AC:** AC-22, AC-23, AC-24 · **Công sức:** 5 · **Phụ thuộc:** T13, T15
 - **Lý do cần Opus:** quyền camera, hiệu năng trên điện thoại yếu, khác biệt iOS/Android khó debug
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành (MediaPipe Pose Landmarker lite tự host, giọng đọc Web Speech, Wake Lock, sửa số ±1)
 
 ### Phần FE / UI — Mua sắm, PWA
 #### T17. Quy tắc chọn sàn affiliate theo quốc gia + danh sách chương trình cần đăng ký `[OPUS]`

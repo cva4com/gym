@@ -9,4 +9,4 @@ export const NAV: { key: UIKey; path: string; section: string; ready: boolean }[
   { key: 'nav.tools', path: 'tools', section: 'tools', ready: true },
   { key: 'nav.shop', path: 'shop', section: 'shop', ready: false },
 ];
-export const SOON_SECTIONS = NAV.filter((n) => !n.ready).map((n) => n.path).concat(['counter', 'log']);
+export const SOON_SECTIONS = NAV.filter((n) => !n.ready).map((n) => n.path);

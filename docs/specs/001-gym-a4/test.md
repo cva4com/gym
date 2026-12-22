@@ -3,14 +3,15 @@
 - Đồng bộ với spec: CR-3
 
 ## Test tự động
-- **Framework:** dự án mới, chưa có. Đề xuất **Vitest** (logic: đếm rep, trình tạo lịch, công cụ tính, chọn sàn affiliate) và **Playwright** (kiểm tra giao diện, i18n, theme). Chỉ thêm khi bắt đầu T2, sau khi anh/chị đồng ý.
+- **Framework:** **Vitest** (đã thêm). Playwright cho e2e: chưa thêm.
+- **Đã có:** `tests/repcounter.test.ts`: 13 test (góc khớp; 6 bài × 20 lần đếm đúng 19–21; đứng yên, xuống nửa chừng, khuất khung, nhiễu 1 khung không đếm; cuốn tạ luân phiên; sửa số không âm). Kết quả 2026-12-22: 13/13 đạt.
 - **Test sẽ viết:**
   - Đếm rep: cho chuỗi điểm khớp ghi sẵn từ video mẫu → số lần đúng, cho cả 6 bài (AC-22)
   - Công cụ BMI/TDEE/1RM: so với công thức chuẩn (AC-25)
   - Trình tạo lịch: không xếp bài cần dụng cụ người dùng không có (AC-16)
   - Chọn sàn affiliate theo quốc gia và dự phòng (AC-28)
   - Mọi trang build ra đều có hreflang đủ 20 ngôn ngữ; không có link thiếu tiền tố `/gym` (AC-1, AC-13)
-- **Lệnh chạy:** `npm test` (Vitest), `npx playwright test`
+- **Lệnh chạy:** `npm test` (chạy cả trong GitHub Actions trước khi build)
 
 ## Kiểm thử tự động — Bruno
 Không áp dụng: Gym A4 là site tĩnh, không có API riêng.
