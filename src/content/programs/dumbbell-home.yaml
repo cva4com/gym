@@ -1,0 +1,27 @@
+places: [home, gym]
+equipment: [dumbbell]
+level: intermediate
+minutes: 25
+rest: 60
+figure: dumbbell-curl
+order: 5
+sessions:
+  a: [squat, dumbbell-shoulder-press, push-up, dumbbell-curl, superman, plank]
+  b: [reverse-lunge, glute-bridge, dumbbell-shoulder-press, dumbbell-curl, crunch]
+weeks:
+  - days: [0, 2, 4]
+    plan: [a, b, a]
+    sets: { squat: "3 × 15", dumbbell-shoulder-press: "3 × 8", push-up: "3 × 10", dumbbell-curl: "3 × 10", superman: "3 × 12", plank: "3 × 30 s", reverse-lunge: "3 × 8 each leg", glute-bridge: "3 × 15", crunch: "3 × 15" }
+  - plan: [b, a, b]
+    sets: { dumbbell-shoulder-press: "3 × 10", dumbbell-curl: "3 × 12" }
+  - plan: [a, b, a]
+    sets: { squat: "3 × 20", push-up: "3 × 12", superman: "3 × 15", plank: "3 × 40 s", reverse-lunge: "3 × 10 each leg", glute-bridge: "3 × 20" }
+  - plan: [b, a, b]
+    sets: { dumbbell-shoulder-press: "4 × 8", dumbbell-curl: "4 × 10", crunch: "3 × 20" }
+  - plan: [a, b, a]
+    sets: { push-up: "4 × 12", reverse-lunge: "3 × 12 each leg", plank: "3 × 50 s" }
+  - plan: [b, a, b]
+    sets: { dumbbell-shoulder-press: "4 × 10", dumbbell-curl: "4 × 12", squat: "4 × 20", plank: "3 × 60 s" }
+i18n:
+  en: { title: Dumbbells at home, summary: Full-body training three times a week with one pair of dumbbells. }
+  vi: { title: Tạ đơn tại nhà 3 buổi, summary: "Tập toàn thân 3 buổi mỗi tuần với một cặp tạ đơn." }

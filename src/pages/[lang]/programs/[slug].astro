@@ -1,0 +1,107 @@
+---
+// Chi tiết chương trình và tiến độ (T10, AC-16, mockup M7).
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import SessionStyles from '../../../components/SessionStyles.astro';
+import { t, stringsFor, useT, ENABLED_LOCALES } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { allExercises } from '../../../lib/exercises';
+import { durationText, exView, perWeek, programText, type Program } from '../../../lib/programView';
+import { programSessions } from '../../../lib/programs';
+import { dayName, sessionHtml } from '../../../lib/session';
+import type { T } from '../../../lib/strings';
+import { WARMUP } from '../../../lib/planner';
+export async function getStaticPaths() {
+  const programs = await getCollection('programs');
+  return ENABLED_LOCALES.flatMap((l) => programs.map((p) => ({ params: { lang: l.code, slug: p.id }, props: { p } })));
+}
+const { lang } = Astro.params as { lang: string };
+const { p } = Astro.props as { p: Program };
+const d = p.data, tx = programText(p, lang);
+const exs = new Map((await allExercises()).map((e) => [e.id, e]));
+const sessions = programSessions(p.id, d);
+const weeks = d.weeks.map((_, w) => sessions.filter((s) => s.week === w));
+const levels = ['beginner', 'intermediate', 'advanced'];
+const html = (s: (typeof sessions)[number]) => sessionHtml(useT(lang) as T, {
+  index: s.index, title: `${t(lang, 'pg.sessionN', { n: s.index + 1 })} · ${dayName(lang, s.day)}`,
+  meta: [t(lang, 'pg.warmup', { n: WARMUP }), t(lang, 'pg.rest', { n: d.rest })],
+  items: s.items.map((i) => { const ex = exs.get(i.id)!; return { ex: exView(ex, lang), sets: i.sets, stretch: levels.indexOf(ex.data.level) > levels.indexOf(d.level) }; }),
+}, href(lang, 'counter'));
+---
+<Base lang={lang} section="programs" title={tx.title} description={tx.summary}>
+  <div class="wrap" style="padding-top:18px">
+    <a class="muted small" href={href(lang, 'programs')}>{t(lang, 'ui.back')} · {t(lang, 'pg.title')}</a>
+    <h1 style="margin-top:8px">{tx.title}</h1><p class="muted" style="margin:0">{tx.summary}</p>
+    <div class="g" id="program" data-id={p.id} data-strings={JSON.stringify(stringsFor(lang, 'pg.'))}>
+      <div>
+        <div class="chips" role="group" aria-label={t(lang, 'pg.week')}>{weeks.map((_, w) => <button class="pill" type="button" data-week={w} aria-pressed={String(w === 0)}>{t(lang, 'pg.weekN', { n: w + 1 })}</button>)}</div>
+        {weeks.map((list, w) => <div class="days" data-days={w} hidden={w > 0} set:html={list.map(html).join('')} />)}
+      </div>
+      <aside class="card side">
+        <dl>
+          <div><dt>{t(lang, 'pg.length')}</dt><dd>{durationText(p, lang)}</dd></div>
+          <div><dt>{t(lang, 'pg.sessions')}</dt><dd>{t(lang, 'pg.perWeek', { n: perWeek(p) })}</dd></div>
+          <div><dt>{t(lang, 'pg.each')}</dt><dd>{t(lang, 'pg.about', { n: d.minutes })}</dd></div>
+          <div><dt>{t(lang, 'ex.equipment')}</dt><dd>{d.equipment.map((e) => t(lang, `eq.${e}`)).join(', ')}</dd></div>
+          <div><dt>{t(lang, 'f.level')}</dt><dd>{t(lang, `lvl.${d.level}`)}</dd></div>
+          <div id="progress" hidden><dt>{t(lang, 'pg.progress')}</dt><dd aria-live="polite"></dd></div>
+        </dl>
+        <button class="btn primary wide" type="button" id="follow">{t(lang, 'pg.follow')}</button>
+        <button class="btn ghost wide" type="button" id="stop" hidden>{t(lang, 'pg.stop')}</button>
+        <p class="warn">⚠ {t(lang, 'ex.safety')}</p>
+      </aside>
+    </div>
+  </div>
+  <SessionStyles />
+</Base>
+<script>
+  import { fromStrings } from '../../../lib/strings';
+  import { beginSession, doneSet, nextSession, readActive, startProgram, stopActive, type Active } from '../../../lib/active';
+  import { bindSessions } from '../../../lib/follow';
+  const root = document.getElementById('program')!, id = root.dataset.id!, t = fromStrings(JSON.parse(root.dataset.strings!));
+  const cards = [...root.querySelectorAll<HTMLElement>('[data-session]')], all = cards.map((c) => Number(c.dataset.session));
+  const tabs = [...root.querySelectorAll<HTMLButtonElement>('[data-week]')], lists = [...root.querySelectorAll<HTMLElement>('[data-days]')];
+  const $ = (x: string) => document.getElementById(x)!;
+  const mine = () => { const a = readActive(); return a?.kind === 'program' && a.id === id ? a : null; };
+  let active: Active | null = mine();
+
+  function showWeek(w: string) {
+    tabs.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.week === w)));
+    lists.forEach((l) => { l.hidden = l.dataset.days !== w; });
+  }
+  const weekOf = (i: number) => (document.getElementById(`s${i}`)?.parentElement as HTMLElement | null)?.dataset.days ?? '0';
+  function render() {
+    bindSessions(root, t, active, (a) => { active = a; render(); });
+    const done = active ? doneSet(active) : new Set<number>();
+    tabs.forEach((b) => {
+      const list = [...lists[Number(b.dataset.week)].querySelectorAll<HTMLElement>('[data-session]')];
+      b.textContent = t('pg.weekN', { n: Number(b.dataset.week) + 1 }) + (list.every((c) => done.has(Number(c.dataset.session))) ? ' ✓' : '');
+    });
+    $('progress').hidden = !active;
+    $('progress').querySelector('dd')!.textContent = t('pg.doneOf', { a: done.size, b: all.length });
+    $('follow').hidden = !!active; $('stop').hidden = !active;
+  }
+  function openNext(start = false) {
+    if (!active) return;
+    const next = active.now?.i ?? nextSession(active, all);
+    if (next === null) return showWeek(tabs[tabs.length - 1].dataset.week!);
+    if (start) { active = beginSession(active, next); render(); }
+    showWeek(weekOf(next));
+    if (start) document.getElementById(`s${next}`)?.scrollIntoView({ block: 'start' });
+  }
+  tabs.forEach((b) => b.addEventListener('click', () => showWeek(b.dataset.week!)));
+  $('follow').addEventListener('click', () => {
+    if (readActive() && !confirm(t('pg.confirmReplace'))) return;
+    active = startProgram(id); render(); openNext();
+  });
+  $('stop').addEventListener('click', () => { if (confirm(t('pg.confirmStop'))) { stopActive(); active = null; render(); } });
+  render();
+  openNext(new URLSearchParams(location.search).has('start'));
+</script>
+<style>
+  .g{display:grid;grid-template-columns:1fr 320px;gap:26px;margin-top:16px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .days{display:grid;gap:14px}.days[hidden]{display:none}
+  .side{padding:16px;align-self:start;position:sticky;top:80px}.side dl{margin:0 0 14px}.side dl div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--border);font-size:14px}.side dt{color:var(--muted)}.side dd{margin:0;font-weight:600;text-align:end}
+  .wide{width:100%;justify-content:center}.side .warn{margin:14px 0 0}
+  @media (max-width:760px){.g{grid-template-columns:1fr}.side{order:-1;position:static}}
+</style>

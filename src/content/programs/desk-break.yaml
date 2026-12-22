@@ -1,0 +1,19 @@
+places: [office]
+equipment: [bench]
+level: beginner
+minutes: 10
+rest: 30
+figure: desk-push-up
+order: 2
+sessions:
+  a: [wall-sit, calf-raise, desk-push-up]
+  b: [squat, bench-dip]
+weeks:
+  - days: [0, 1, 2, 3, 4]
+    plan: [a, b, a, b, a]
+    sets: { wall-sit: "2 × 20 s", calf-raise: "2 × 15", desk-push-up: "2 × 8", squat: "2 × 12", bench-dip: "2 × 6" }
+  - plan: [b, a, b, a, b]
+    sets: { wall-sit: "3 × 20 s", calf-raise: "3 × 15", desk-push-up: "2 × 10", squat: "3 × 12", bench-dip: "3 × 8" }
+i18n:
+  en: { title: Office movement break, summary: "Get up and move right next to your desk, no change of clothes needed." }
+  vi: { title: Nghỉ giữa giờ văn phòng, summary: "Đứng dậy vận động ngay cạnh bàn, không cần thay đồ." }

@@ -1,0 +1,21 @@
+places: [outdoor]
+equipment: [pullupbar, bench]
+level: beginner
+minutes: 20
+rest: 60
+figure: pull-up
+order: 4
+sessions:
+  a: [pull-up, push-up, squat, plank]
+  b: [pull-up, bench-dip, reverse-lunge, plank]
+  c: [pull-up, push-up, squat, calf-raise]
+weeks:
+  - days: [0, 2, 4]
+    plan: [a, b, c]
+    sets: { pull-up: "3 × 2–3", push-up: "2 × 8", squat: "2 × 12", plank: "2 × 20 s", bench-dip: "2 × 8", reverse-lunge: "2 × 8 each leg", calf-raise: "2 × 15" }
+  - sets: { pull-up: "3 × 3–5", push-up: "3 × 8", squat: "3 × 12", plank: "3 × 20 s", bench-dip: "3 × 8", reverse-lunge: "3 × 8 each leg", calf-raise: "3 × 15" }
+  - sets: { pull-up: "4 × 3–5", push-up: "3 × 10", squat: "3 × 15", plank: "3 × 30 s", bench-dip: "3 × 10" }
+  - sets: { pull-up: "4 × 4–6", push-up: "3 × 12", plank: "3 × 40 s", bench-dip: "3 × 12", reverse-lunge: "3 × 10 each leg", calf-raise: "3 × 20" }
+i18n:
+  en: { title: Park pull-ups for beginners, summary: "From slow lowers to your first pull-up, at the nearest park." }
+  vi: { title: Xà đơn công viên cho người mới, summary: "Từ hạ người chậm đến lần kéo xà đầu tiên, tập ngay ở công viên gần nhà." }

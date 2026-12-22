@@ -7,10 +7,12 @@
 - **Đã có:** `tests/repcounter.test.ts`: 13 test (góc khớp; 6 bài × 20 lần đếm đúng 19–21; đứng yên, xuống nửa chừng, khuất khung, nhiễu 1 khung không đếm; cuốn tạ luân phiên; sửa số không âm). Kết quả 2026-12-22: 13/13 đạt.
 - `tests/shop.test.ts`: 12 test (link theo quốc gia, nhãn affiliate, đoán quốc gia). Kết quả 2026-12-22: 12/12 đạt.
 - **Đã chạy bằng Chrome tự động, máy chủ giả lập GitHub Pages (2026-12-22 23:18):** cửa hàng VN/US, lọc, nhớ quốc gia, 360px không tràn; đủ điều kiện cài PWA; tắt máy chủ vẫn mở được trang đã xem, công cụ, nhật ký, đếm rep (camera giả); nâng phiên bản dọn cache cũ. Tất cả đạt. Script không nằm trong repo.
+- `tests/planner.test.ts`: 11 test, gồm 3.600 tổ hợp lựa chọn đều đúng nơi tập, dụng cụ, thời lượng, số buổi. Kết quả 2026-12-22: 11/11 đạt (tổng 36/36).
+- `tests/programs.test.ts`: 11 test (dữ liệu 5 chương trình đúng bài, nơi tập, dụng cụ, thời lượng; tiến độ, sang tuần mới, dữ liệu hỏng; dịch số hiệp). Kết quả 2026-12-22: 11/11 đạt (tổng 47/47).
+- **Đã chạy bằng Chrome tự động (2026-12-22 23:52):** lọc, theo chương trình, tập và hoàn thành buổi, bỏ đánh dấu, tải lại vẫn giữ; tạo lịch, đổi bài, lưu, hỏi trước khi thay lịch; 360px không tràn; mở danh sách và tạo lịch khi tắt máy chủ.
 - **Test sẽ viết:**
   - Đếm rep: cho chuỗi điểm khớp ghi sẵn từ video mẫu → số lần đúng, cho cả 6 bài (AC-22)
   - Công cụ BMI/TDEE/1RM: so với công thức chuẩn (AC-25)
-  - Trình tạo lịch: không xếp bài cần dụng cụ người dùng không có (AC-16)
   - Mọi trang build ra đều có hreflang đủ 20 ngôn ngữ; không có link thiếu tiền tố `/gym` (AC-1, AC-13)
 - **Lệnh chạy:** `npm test` (chạy cả trong GitHub Actions trước khi build)
 
@@ -53,6 +55,8 @@ Lần test gần nhất: chưa test
 | FE-26 | Chi tiết "Hít đất": ngực tô đỏ (cơ chính), vai trước và tay sau tô cam nhạt (cơ phụ), có mặt trước và sau (AC-31) | ⬜ Chưa test | | |
 | FE-27 | Đổi cấu hình `illustrations` sang giá trị khác và build lại → hình đổi theo, trang không lỗi; bài chưa có hình mới tự dùng hình vector (AC-32) | ⬜ Chưa test | | |
 | FE-15 | Tạo lịch: mục tiêu giảm mỡ, nơi tập văn phòng, không dụng cụ, 3 buổi/tuần → lịch chỉ có bài tay không, đủ 3 buổi (AC-16) | ⬜ Chưa test | | |
+| FE-29 | Mở "Xà đơn công viên cho người mới" → bấm "Theo chương trình này" → "Bắt đầu", đánh dấu vài bài, "Hoàn thành buổi" → tiến độ 1/12, trang danh sách hiện thẻ "Đang theo" (AC-16) | ⬜ Chưa test | | |
+| FE-30 | Tạo lịch, lưu, đóng rồi mở lại trình duyệt → lịch và tiến độ còn nguyên; tạo lịch khác → hỏi trước khi thay (AC-16) | ⬜ Chưa test | | |
 | FE-16 | Mục Xu hướng có cả nhóm truyền thống và hiện đại (AC-17) | ⬜ Chưa test | | |
 | FE-17 | Mục Đối tượng có đủ 6 nhóm (AC-18) | ⬜ Chưa test | | |
 | FE-18 | Blog có bài, ảnh, video; video chỉ tải khi bấm; mục Dinh dưỡng có thực đơn cho 3 mục tiêu (AC-19) | ⬜ Chưa test | | |

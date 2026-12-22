@@ -130,7 +130,11 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 #### T10. Chương trình tập mẫu + trình tạo lịch tập `[OPUS]`
 - **AC:** AC-16 · **Công sức:** 5 · **Phụ thuộc:** T7, T8
 - **Lý do cần Opus:** logic nhiều điều kiện chồng chéo (mục tiêu, nơi tập, dụng cụ, cấp độ, ngày nghỉ, cân bằng nhóm cơ)
-- **Trạng thái:** ⬜ Chưa làm
+- **Đã xong:** thuật toán `src/lib/planner.ts`; 5 chương trình trong `src/content/programs/`; trang danh sách, chi tiết, tạo lịch theo M6–M8; lưu lịch và tiến độ trên máy (`src/lib/active.ts`).
+- **Quy tắc tạo lịch:** chỉ lấy bài đúng nơi tập và dụng cụ đang có; đúng cấp độ, nhóm nào trống thì lấy bài khó hơn một bậc và gợi ý biến thể dễ; cân bằng chân / đẩy / kéo / bụng / cardio theo mục tiêu; dưới 4 buổi tập toàn thân, từ 4 buổi chia thân trên / thân dưới; nghỉ 30, 60 hoặc 90 giây theo mục tiêu; nhóm không có bài phù hợp thì báo cho người dùng.
+- **Để lại cho T21:** 5 chương trình còn lại, cần thêm bài tập (ví dụ bài giãn cơ).
+- **Bổ sung so với mockup:** bấm "Bắt đầu" thì thẻ buổi tập có ô đánh dấu từng bài và nút "Hoàn thành buổi".
+- **Trạng thái:** ✅ Hoàn thành
 #### T11. Xu hướng và Đối tượng `[SONNET]`
 - **AC:** AC-17, AC-18 · **Công sức:** 2 · **Phụ thuộc:** T6, T7 · **Trạng thái:** ⬜ Chưa làm
 #### T12. Blog, video, Dinh dưỡng và thực đơn `[SONNET]`
@@ -215,7 +219,8 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 
 - URL tìm kiếm của các sàn chưa được bấm thử từ từng quốc gia, xem FE-28.
 - Từ khóa tìm kiếm ngoài tiếng Anh và tiếng Việt do AI dịch, nên nhờ người bản xứ xem lại cùng T22.
-- Trên điện thoại không có đường dẫn tới Chương trình, Xu hướng, Blog, Dinh dưỡng (menu trên bị ẩn, nút "Thêm" mở trang Giới thiệu). Công cụ và Cửa hàng đã có link ở chân trang.
+- Trên điện thoại không có đường dẫn tới Xu hướng, Blog, Dinh dưỡng (menu trên bị ẩn, nút "Thêm" mở trang Giới thiệu). Chương trình, Công cụ và Cửa hàng đã có link ở chân trang.
+- Trang chi tiết bài tập bản tiếng Việt còn hiện số hiệp bằng tiếng Anh ("each leg", "s"). Trang chương trình đã dịch bằng `setsText`, có thể dùng lại.
 
 ## Rủi ro và rollback
 | Rủi ro | Cách giảm |

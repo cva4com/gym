@@ -1,0 +1,88 @@
+---
+// Danh sách chương trình tập và lịch đang theo (T10, AC-16, mockup M6).
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Figure from '../../../components/Figure.astro';
+import { t, langPaths, stringsFor } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { allExercises, mainView } from '../../../lib/exercises';
+import { durationText, perWeek, programText } from '../../../lib/programView';
+import { programSessions } from '../../../lib/programs';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+const exs = new Map((await allExercises()).map((e) => [e.id, e]));
+const programs = (await getCollection('programs')).sort((a, b) => a.data.order - b.data.order).map((p) => ({ ...p, tx: programText(p, lang), fig: exs.get(p.data.figure)! }));
+const info = Object.fromEntries(programs.map((p) => [p.id, { title: p.tx.title, url: href(lang, `programs/${p.id}`), weeks: programSessions(p.id, p.data).map((s) => s.week) }]));
+const places = ['home', 'office', 'outdoor', 'gym'] as const;
+---
+<Base lang={lang} section="programs" title={t(lang, 'pg.title')} description={t(lang, 'pg.lead')}>
+  <div class="wrap" style="padding-top:24px">
+    <h1>{t(lang, 'pg.title')}</h1><p class="muted" style="margin:0">{t(lang, 'pg.lead')}</p>
+    <section class="card mine" id="mine" hidden>
+      <div><span class="tag acc">{t(lang, 'pg.following')}</span><h2 id="mineTitle"></h2><div class="muted small" id="mineInfo"></div>
+        <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label={t(lang, 'pg.progress')}><i></i></div></div>
+      <a class="btn primary" id="mineGo"></a>
+    </section>
+    <section class="cta"><div><h2>{t(lang, 'pg.ctaTitle')}</h2><p class="muted">{t(lang, 'pg.ctaText')}</p></div><a class="btn primary" href={href(lang, 'programs/builder')}>{t(lang, 'pg.build')}</a></section>
+    <div class="sechead"><h2>{t(lang, 'pg.ready')}</h2>
+      <div class="chips" role="group" aria-label={t(lang, 'f.place')}>
+        <button class="pill" type="button" data-place="" aria-pressed="true">{t(lang, 'shop.all')}</button>
+        {places.map((p) => <button class="pill" type="button" data-place={p} aria-pressed="false">{t(lang, `place.${p}`)}</button>)}
+      </div>
+    </div>
+    <div class="grid cols3 list">
+      {programs.map((p) => (
+        <a class="card pcard" href={href(lang, `programs/${p.id}`)} data-places={p.data.places.join(' ')}>
+          <div class="fig"><Figure view={mainView(p.fig)} primary={p.fig.data.primary} secondary={p.fig.data.secondary} slug={p.fig.id} override={p.fig.data.illustration} /></div>
+          <div class="cbody"><h3>{p.tx.title}</h3><p class="muted small">{p.tx.summary}</p>
+            <span class="tag brand">{p.data.places.map((x) => t(lang, `place.${x}`)).join(' · ')}</span>
+            <span class="tag">{p.data.equipment.map((x) => t(lang, `eq.${x}`)).join(' · ')}</span>
+            <span class="tag acc">{t(lang, `lvl.${p.data.level}`)}</span>
+            <div class="small">{durationText(p, lang)} · {t(lang, 'pg.perWeek', { n: perWeek(p) })} · {t(lang, 'pg.min', { n: p.data.minutes })}</div>
+          </div>
+        </a>
+      ))}
+    </div>
+    <p class="note" id="empty" hidden aria-live="polite">{t(lang, 'pg.empty')}</p>
+  </div>
+  <script type="application/json" id="pgData" set:html={JSON.stringify({ strings: stringsFor(lang, 'pg.'), info, builder: href(lang, 'programs/builder') }).replace(/</g, '\\u003c')} />
+</Base>
+<script>
+  import { fromStrings } from '../../../lib/strings';
+  import { doneSet, nextSession, readActive } from '../../../lib/active';
+  const { strings, info, builder } = JSON.parse(document.getElementById('pgData')!.textContent!) as { strings: Record<string, string>; builder: string; info: Record<string, { title: string; url: string; weeks: number[] }> };
+  const t = fromStrings(strings);
+  const $ = (id: string) => document.getElementById(id)!;
+  const a = readActive();
+  const program = a?.kind === 'program' ? info[a.id] : null;
+  if (a && (program || a.kind === 'custom')) {
+    const all = a.kind === 'custom' ? a.plan.week.flatMap((s, i) => (s ? [i] : [])) : program!.weeks.map((_, i) => i);
+    const done = [...doneSet(a)].filter((i) => all.includes(i)).length, next = nextSession(a, all);
+    const count = t('pg.doneOf', { a: done, b: all.length });
+    $('mineTitle').textContent = program ? program.title : t('pg.myPlan');
+    $('mineInfo').textContent = [
+      program ? t('pg.weekOf', { a: (program.weeks[next ?? all.length - 1] ?? 0) + 1, b: Math.max(...program.weeks) + 1 }) : t('pg.thisWeek'),
+      count, t('pg.onDevice'),
+    ].join(' · ');
+    const pct = Math.round((done / all.length) * 100), bar = document.querySelector<HTMLElement>('.bar')!;
+    bar.setAttribute('aria-valuenow', String(pct)); bar.querySelector('i')!.style.width = `${pct}%`;
+    const go = $('mineGo') as HTMLAnchorElement, url = program ? program.url : builder;
+    go.href = next === null ? url : `${url}?start=1#s${next}`;
+    go.textContent = next === null ? `✓ ${t('pg.allDone')}` : program ? `▶ ${t('pg.trainN', { n: next + 1 })}` : `▶ ${t('pg.start')}`;
+    $('mine').hidden = false;
+  }
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-place]')], cards = [...document.querySelectorAll<HTMLElement>('.pcard')];
+  chips.forEach((b) => b.addEventListener('click', () => {
+    chips.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    const p = b.dataset.place!;
+    cards.forEach((c) => { c.hidden = !!p && !c.dataset.places!.split(' ').includes(p); });
+    $('empty').hidden = cards.some((c) => !c.hidden);
+  }));
+</script>
+<style>
+  .mine{display:flex;gap:18px;align-items:center;padding:16px;margin:16px 0;flex-wrap:wrap}.mine>div:first-child{flex:1;min-width:220px}.mine h2{margin:2px 0}
+  .bar{height:8px;border-radius:9px;background:var(--surface2);overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;width:0;background:var(--accent)}
+  .cta{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;background:var(--brand-soft);border-radius:16px;padding:20px 22px;margin:16px 0 26px}.cta p{margin:0}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}.pcard[hidden]{display:none}.pcard p{margin:0 0 8px}.pcard .cbody>.small:last-child{margin-top:4px}
+  @media (max-width:760px){.list{grid-template-columns:1fr}.pcard{display:grid;grid-template-columns:110px 1fr}.pcard :global(.body-svg){height:120px}}
+</style>

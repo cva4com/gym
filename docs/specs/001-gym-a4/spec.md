@@ -84,7 +84,7 @@ Web app **Gym A4** tại **cva4.com/gym** hướng dẫn tập thể dục, th�
 
 ## Mockup
 
-- Trạng thái: ✅ Đã duyệt 2026-12-21 23:47 (M1–M5; M5 là phương án hình minh họa được chọn)
+- Trạng thái: ✅ M6–M8 đã duyệt 2026-12-22 23:46 · ✅ M1–M5 đã duyệt 2026-12-21 23:47 ( M5 là phương án hình minh họa được chọn)
 - Thư mục: `docs/mockups/`
 
 ### M1. Trang chủ (mới)
@@ -116,6 +116,29 @@ Hình người cơ bắp thật hơn, tô đỏ cơ chính và cam nhạt cơ ph
 | ![](../../mockups/001-gym-a4-mockup-05-nhom-co-giai-phau.png) | ![](../../mockups/001-gym-a4-mockup-05-nhom-co-giai-phau-nu-toi.png) | ![](../../mockups/001-gym-a4-mockup-05-nhom-co-giai-phau-nu-mobile.png) |
 
 [🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-05-nhom-co-giai-phau.html)
+
+### M6. Chương trình tập: danh sách (mới, AC-16)
+| Desktop | Điện thoại |
+|---|---|
+| ![M6](../../mockups/001-gym-a4-mockup-06-chuong-trinh.png) | ![M6 mobile](../../mockups/001-gym-a4-mockup-06-chuong-trinh-mobile.png) |
+
+[🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-06-chuong-trinh.html)
+
+### M7. Chi tiết chương trình và theo dõi tiến độ (mới, AC-16)
+| Tối (desktop) | Điện thoại |
+|---|---|
+| ![M7](../../mockups/001-gym-a4-mockup-07-chi-tiet-chuong-trinh-toi.png) | ![M7 mobile](../../mockups/001-gym-a4-mockup-07-chi-tiet-chuong-trinh-mobile.png) |
+
+[🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-07-chi-tiet-chuong-trinh.html)
+
+### M8. Tạo lịch tập (mới, AC-16)
+File HTML chạy đúng thuật toán thật: đổi lựa chọn là lịch đổi theo.
+
+| Có lịch | Thiếu dụng cụ | Điện thoại |
+|---|---|---|
+| ![M8](../../mockups/001-gym-a4-mockup-08-tao-lich.png) | ![M8 thiếu dụng cụ](../../mockups/001-gym-a4-mockup-08-tao-lich-thieu-dung-cu.png) | ![M8 mobile](../../mockups/001-gym-a4-mockup-08-tao-lich-mobile.png) |
+
+[🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-08-tao-lich.html)
 
 ### M4. Cửa hàng affiliate (mới)
 Bản đã code khác mockup một điểm: không hiện giá, vì Amazon cấm hiện giá tĩnh và giá trên sàn đổi liên tục. Ảnh bản đã code: [app-cua-hang.png](../../screenshots/app-cua-hang.png)

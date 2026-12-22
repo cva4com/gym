@@ -16,13 +16,13 @@ export const LEGAL: Record<'about' | 'privacy' | 'disclaimer' | 'affiliate', { e
   privacy: {
     en: { title: 'Privacy policy', body: [
       'Gym A4 has no login and does not collect your name, email or other personal information.',
-      '## Data on your device', 'Your theme, language, illustration choice, shop country and workout log are stored in your browser (localStorage / IndexedDB). Pages you open are also saved so they work offline. You can delete them at any time by clearing site data.',
+      '## Data on your device', 'Your theme, language, illustration choice, shop country, training plan and workout log are stored in your browser (localStorage / IndexedDB). Pages you open are also saved so they work offline. You can delete them at any time by clearing site data.',
       '## Camera', 'The rep counter uses your camera only after you allow it. Video frames are processed entirely on your device and are never uploaded or recorded.',
       '## Statistics', 'We may count page views with a privacy-friendly, cookie-free analytics service. No tracking cookies are used.',
       '## Third parties', 'Videos are embedded from YouTube (privacy-enhanced mode) and only load when you tap play. Shop links lead to third-party stores with their own privacy policies.' ] },
     vi: { title: 'Chính sách quyền riêng tư', body: [
       'Gym A4 không có đăng nhập và không thu thập tên, email hay thông tin cá nhân của bạn.',
-      '## Dữ liệu trên máy của bạn', 'Theme, ngôn ngữ, lựa chọn hình minh họa, quốc gia mua sắm và nhật ký tập được lưu trong trình duyệt (localStorage / IndexedDB). Các trang bạn mở cũng được lưu để dùng khi không có mạng. Bạn có thể xóa bất cứ lúc nào bằng cách xóa dữ liệu trang web.',
+      '## Dữ liệu trên máy của bạn', 'Theme, ngôn ngữ, lựa chọn hình minh họa, quốc gia mua sắm, lịch tập và nhật ký tập được lưu trong trình duyệt (localStorage / IndexedDB). Các trang bạn mở cũng được lưu để dùng khi không có mạng. Bạn có thể xóa bất cứ lúc nào bằng cách xóa dữ liệu trang web.',
       '## Camera', 'Chức năng đếm rep chỉ dùng camera sau khi bạn cho phép. Hình ảnh được xử lý hoàn toàn trên máy, không bao giờ được tải lên hay ghi lại.',
       '## Thống kê', 'Chúng tôi có thể đếm lượt xem bằng dịch vụ thống kê không dùng cookie. Không dùng cookie theo dõi.',
       '## Bên thứ ba', 'Video được nhúng từ YouTube (chế độ bảo vệ quyền riêng tư) và chỉ tải khi bạn bấm phát. Link mua sắm dẫn tới cửa hàng bên thứ ba có chính sách riêng.' ] },

@@ -87,6 +87,20 @@ const en = {
   'pwa.install': 'Install app', 'pwa.ios': 'To install on iPhone or iPad: tap Share, then “Add to Home Screen”.',
   'off.title': 'You are offline', 'off.text': 'This page has not been saved on your device yet. Pages you have opened, the tools and your log still work.',
   'off.counter': 'The rep counter works offline after you have used it once with a connection.', 'off.retry': 'Try again',
+  'pg.title': 'Training programs', 'pg.lead': 'Pick a ready-made program, or build a weekly plan around where you train and what you have.', 'pg.following': 'Following',
+  'pg.progress': 'Progress', 'pg.myPlan': 'My weekly plan', 'pg.thisWeek': 'This week', 'pg.weekOf': 'Week {a}/{b}', 'pg.doneOf': '{a}/{b} sessions done',
+  'pg.onDevice': 'saved on this device', 'pg.trainN': 'Do session {n}', 'pg.allDone': 'All done', 'pg.ctaTitle': 'Build your own plan',
+  'pg.ctaText': 'Answer 6 questions and get a full week. No login.', 'pg.build': 'Build a plan', 'pg.ready': 'Ready-made programs',
+  'pg.empty': 'No program for this place yet. Try building your own plan.', 'pg.perWeek': '{n} sessions/week', 'pg.weeks': '{n} weeks', 'pg.days': '{n} days', 'pg.min': '{n} min',
+  'pg.week': 'Week', 'pg.weekN': 'Week {n}', 'pg.sessionN': 'Session {n}', 'pg.length': 'Length', 'pg.sessions': 'Sessions', 'pg.each': 'Each session', 'pg.about': 'about {n} min',
+  'pg.follow': 'Follow this program', 'pg.stop': 'Stop program', 'pg.remove': 'Delete plan', 'pg.warmup': 'Warm-up {n} min', 'pg.rest': 'Rest {n} s', 'pg.rounds': '{n} rounds',
+  'pg.eachLeg': 'each leg', 'pg.sec': 's', 'pg.count': 'Count', 'pg.start': 'Start', 'pg.running': 'In progress', 'pg.done': 'Done', 'pg.doneEx': 'Done', 'pg.undo': 'Tap to unmark',
+  'pg.finish': 'Finish session', 'pg.confirmReplace': 'Replace the plan you are following? Its progress will be deleted.', 'pg.confirmStop': 'Stop following and delete progress?',
+  'pg.q1': 'Goal', 'pg.q2': 'Where you train', 'pg.q3': 'Equipment you have', 'pg.q4': 'Level', 'pg.q5': 'Sessions per week', 'pg.q6': 'Time per session', 'pg.goal.fatloss': 'Lose fat',
+  'pg.goal.muscle': 'Build muscle', 'pg.goal.health': 'Stay healthy', 'pg.noGear': 'Nothing selected = bodyweight only.', 'pg.swap': 'Swap exercises', 'pg.save': 'Save this plan',
+  'pg.saved': 'Saved', 'pg.sum': 'Your plan: {n} sessions, up to {m} min', 'pg.off': 'Rest', 'pg.focus.full': 'Full body', 'pg.focus.upper': 'Upper body', 'pg.focus.lower': 'Lower body',
+  'pg.missing': 'No exercises match your choices for: {list}. Add equipment or change the place for a more balanced plan.', 'pg.pat.legs': 'legs',
+  'pg.pat.push': 'push (chest, shoulders, triceps)', 'pg.pat.pull': 'pull (back, biceps)', 'pg.pat.core': 'abs', 'pg.pat.cardio': 'cardio', 'pg.needJs': 'Building a plan needs JavaScript.',
 };
 type Dict = typeof en;
 export type UIKey = keyof Dict;
@@ -172,6 +186,20 @@ const vi: Partial<Dict> = {
   'pwa.install': 'Cài ứng dụng', 'pwa.ios': 'Cài trên iPhone, iPad: bấm Chia sẻ, rồi chọn “Thêm vào MH chính”.',
   'off.title': 'Bạn đang ngoại tuyến', 'off.text': 'Trang này chưa được lưu trên máy. Các trang bạn đã mở, công cụ và nhật ký vẫn dùng được.',
   'off.counter': 'Đếm rep bằng camera dùng được khi không có mạng, sau khi bạn đã dùng một lần lúc có mạng.', 'off.retry': 'Thử lại',
+  'pg.title': 'Chương trình tập', 'pg.lead': 'Chọn một chương trình có sẵn, hoặc tạo lịch tuần theo nơi tập và dụng cụ bạn có.', 'pg.following': 'Đang theo', 'pg.progress': 'Tiến độ',
+  'pg.myPlan': 'Lịch tuần của tôi', 'pg.thisWeek': 'Tuần này', 'pg.weekOf': 'Tuần {a}/{b}', 'pg.doneOf': 'đã xong {a}/{b} buổi', 'pg.onDevice': 'lưu trên máy này',
+  'pg.trainN': 'Tập buổi {n}', 'pg.allDone': 'Đã xong hết', 'pg.ctaTitle': 'Tạo lịch của riêng bạn', 'pg.ctaText': 'Trả lời 6 câu, có ngay lịch cả tuần. Không cần đăng nhập.',
+  'pg.build': 'Tạo lịch tập', 'pg.ready': 'Chương trình có sẵn', 'pg.empty': 'Chưa có chương trình cho nơi tập này. Hãy thử tạo lịch riêng.', 'pg.perWeek': '{n} buổi/tuần',
+  'pg.weeks': '{n} tuần', 'pg.days': '{n} ngày', 'pg.min': '{n} phút', 'pg.week': 'Tuần', 'pg.weekN': 'Tuần {n}', 'pg.sessionN': 'Buổi {n}', 'pg.length': 'Thời gian',
+  'pg.sessions': 'Số buổi', 'pg.each': 'Mỗi buổi', 'pg.about': 'khoảng {n} phút', 'pg.follow': 'Theo chương trình này', 'pg.stop': 'Dừng chương trình', 'pg.remove': 'Xóa lịch',
+  'pg.warmup': 'Khởi động {n} phút', 'pg.rest': 'Nghỉ {n} giây', 'pg.rounds': '{n} vòng', 'pg.eachLeg': 'mỗi chân', 'pg.sec': 'giây', 'pg.count': 'Đếm', 'pg.start': 'Bắt đầu',
+  'pg.running': 'Đang tập', 'pg.done': 'Đã xong', 'pg.doneEx': 'Đã xong', 'pg.undo': 'Bấm để bỏ đánh dấu', 'pg.finish': 'Hoàn thành buổi',
+  'pg.confirmReplace': 'Thay lịch bạn đang theo? Tiến độ của lịch cũ sẽ bị xóa.', 'pg.confirmStop': 'Dừng theo và xóa tiến độ?', 'pg.q1': 'Mục tiêu', 'pg.q2': 'Nơi tập',
+  'pg.q3': 'Dụng cụ bạn có', 'pg.q4': 'Cấp độ', 'pg.q5': 'Số buổi mỗi tuần', 'pg.q6': 'Thời gian mỗi buổi', 'pg.goal.fatloss': 'Giảm mỡ', 'pg.goal.muscle': 'Tăng cơ',
+  'pg.goal.health': 'Khỏe mạnh', 'pg.noGear': 'Không chọn gì = chỉ tập tay không.', 'pg.swap': 'Đổi bài', 'pg.save': 'Lưu lịch này', 'pg.saved': 'Đã lưu',
+  'pg.sum': 'Lịch của bạn: {n} buổi, tối đa {m} phút', 'pg.off': 'Nghỉ', 'pg.focus.full': 'Toàn thân', 'pg.focus.upper': 'Thân trên', 'pg.focus.lower': 'Thân dưới',
+  'pg.missing': 'Chưa có bài phù hợp với lựa chọn này cho nhóm: {list}. Thêm dụng cụ hoặc đổi nơi tập để lịch cân bằng hơn.', 'pg.pat.legs': 'chân',
+  'pg.pat.push': 'đẩy (ngực, vai, tay sau)', 'pg.pat.pull': 'kéo (lưng, tay trước)', 'pg.pat.core': 'bụng', 'pg.pat.cardio': 'cardio', 'pg.needJs': 'Tạo lịch cần bật JavaScript.',
 };
 
 const dicts: Record<string, Partial<Dict>> = { en, vi };
@@ -185,3 +213,7 @@ export const useT = (lang: Lang) => (key: UIKey, vars?: Record<string, string | 
 export function localeInfo(code: string) { return LOCALES.find((l) => l.code === code) ?? LOCALES[0]; }
 export { ENABLED_LOCALES, DEFAULT_LOCALE, LOCALES };
 export function langPaths() { return ENABLED_LOCALES.map((l) => ({ params: { lang: l.code } })); }
+/** Các chuỗi có tiền tố cho trước (và vài khóa lẻ) để gửi kèm trang, dùng với `fromStrings`. */
+export function stringsFor(lang: Lang, prefix: string, extra: UIKey[] = []): Record<string, string> {
+  return Object.fromEntries((Object.keys(en) as UIKey[]).filter((k) => k.startsWith(prefix) || extra.includes(k)).map((k) => [k, t(lang, k)]));
+}

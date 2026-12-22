@@ -2,7 +2,7 @@ import type { UIKey } from '../i18n/ui';
 /** Mục menu. `ready: false` = thuộc giai đoạn sau, hiện trang "Sắp có". */
 export const NAV: { key: UIKey; path: string; section: string; ready: boolean }[] = [
   { key: 'nav.exercises', path: 'exercises', section: 'exercises', ready: true },
-  { key: 'nav.programs', path: 'programs', section: 'programs', ready: false },
+  { key: 'nav.programs', path: 'programs', section: 'programs', ready: true },
   { key: 'nav.trends', path: 'trends', section: 'trends', ready: false },
   { key: 'nav.blog', path: 'blog', section: 'blog', ready: false },
   { key: 'nav.nutrition', path: 'nutrition', section: 'nutrition', ready: false },

@@ -28,6 +28,7 @@ npm run preview  # xem bản build
 | Đường dẫn | Nội dung |
 |---|---|
 | `src/content/exercises/*.yaml` | Bài tập: thông tin chung + văn bản theo ngôn ngữ (`i18n.en`, `i18n.vi`, ...) |
+| `src/content/programs/*.yaml` | Chương trình tập có sẵn: buổi mẫu, ngày tập, số hiệp từng tuần (tuần sau thiếu gì thì lấy theo tuần trước) |
 | `src/i18n/locales.mjs` | 20 ngôn ngữ; bật ngôn ngữ bằng `enabled: true` khi đã dịch xong |
 | `src/i18n/ui.ts` | Chuỗi giao diện theo ngôn ngữ (thiếu thì dùng tiếng Anh) |
 | `src/config/site.ts` | Cấu hình chung, gồm `illustrations: 'vector' \| '3d'` để đổi bộ hình minh họa |

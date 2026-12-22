@@ -53,4 +53,24 @@ const products = defineCollection({
   }),
 });
 
-export const collections = { exercises, products };
+const programs = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/programs' }),
+  schema: z.object({
+    places: z.array(z.enum(PLACES)).min(1),
+    equipment: z.array(z.enum(EQUIP)).min(1),
+    level: z.enum(['beginner', 'intermediate', 'advanced']),
+    minutes: z.number().positive(),
+    /** Nghỉ giữa các hiệp (giây) */
+    rest: z.number().positive(),
+    /** Bài tập dùng làm hình đại diện */
+    figure: z.string(),
+    order: z.number().default(100),
+    /** Hiện "30 ngày" thay cho số tuần */
+    totalDays: z.number().optional(),
+    sessions: z.record(z.string(), z.array(z.string()).min(1)),
+    weeks: z.array(z.object({ days: z.array(z.number().min(0).max(6)).optional(), plan: z.array(z.string()).optional(), sets: z.record(z.string(), z.string()).optional() })).min(1),
+    i18n: z.object({ en: z.object({ title: z.string(), summary: z.string() }) }).catchall(z.object({ title: z.string(), summary: z.string() })),
+  }),
+});
+
+export const collections = { exercises, products, programs };

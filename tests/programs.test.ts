@@ -1,0 +1,79 @@
+import { readdirSync, readFileSync } from 'node:fs';
+import { parse } from 'yaml';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { programSessions } from '../src/lib/programs';
+import { dayName, sessionHtml, setsText } from '../src/lib/session';
+import { WARMUP } from '../src/lib/planner';
+import { beginSession, doneSet, finishSession, nextSession, readActive, saveCustom, startProgram, stopActive, toggleItem, undoSession } from '../src/lib/active';
+
+const load = (dir: string) => new Map(readdirSync(dir).map((f) => [f.replace('.yaml', ''), parse(readFileSync(`${dir}/${f}`, 'utf8'))]));
+const exercises = load('src/content/exercises'), programs = load('src/content/programs');
+
+describe('chương trình có sẵn (AC-16)', () => {
+  it.each([...programs])('%s: bài có thật, đúng nơi tập, dụng cụ, thời lượng', (name, p) => {
+    const sessions = programSessions(name, p);
+    expect(exercises.has(p.figure)).toBe(true);
+    for (const s of sessions) {
+      let minutes = WARMUP;
+      for (const i of s.items) {
+        const e = exercises.get(i.id);
+        expect(e, i.id).toBeDefined();
+        for (const place of p.places) expect(e.places, `${i.id} ở ${place}`).toContain(place);
+        for (const q of e.equipment) if (q !== 'none') expect(p.equipment, i.id).toContain(q);
+        minutes += e.minutes;
+      }
+      expect(minutes).toBeLessThanOrEqual(p.minutes);
+    }
+    expect(sessions.map((s) => s.index)).toEqual(sessions.map((_, i) => i));
+  });
+  it('tuần sau kế thừa ngày, buổi mẫu và số hiệp; thiếu số hiệp thì báo lỗi', () => {
+    const p = { sessions: { a: ['x', 'y'] }, weeks: [{ days: [0], plan: ['a'], sets: { x: '1', y: '1' } }, { sets: { x: '2' } }] };
+    expect(programSessions('t', p)[1]).toEqual({ index: 1, week: 1, day: 0, items: [{ id: 'x', sets: '2' }, { id: 'y', sets: '1' }] });
+    expect(() => programSessions('t', { ...p, weeks: [{ days: [0], plan: ['a'], sets: { x: '1' } }] })).toThrow('thiếu số hiệp');
+  });
+});
+
+describe('tiến độ lưu trên máy', () => {
+  let store: Record<string, string>;
+  beforeEach(() => {
+    store = {};
+    vi.stubGlobal('localStorage', { getItem: (k: string) => store[k] ?? null, setItem: (k: string, v: string) => { store[k] = v; }, removeItem: (k: string) => { delete store[k]; } });
+  });
+  const wed = new Date(2026, 11, 23, 10), nextMon = new Date(2026, 11, 28, 10);
+  const session = { focus: 'full' as const, items: [], rounds: 1, minutes: 10 };
+  const custom = () => saveCustom({ goal: 'health', place: 'home', equipment: [], level: 'beginner', days: 3, minutes: 20 }, { week: [session, null, session, null, session, null, null], rest: 60, missing: [] });
+
+  it('chương trình: bắt đầu, đánh dấu bài, hoàn thành, bỏ đánh dấu', () => {
+    let a = toggleItem(beginSession(startProgram('p'), 0), 'squat', true);
+    expect(readActive()).toEqual(a);
+    expect(a.now).toEqual({ i: 0, checked: ['squat'] });
+    expect(beginSession(a, 0).now!.checked).toEqual(['squat']);
+    a = finishSession(a, 0, wed);
+    expect([a.now, nextSession(a, [0, 1, 2], nextMon)]).toEqual([undefined, 1]);
+    expect(nextSession(undoSession(a, 0, nextMon), [0, 1, 2])).toBe(0);
+    stopActive(); expect(readActive()).toBeNull();
+  });
+  it('lịch tự tạo: gợi ý buổi từ hôm nay, sang tuần mới đếm lại', () => {
+    let a = custom();
+    expect(nextSession(a, [0, 2, 4], wed)).toBe(2);
+    a = finishSession(a, 2, wed);
+    expect([nextSession(a, [0, 2, 4], wed), [...doneSet(a, wed)]]).toEqual([4, [2]]);
+    expect(nextSession(finishSession(a, 4, wed), [0, 2, 4], wed)).toBe(0);
+    expect(doneSet(a, nextMon).size).toBe(0);
+  });
+  it('dữ liệu hỏng thì bỏ qua', () => {
+    for (const bad of ['{', '{"v":1}', '{"v":1,"kind":"custom","done":[]}', '{"v":2,"kind":"program","id":"x","done":[]}']) { store['gymA4.plan.v1'] = bad; expect(readActive()).toBeNull(); }
+  });
+});
+
+describe('thẻ buổi tập', () => {
+  const T = (k: string) => ({ 'pg.eachLeg': 'mỗi chân', 'pg.sec': 'giây' })[k] ?? k;
+  it('tên thứ và số hiệp theo ngôn ngữ', () => {
+    expect([dayName('en', 0), dayName('vi', 6), dayName('en', 2, 'short')]).toEqual(['Monday', 'Chủ Nhật', 'Wed']);
+    expect([setsText(T, '3 × 20 s'), setsText(T, '3 × 8 each leg'), setsText(T, '3 × 8')]).toEqual(['3 × 20 giây', '3 × 8 mỗi chân', '3 × 8']);
+  });
+  it('mã hóa ký tự HTML trong nội dung', () => {
+    const ex = { id: 'x', title: '<b>&"', camera: false, url: '/', thumb: { m: 'm', f: 'f' } };
+    expect(sessionHtml(T, { index: 0, title: '<i>', meta: [], items: [{ ex, sets: '1', stretch: false }] }, '/c/')).not.toMatch(/<i>|<b>&"/);
+  });
+});

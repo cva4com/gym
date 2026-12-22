@@ -1,0 +1,21 @@
+# sessions: các buổi mẫu. weeks: mỗi tuần gồm ngày tập (0 = thứ Hai), buổi mẫu của từng ngày và số hiệp.
+# Tuần sau không ghi days/plan thì dùng lại của tuần trước; sets chỉ cần ghi bài thay đổi.
+places: [home]
+equipment: [none]
+level: beginner
+minutes: 10
+rest: 30
+figure: jumping-jack
+order: 1
+sessions:
+  a: [squat, plank, jumping-jack]
+  b: [push-up, superman, jumping-jack]
+weeks:
+  - days: [0, 1, 2, 3, 4]
+    plan: [a, b, a, b, a]
+    sets: { squat: "2 × 12", plank: "2 × 20 s", jumping-jack: "2 × 30 s", push-up: "2 × 8", superman: "2 × 10" }
+  - plan: [b, a, b, a, b]
+    sets: { squat: "3 × 12", plank: "3 × 20 s", jumping-jack: "3 × 30 s", push-up: "3 × 8", superman: "3 × 10" }
+i18n:
+  en: { title: 10-minute mornings, summary: A light full-body wake-up before work. }
+  vi: { title: 10 phút buổi sáng, summary: Khởi động nhẹ cả người trước khi đi làm. }

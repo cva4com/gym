@@ -1,0 +1,25 @@
+places: [home]
+equipment: [none]
+level: beginner
+minutes: 20
+rest: 60
+figure: push-up
+order: 3
+# 4 tuần (28 ngày) + buổi tổng kết vào ngày 29
+totalDays: 30
+sessions:
+  a: [squat, glute-bridge, calf-raise, push-up, superman, plank]
+  b: [wall-sit, glute-bridge, push-up, superman, crunch, jumping-jack]
+weeks:
+  - days: [0, 1, 3, 4]
+    plan: [a, b, a, b]
+    sets: { squat: "2 × 12", glute-bridge: "2 × 12", calf-raise: "2 × 15", push-up: "2 × 8", superman: "2 × 10", plank: "2 × 20 s", wall-sit: "2 × 20 s", crunch: "2 × 12", jumping-jack: "2 × 30 s" }
+  - sets: { squat: "3 × 12", glute-bridge: "3 × 12", calf-raise: "3 × 15", push-up: "3 × 8", superman: "3 × 10", plank: "3 × 20 s", wall-sit: "3 × 20 s", crunch: "3 × 12", jumping-jack: "3 × 30 s" }
+  - sets: { squat: "3 × 15", glute-bridge: "3 × 15", push-up: "3 × 10", superman: "3 × 12", plank: "3 × 30 s", wall-sit: "3 × 30 s", crunch: "3 × 15" }
+  - sets: { squat: "3 × 18", glute-bridge: "3 × 18", calf-raise: "3 × 20", push-up: "3 × 12", superman: "3 × 15", plank: "3 × 40 s", wall-sit: "3 × 40 s", crunch: "3 × 18", jumping-jack: "3 × 40 s" }
+  - days: [0]
+    plan: [a]
+    sets: { squat: "3 × 20", push-up: "3 × 14", plank: "3 × 45 s" }
+i18n:
+  en: { title: 30 days of bodyweight, summary: "A few more reps each week. All you need is some floor space." }
+  vi: { title: 30 ngày tay không, summary: "Tăng dần số lần mỗi tuần, chỉ cần một khoảng sàn." }
