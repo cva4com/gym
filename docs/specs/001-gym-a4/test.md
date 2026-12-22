@@ -5,11 +5,12 @@
 ## Test tự động
 - **Framework:** **Vitest** (đã thêm). Playwright cho e2e: chưa thêm.
 - **Đã có:** `tests/repcounter.test.ts`: 13 test (góc khớp; 6 bài × 20 lần đếm đúng 19–21; đứng yên, xuống nửa chừng, khuất khung, nhiễu 1 khung không đếm; cuốn tạ luân phiên; sửa số không âm). Kết quả 2026-12-22: 13/13 đạt.
+- `tests/shop.test.ts`: 12 test (link theo quốc gia, nhãn affiliate, đoán quốc gia). Kết quả 2026-12-22: 12/12 đạt.
+- **Đã chạy bằng Chrome tự động, máy chủ giả lập GitHub Pages (2026-12-22 23:18):** cửa hàng VN/US, lọc, nhớ quốc gia, 360px không tràn; đủ điều kiện cài PWA; tắt máy chủ vẫn mở được trang đã xem, công cụ, nhật ký, đếm rep (camera giả); nâng phiên bản dọn cache cũ. Tất cả đạt. Script không nằm trong repo.
 - **Test sẽ viết:**
   - Đếm rep: cho chuỗi điểm khớp ghi sẵn từ video mẫu → số lần đúng, cho cả 6 bài (AC-22)
   - Công cụ BMI/TDEE/1RM: so với công thức chuẩn (AC-25)
   - Trình tạo lịch: không xếp bài cần dụng cụ người dùng không có (AC-16)
-  - Chọn sàn affiliate theo quốc gia và dự phòng (AC-28)
   - Mọi trang build ra đều có hreflang đủ 20 ngôn ngữ; không có link thiếu tiền tố `/gym` (AC-1, AC-13)
 - **Lệnh chạy:** `npm test` (chạy cả trong GitHub Actions trước khi build)
 
@@ -58,8 +59,9 @@ Lần test gần nhất: chưa test
 | FE-19 | Tìm "plank" ở bản tiếng Anh và "hít đất" ở bản tiếng Việt → có kết quả đúng ngôn ngữ; tắt mạng sau khi đã mở trang vẫn tìm được (AC-21) | ⬜ Chưa test | | |
 | FE-20 | Hẹn giờ Tabata 20s/10s × 8 vòng chạy đúng, có âm báo; BMI 70kg 175cm = 22,9; TDEE và 1RM ra số hợp lý (AC-25) | ⬜ Chưa test | | |
 | FE-21 | Nhật ký: thêm 3 buổi → xem theo tuần đúng; xuất file, xóa hết, nhập lại → dữ liệu quay về đủ (AC-26) | ⬜ Chưa test | | |
-| FE-22 | Cửa hàng: chọn quốc gia Việt Nam → link Shopee/Lazada; chọn Mỹ → Amazon US; sản phẩm không có link cho quốc gia đó bị ẩn (AC-28) | ⬜ Chưa test | | |
-| FE-23 | Link sản phẩm có nhãn "Link affiliate", mở tab mới; xem mã có `rel="sponsored noopener"` (AC-29) | ⬜ Chưa test | | |
+| FE-22 | Cửa hàng: chọn quốc gia Việt Nam → link Shopee/Lazada; chọn Mỹ → Amazon US; sản phẩm có `exclude` quốc gia đó bị ẩn (AC-28) | ⬜ Chưa test | | |
+| FE-28 | Bấm thử link của từng sàn ở quốc gia mình quan tâm → ra đúng trang kết quả tìm kiếm (AC-28) | ⬜ Chưa test | | |
+| FE-23 | Sau khi điền tài khoản affiliate: link sản phẩm có nhãn "Link affiliate", mở tab mới; xem mã có `rel="sponsored noopener"` (AC-29) | ⬜ Chưa test | | |
 | FE-24 | Có đủ trang miễn trừ y tế, quyền riêng tư, công bố affiliate, giới thiệu, liên hệ; không có bảng hỏi cookie và trình duyệt không lưu cookie theo dõi (AC-30) | ⬜ Chưa test | | |
 
 ### Camera và PWA (test trên điện thoại thật: 1 iPhone, 1 Android tầm trung)
@@ -81,7 +83,7 @@ Lần test gần nhất: chưa test
 | CAM-12 | Mở tab Network khi đang đếm → không có ảnh/video nào gửi ra ngoài (AC-24) | ⬜ Chưa test | | |
 | CAM-13 | Màn hình không tự tắt khi đang đếm; kết thúc → kết quả lưu vào nhật ký (AC-22, AC-26) | ⬜ Chưa test | | |
 | PWA-1 | "Thêm vào màn hình chính" trên iPhone và Android → mở như ứng dụng (AC-27) | ⬜ Chưa test | | |
-| PWA-2 | Đã mở đếm rep 1 lần, bật chế độ máy bay → vẫn đếm được; trang đã xem vẫn mở được (AC-27) | ⬜ Chưa test | | |
+| PWA-2 | Đã mở đếm rep 1 lần, bật chế độ máy bay → vẫn đếm được; trang đã xem vẫn mở được; trang chưa xem hiện "Bạn đang ngoại tuyến" (AC-27) | ⬜ Chưa test | | |
 
 ### Nội dung
 Lần test gần nhất: chưa test

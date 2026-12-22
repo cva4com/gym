@@ -1,0 +1,115 @@
+---
+// Cửa hàng affiliate theo quốc gia (T18, AC-28, AC-29). Tắt JavaScript vẫn có link của quốc gia mặc định theo ngôn ngữ.
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import ProductIcon from '../../../components/ProductIcon.astro';
+import { t, langPaths, localeInfo } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { SITE_CONFIG } from '../../../config/site';
+import { COUNTRIES, countryForLang, flag, storeLinks } from '../../../lib/shop';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+const products = (await getCollection('products')).sort((a, b) => a.data.order - b.data.order);
+const country = countryForLang(lang);
+const cfg = SITE_CONFIG.affiliate;
+const names = new Intl.DisplayNames([localeInfo(lang).hreflang], { type: 'region' });
+const countries = Object.keys(COUNTRIES).map((c) => ({ code: c, name: names.of(c) ?? c })).sort((a, b) => a.name.localeCompare(b.name, lang));
+const cats = ['all', 'gear', 'wear', 'nutrition', 'measure', 'office'] as const;
+const items = products.map((p) => ({ id: p.id, tx: p.data.i18n[lang] ?? p.data.i18n.en, ...p.data }));
+const data = { cfg, lang, aff: t(lang, 'shop.aff'), newTab: t(lang, 'shop.newTab'), products: items.map(({ id, search, links, exclude }) => ({ id, search, links, exclude })) };
+const linksOf = (p: (typeof items)[number]) => storeLinks(p, country, cfg);
+const anyAff = items.some((p) => linksOf(p).some((l) => l.affiliate));
+---
+<Base lang={lang} section="shop" title={t(lang, 'shop.title')} description={t(lang, 'shop.lead')}>
+  <div class="wrap" style="padding-top:24px">
+    <div class="sechead">
+      <div><h1>{t(lang, 'shop.title')}</h1><p class="muted" style="margin:0">{t(lang, 'shop.lead')}</p></div>
+      <label class="country"><span class="muted small">{t(lang, 'shop.for')}</span>
+        <select class="pill" id="country">{countries.map((c) => <option value={c.code} selected={c.code === country}>{flag(c.code)} {c.name}</option>)}</select>
+      </label>
+    </div>
+    <div class="disc">
+      <p id="aff" hidden={!anyAff}>ⓘ {t(lang, 'shop.disc')} <a href={href(lang, 'legal/affiliate')}>{t(lang, 'shop.learn')}</a></p>
+      <p id="amz" hidden={!cfg.amazonTags[country]}>{t(lang, 'shop.amazon')}</p>
+      <p>{t(lang, 'shop.note')}</p>
+    </div>
+    <div class="cats" role="group" aria-label={t(lang, 'shop.filter')}>
+      {cats.map((c) => <button class="pill" type="button" data-cat={c} aria-pressed={String(c === 'all')}>{t(lang, `shop.${c}`)}</button>)}
+    </div>
+    <div class="grid cols4" id="products">
+      {items.map((p) => (
+        <article class="card product" data-id={p.id} data-cats={['all', p.category, p.office && 'office'].filter(Boolean).join(' ')} hidden={linksOf(p).length === 0}>
+          <div class="thumb"><ProductIcon id={p.id} /></div>
+          <div class="cbody">
+            <span class="tag">{t(lang, `shop.${p.category}`)}</span>
+            <h2>{p.tx.name}</h2>
+            <p class="muted small">{p.tx.note}</p>
+            <div class="stores">
+              {linksOf(p).map((l) => (
+                <a class="store" href={l.url} target="_blank" rel={l.affiliate ? 'sponsored noopener' : 'nofollow noopener'} aria-label={`${l.name}: ${p.tx.name} (${t(lang, 'shop.newTab')})`}><span>{l.name}{l.affiliate && <small>{t(lang, 'shop.aff')}</small>}</span><b aria-hidden="true">↗</b></a>
+              ))}
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="note" id="empty" hidden aria-live="polite">{t(lang, 'shop.empty')}</p>
+    <p class="muted small" style="margin-top:16px">{t(lang, 'shop.hint')}</p>
+  </div>
+  <script type="application/json" id="shopData" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+</Base>
+<script>
+  import { guessCountry, storeLinks, type AffiliateConfig, type Product } from '../../../lib/shop';
+  const data = JSON.parse(document.getElementById('shopData')!.textContent!) as { cfg: AffiliateConfig; lang: string; aff: string; newTab: string; products: Product[] };
+  const KEY = 'gymA4.country';
+  const select = document.getElementById('country') as HTMLSelectElement;
+  const cards = [...document.querySelectorAll<HTMLElement>('.product')];
+  const cats = [...document.querySelectorAll<HTMLButtonElement>('[data-cat]')];
+  let cat = 'all';
+
+  function render() {
+    let shown = 0, aff = false;
+    for (const card of cards) {
+      const links = storeLinks(data.products.find((p) => p.id === card.dataset.id)!, select.value, data.cfg);
+      const title = card.querySelector('h2')!.textContent;
+      card.querySelector('.stores')!.replaceChildren(...links.map((l) => {
+        const a = document.createElement('a'), name = document.createElement('span'), arrow = document.createElement('b');
+        a.className = 'store'; a.href = l.url; a.target = '_blank'; a.rel = l.affiliate ? 'sponsored noopener' : 'nofollow noopener';
+        a.setAttribute('aria-label', `${l.name}: ${title} (${l.affiliate ? `${data.aff}, ` : ''}${data.newTab})`);
+        name.textContent = l.name; arrow.textContent = '↗'; arrow.setAttribute('aria-hidden', 'true');
+        if (l.affiliate) { const s = document.createElement('small'); s.textContent = data.aff; name.append(s); aff = true; }
+        a.append(name, arrow);
+        return a;
+      }));
+      card.hidden = links.length === 0 || !card.dataset.cats!.split(' ').includes(cat);
+      if (!card.hidden) shown++;
+    }
+    document.getElementById('empty')!.hidden = shown > 0;
+    document.getElementById('aff')!.hidden = !aff;
+    document.getElementById('amz')!.hidden = !data.cfg.amazonTags[select.value];
+  }
+
+  let saved: string | null = null;
+  try { saved = localStorage.getItem(KEY); } catch {}
+  select.value = guessCountry({ saved, timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone, languages: navigator.languages, lang: data.lang });
+  select.addEventListener('change', () => { try { localStorage.setItem(KEY, select.value); } catch {} render(); });
+  cats.forEach((b) => b.addEventListener('click', () => {
+    cat = b.dataset.cat!;
+    cats.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    render();
+  }));
+  render();
+</script>
+<style>
+  .country{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.country select{max-width:220px}
+  .disc{background:var(--accent-soft);border-radius:12px;padding:10px 14px;font-size:14px;margin:16px 0}.disc p{margin:0}.disc p+p{margin-top:4px}.disc a{text-decoration:underline}
+  .cats{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .product[hidden]{display:none}.product{display:flex;flex-direction:column}
+  .product .cbody{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:6px}.product h2{font-size:16px;margin:0}.product p{margin:0}
+  .thumb{aspect-ratio:4/3;background:linear-gradient(135deg,var(--brand-soft),var(--accent-soft));display:grid;place-items:center;color:var(--brand)}.thumb :global(svg){width:42%;height:auto}
+  .stores{width:100%;margin-top:auto;padding-top:6px;display:flex;flex-direction:column;gap:6px}
+  /* Link cửa hàng được tạo lại bằng JavaScript nên không có mã scope của Astro. */
+  .stores :global(.store){display:flex;justify-content:space-between;align-items:center;gap:8px;border:1px solid var(--border);border-radius:10px;padding:10px;font-size:14px;font-weight:600}
+  .stores :global(.store:hover){border-color:var(--brand)}.stores :global(.store b){color:var(--brand)}
+  .stores :global(small){display:block;font-size:11px;font-weight:400;color:var(--muted)}
+</style>

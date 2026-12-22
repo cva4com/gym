@@ -16,13 +16,13 @@ export const LEGAL: Record<'about' | 'privacy' | 'disclaimer' | 'affiliate', { e
   privacy: {
     en: { title: 'Privacy policy', body: [
       'Gym A4 has no login and does not collect your name, email or other personal information.',
-      '## Data on your device', 'Your theme, language, illustration choice and workout log are stored in your browser (localStorage / IndexedDB). You can delete them at any time by clearing site data.',
+      '## Data on your device', 'Your theme, language, illustration choice, shop country and workout log are stored in your browser (localStorage / IndexedDB). Pages you open are also saved so they work offline. You can delete them at any time by clearing site data.',
       '## Camera', 'The rep counter uses your camera only after you allow it. Video frames are processed entirely on your device and are never uploaded or recorded.',
       '## Statistics', 'We may count page views with a privacy-friendly, cookie-free analytics service. No tracking cookies are used.',
       '## Third parties', 'Videos are embedded from YouTube (privacy-enhanced mode) and only load when you tap play. Shop links lead to third-party stores with their own privacy policies.' ] },
     vi: { title: 'Chính sách quyền riêng tư', body: [
       'Gym A4 không có đăng nhập và không thu thập tên, email hay thông tin cá nhân của bạn.',
-      '## Dữ liệu trên máy của bạn', 'Theme, ngôn ngữ, lựa chọn hình minh họa và nhật ký tập được lưu trong trình duyệt (localStorage / IndexedDB). Bạn có thể xóa bất cứ lúc nào bằng cách xóa dữ liệu trang web.',
+      '## Dữ liệu trên máy của bạn', 'Theme, ngôn ngữ, lựa chọn hình minh họa, quốc gia mua sắm và nhật ký tập được lưu trong trình duyệt (localStorage / IndexedDB). Các trang bạn mở cũng được lưu để dùng khi không có mạng. Bạn có thể xóa bất cứ lúc nào bằng cách xóa dữ liệu trang web.',
       '## Camera', 'Chức năng đếm rep chỉ dùng camera sau khi bạn cho phép. Hình ảnh được xử lý hoàn toàn trên máy, không bao giờ được tải lên hay ghi lại.',
       '## Thống kê', 'Chúng tôi có thể đếm lượt xem bằng dịch vụ thống kê không dùng cookie. Không dùng cookie theo dõi.',
       '## Bên thứ ba', 'Video được nhúng từ YouTube (chế độ bảo vệ quyền riêng tư) và chỉ tải khi bạn bấm phát. Link mua sắm dẫn tới cửa hàng bên thứ ba có chính sách riêng.' ] },
@@ -43,10 +43,10 @@ export const LEGAL: Record<'about' | 'privacy' | 'disclaimer' | 'affiliate', { e
     en: { title: 'Affiliate disclosure', body: [
       'Some links in the Gym A4 shop are affiliate links. If you buy through them, Gym A4 may earn a small commission at no extra cost to you.',
       'Affiliate links are labelled and marked rel="sponsored". Commissions help keep Gym A4 free and ad-free.',
-      'Prices shown are for reference and may change on the store’s website.' ] },
+      'Links without the label are ordinary links and earn nothing. Prices are set by each store and shown on its website.' ] },
     vi: { title: 'Công bố affiliate', body: [
       'Một số link trong Cửa hàng Gym A4 là link affiliate. Khi bạn mua qua các link này, Gym A4 có thể nhận hoa hồng nhỏ, giá của bạn không đổi.',
       'Link affiliate được ghi nhãn rõ và gắn rel="sponsored". Hoa hồng giúp Gym A4 luôn miễn phí và không quảng cáo.',
-      'Giá hiển thị chỉ để tham khảo và có thể thay đổi trên trang của cửa hàng.' ] },
+      'Link không có nhãn là link thường, không có hoa hồng. Giá do từng cửa hàng quyết định và hiển thị trên trang của họ.' ] },
   },
 };

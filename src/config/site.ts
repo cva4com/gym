@@ -1,3 +1,4 @@
+import type { AffiliateConfig } from '../lib/shop';
 /**
  * Cấu hình chung của Gym A4.
  * `illustrations` chọn bộ hình minh họa giải phẫu (AC-32):
@@ -9,5 +10,11 @@
 export const SITE_CONFIG = {
   illustrations: 'vector' as 'vector' | '3d',
   defaultSex: 'm' as 'm' | 'f',
+  /**
+   * Tài khoản affiliate (T17). Để trống = link mua là link tìm kiếm thường, không có hoa hồng và không gắn nhãn affiliate.
+   *   amazonTags: { US: 'ma-20', GB: 'ma-21' }  mỗi quốc gia một mã Amazon Associates riêng
+   *   wrap: { 'shopee:VN': 'https://.../deeplink?url={url}' }  mẫu deep link của mạng affiliate, {url} = link gốc
+   */
+  affiliate: { amazonTags: {}, wrap: {} } as AffiliateConfig,
   analytics: { provider: 'none' as 'none' | 'cloudflare' | 'goatcounter', token: '' },
 };

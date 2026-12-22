@@ -1,5 +1,5 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const PLACES = ['home', 'office', 'outdoor', 'gym'] as const;
@@ -39,4 +39,18 @@ const exercises = defineCollection({
   }),
 });
 
-export const collections = { exercises };
+const products = defineCollection({
+  loader: file('src/content/products.yaml'),
+  schema: z.object({
+    order: z.number().default(100),
+    category: z.enum(['gear', 'wear', 'nutrition', 'measure']),
+    /** Hiện thêm trong bộ lọc "Cho văn phòng" */
+    office: z.boolean().default(false),
+    i18n: z.object({ en: z.object({ name: z.string(), note: z.string() }) }).catchall(z.object({ name: z.string(), note: z.string() })),
+    search: z.object({ en: z.string() }).catchall(z.string()),
+    links: z.record(z.string(), z.record(z.string(), z.url())).optional(),
+    exclude: z.array(z.string()).default([]),
+  }),
+});
+
+export const collections = { exercises, products };

@@ -1,0 +1,23 @@
+---
+/** Biểu tượng sản phẩm (nét vẽ như mockup M4). Thiếu biểu tượng thì dùng hình túi mua hàng. */
+const { id } = Astro.props as { id: string };
+const ICONS: Record<string, string> = {
+  'adjustable-dumbbells': '<path d="M30 50H70M22 34V66M14 40V60M78 34V66M86 40V60"/>',
+  'kettlebell': '<path d="M36 42C28 14 72 14 64 42"/><circle cx="50" cy="62" r="24"/>',
+  'doorway-pull-up-bar': '<path d="M18 90V12H82V90M18 30H82M34 30V40M66 30V40"/>',
+  'exercise-mat': '<path d="M26 72H88V60H34"/><circle cx="26" cy="60" r="12"/><circle cx="26" cy="60" r="3"/>',
+  'resistance-bands': '<path d="M22 30C22 80 78 80 78 30M14 24H30M70 24H86"/>',
+  'jump-rope': '<path d="M26 20V40M74 20V40M26 40C10 100 90 100 74 40"/>',
+  'exercise-bike': '<circle cx="34" cy="66" r="18"/><path d="M34 66L62 66L54 34M46 34H62M62 66L76 26H86M20 90H84M62 66V90"/>',
+  'foam-roller': '<ellipse cx="26" cy="50" rx="10" ry="20"/><path d="M26 30H76C90 34 90 66 76 70H26M26 46V54"/>',
+  'under-desk-bike': '<path d="M10 22H90M20 22V84M80 22V84"/><circle cx="50" cy="62" r="13"/><path d="M50 62L62 46M56 46H68M50 62L38 78M32 78H44"/>',
+  'running-shoes': '<path d="M12 40V72H88C88 58 72 58 60 50L46 32C40 42 24 46 12 40ZM12 62H86M50 46L58 40"/>',
+  'training-gloves': '<path d="M30 86V54L22 40L30 36L36 44V20H46V40V16H56V40V20H66V44V30H74V60L68 86ZM30 74H70"/>',
+  'whey-protein': '<path d="M28 32H72V88H28ZM34 14H66V32H34ZM28 50H72M28 70H72"/>',
+  'shaker-bottle': '<path d="M32 34H68L62 90H38ZM30 22H70V34H30ZM44 22V12H56V22M42 56H52M43 70H51"/>',
+  'heart-rate-watch': '<path d="M36 28L40 10H60L64 28M36 72L40 90H60L64 72"/><rect x="28" y="28" width="44" height="44" rx="10"/><path d="M34 52H43L48 40L53 60L57 52H66"/>',
+  'body-scale': '<rect x="16" y="18" width="68" height="66" rx="12"/><path d="M34 44C38 28 62 28 66 44ZM50 42L56 34"/>',
+};
+const body = ICONS[id] ?? '<path d="M22 34H78L84 88H16ZM36 44V26C36 8 64 8 64 26V44"/>';
+---
+<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={body} />

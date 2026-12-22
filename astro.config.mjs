@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { pwa } from './src/pwa/integration.mjs';
 import { LOCALES, ENABLED_LOCALES, DEFAULT_LOCALE } from './src/i18n/locales.mjs';
 
 // SITE và BASE đổi qua biến môi trường để chuyển GitHub Pages ↔ Cloudflare Pages không cần sửa code (AC-2).
@@ -19,10 +20,12 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
+      filter: (page) => !page.endsWith('/offline/'),
       i18n: {
         defaultLocale: DEFAULT_LOCALE,
         locales: Object.fromEntries(ENABLED_LOCALES.map((l) => [l.code, l.hreflang])),
       },
     }),
+    pwa({ base: BASE }),
   ],
 });

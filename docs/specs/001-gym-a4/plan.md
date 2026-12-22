@@ -18,7 +18,7 @@ Dự án mới, chưa có code (thư mục `gym` mới có README). Không có r
 | Đếm rep | **MediaPipe Pose Landmarker** (`@mediapipe/tasks-vision`, chạy WebAssembly/WebGL trên máy) | Chạy hoàn toàn trên điện thoại, 33 điểm khớp cơ thể, model "lite" nhẹ |
 | Giọng đọc | Web Speech API (`speechSynthesis`), dự phòng tiếng bíp + số lớn | Không cần file âm thanh cho 20 ngôn ngữ |
 | Lưu dữ liệu | IndexedDB (nhật ký), localStorage (cài đặt) | Không có đăng nhập |
-| PWA | Service worker (Workbox) + manifest | Cài như app, chạy offline |
+| PWA | Service worker tự viết (không cần thêm thư viện) + manifest | Cài như app, chạy offline |
 | Thống kê | Cloudflare Web Analytics hoặc GoatCounter (không cookie) | Miễn phí, không cần bảng hỏi cookie |
 | Hosting | GitHub Pages + GitHub Actions; sau này Cloudflare Pages | 0 đồng |
 | Dịch | Script gọi Claude API (Sonnet 5.5), có bảng thuật ngữ chung | Dịch hàng loạt, giữ thuật ngữ nhất quán |
@@ -169,13 +169,25 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 #### T17. Quy tắc chọn sàn affiliate theo quốc gia + danh sách chương trình cần đăng ký `[OPUS]`
 - **AC:** AC-28, AC-29 · **Công sức:** 2 · **Phụ thuộc:** T7
 - **Lý do cần Opus:** quyết định có đánh đổi (độ chính xác đoán quốc gia, quy định công bố affiliate từng nước)
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành (`src/lib/shop.ts`, 31 quốc gia; cấu hình `affiliate` trong `src/config/site.ts`)
+- **Quy tắc đã chốt:**
+  - Đoán quốc gia: lựa chọn đã lưu → múi giờ → vùng trong ngôn ngữ trình duyệt → ngôn ngữ trang → Mỹ.
+  - Chưa có tài khoản affiliate thì link là link tìm kiếm thường, không gắn nhãn affiliate. Điền tài khoản vào cấu hình thì link, nhãn và dòng công bố tự đổi.
+  - Không hiện giá (khác mockup M4): Amazon chỉ cho hiện giá lấy từ API của họ và có ghi giờ cập nhật.
+- **Chương trình người dùng tự đăng ký:**
+
+| Ưu tiên | Chương trình | Quốc gia | Đăng ký | Điền vào đâu |
+|---|---|---|---|---|
+| 1 | Shopee Affiliate | VN trước, sau đó SG, MY, PH, TH, ID, TW (mỗi nước riêng) | affiliate.shopee.vn, duyệt khoảng 3–5 ngày làm việc | `links` từng sản phẩm, hoặc `wrap['shopee:VN']` |
+| 2 | Amazon Associates | US trước, sau đó GB, CA, AU, DE, FR, JP, IN... (mỗi nước một tài khoản) | affiliate-program.amazon.com; cần 3 đơn hợp lệ trong 180 ngày, tự mua không tính | `amazonTags: { US: '...' }` |
+| 3 | Lazada, Tiki và các sàn còn lại | theo quốc gia | chưa tìm hiểu điều kiện, xem trang của từng sàn | `links` hoặc `wrap` |
+
 #### T18. Trang Cửa hàng `[SONNET]`
-- **AC:** AC-28, AC-29 · **Công sức:** 3 · **Phụ thuộc:** T6, T17 · **Trạng thái:** ⬜ Chưa làm
+- **AC:** AC-28, AC-29 · **Công sức:** 3 · **Phụ thuộc:** T6, T17 · **Trạng thái:** ✅ Hoàn thành (15 sản phẩm trong `src/content/products.yaml`)
 #### T19. PWA: cài đặt và chạy offline `[OPUS]`
 - **AC:** AC-27 · **Công sức:** 3 · **Phụ thuộc:** T5, T16
 - **Lý do cần Opus:** chiến lược cache cho 20 ngôn ngữ và model lớn, lỗi cache khó debug
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành (`src/pwa/`, không dùng Workbox; cần test trên điện thoại thật PWA-1, PWA-2)
 
 ### Phần Nội dung
 #### T20. Quy trình soạn và dịch bằng AI (script, mẫu, bảng thuật ngữ) `[OPUS]`
@@ -200,6 +212,10 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 ## Phát hiện thêm (chưa sửa, cần xác nhận)
 - Cần biết cva4.com đang là repo user site (`<tên>.github.io`) hay project site có gắn tên miền. Nếu là project site thì `gym` phải là thư mục con trong repo đó.
 - Anh/chị cần tự đăng ký các chương trình affiliate (Amazon Associates, Shopee, Lazada...); mỗi chương trình có điều kiện duyệt riêng, thường cần site đã có nội dung.
+
+- URL tìm kiếm của các sàn chưa được bấm thử từ từng quốc gia, xem FE-28.
+- Từ khóa tìm kiếm ngoài tiếng Anh và tiếng Việt do AI dịch, nên nhờ người bản xứ xem lại cùng T22.
+- Trên điện thoại không có đường dẫn tới Chương trình, Xu hướng, Blog, Dinh dưỡng (menu trên bị ẩn, nút "Thêm" mở trang Giới thiệu). Công cụ và Cửa hàng đã có link ở chân trang.
 
 ## Rủi ro và rollback
 | Rủi ro | Cách giảm |

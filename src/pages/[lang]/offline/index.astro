@@ -1,0 +1,23 @@
+---
+// Trang hiện khi mất mạng và trang cần mở chưa được lưu (AC-27). Service worker trả về trang này.
+import Base from '../../../layouts/Base.astro';
+import { t, langPaths } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+---
+<Base lang={lang} title={t(lang, 'off.title')} noindex>
+  <div class="wrap" style="padding:60px 24px;text-align:center;max-width:640px">
+    <h1>{t(lang, 'off.title')}</h1>
+    <p class="muted">{t(lang, 'off.text')}</p>
+    <p class="muted">{t(lang, 'off.counter')}</p>
+    <p style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      <button class="btn primary" type="button" id="retry">{t(lang, 'off.retry')}</button>
+      <a class="btn ghost" href={href(lang, 'exercises')}>{t(lang, 'nav.exercises')}</a>
+      <a class="btn ghost" href={href(lang, 'tools')}>{t(lang, 'nav.tools')}</a>
+    </p>
+  </div>
+</Base>
+<script>
+  document.getElementById('retry')!.addEventListener('click', () => location.reload());
+</script>

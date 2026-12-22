@@ -11,11 +11,15 @@ const { lang } = Astro.props as { lang: string };
     </div>
     <div>
       <nav aria-label="Footer">
+        <a href={href(lang, 'tools')}>{t(lang, 'nav.tools')}</a>
+        <a href={href(lang, 'shop')}>{t(lang, 'nav.shop')}</a>
         <a href={href(lang, 'legal/about')}>{t(lang, 'footer.about')}</a>
         <a href={href(lang, 'legal/privacy')}>{t(lang, 'footer.privacy')}</a>
         <a href={href(lang, 'legal/disclaimer')}>{t(lang, 'footer.disclaimerLink')}</a>
         <a href={href(lang, 'legal/affiliate')}>{t(lang, 'footer.affiliate')}</a>
       </nav>
+      <p data-install hidden><button class="pill" type="button">⤓ {t(lang, 'pwa.install')}</button></p>
+      <p data-install-ios hidden>{t(lang, 'pwa.ios')}</p>
       <p>{t(lang, 'footer.noLogin')} · © {new Date().getFullYear()} cva4.com</p>
     </div>
   </div>

@@ -21,3 +21,4 @@ function setSex(sex: string) {
 }
 document.querySelectorAll<HTMLButtonElement>('[data-sex-btn]').forEach((b) => b.addEventListener('click', () => setSex(b.dataset.sexBtn!)));
 setSex(d.dataset.sex || 'm');
+import './pwa';

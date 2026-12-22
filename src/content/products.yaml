@@ -1,0 +1,384 @@
+# Sản phẩm của trang Cửa hàng (T18, AC-28).
+# search : từ khóa tìm trên sàn theo ngôn ngữ của từng quốc gia (bắt buộc có en).
+# links  : link riêng, thay cho link tìm kiếm. Dán link affiliate của từng sản phẩm vào đây, ví dụ:
+#            links: { VN: { shopee: "https://s.shopee.vn/..." }, US: { amazon: "https://www.amazon.com/dp/...?tag=..." } }
+# exclude: quốc gia không bán, sản phẩm sẽ bị ẩn, ví dụ exclude: [SG].
+# Không ghi giá: Amazon cấm hiển thị giá tĩnh, và giá trên sàn đổi liên tục.
+
+adjustable-dumbbells:
+  order: 1
+  category: gear
+  i18n:
+    en: { name: "Adjustable dumbbells", note: "One pair replaces a whole rack. Good for curls and shoulder presses." }
+    vi: { name: "Bộ tạ đơn điều chỉnh", note: "Một bộ thay cho cả giàn tạ. Hợp với bài cuốn tạ và đẩy vai." }
+  search:
+    en: "adjustable dumbbells"
+    vi: "tạ đơn điều chỉnh"
+    zh-hans: "可调节哑铃"
+    zh-hant: "可調式啞鈴"
+    ja: "可変式ダンベル"
+    ko: "조절식 덤벨"
+    ru: "разборные гантели"
+    pl: "hantle regulowane"
+    de: "verstellbare hanteln"
+    fr: "haltères réglables"
+    es: "mancuernas ajustables"
+    pt-br: "halteres ajustáveis"
+    it: "manubri regolabili"
+    nl: "verstelbare dumbbells"
+    tr: "ayarlanabilir dambıl"
+    id: "dumbbell adjustable"
+    th: "ดัมเบลปรับน้ำหนัก"
+
+kettlebell:
+  order: 2
+  category: gear
+  i18n:
+    en: { name: "Kettlebell", note: "For swings, squats and full-body circuits." }
+    vi: { name: "Tạ ấm kettlebell", note: "Dùng cho bài swing, squat và chuỗi bài toàn thân." }
+  search:
+    en: "kettlebell"
+    vi: "tạ ấm kettlebell"
+    zh-hans: "壶铃"
+    zh-hant: "壺鈴"
+    ja: "ケトルベル"
+    ko: "케틀벨"
+    ru: "гиря"
+    pl: "kettlebell"
+    de: "kettlebell"
+    fr: "kettlebell"
+    es: "kettlebell pesa rusa"
+    pt-br: "kettlebell"
+    it: "kettlebell"
+    nl: "kettlebell"
+    tr: "kettlebell"
+    id: "kettlebell"
+    th: "เคตเทิลเบล"
+
+doorway-pull-up-bar:
+  order: 3
+  category: gear
+  i18n:
+    en: { name: "Doorway pull-up bar", note: "Pull-ups at home without drilling. Check your door frame width first." }
+    vi: { name: "Xà đơn gắn cửa", note: "Kéo xà tại nhà, không cần khoan. Hãy đo khung cửa trước khi mua." }
+  search:
+    en: "doorway pull up bar"
+    vi: "xà đơn gắn cửa"
+    zh-hans: "门上单杠"
+    zh-hant: "門框單槓"
+    ja: "懸垂バー ドア"
+    ko: "문틀 철봉"
+    ru: "турник в дверной проем"
+    pl: "drążek do podciągania do drzwi"
+    de: "klimmzugstange türrahmen"
+    fr: "barre de traction porte"
+    es: "barra dominadas puerta"
+    pt-br: "barra fixa de porta"
+    it: "barra trazioni porta"
+    nl: "optrekstang deur"
+    tr: "kapı barfiks demiri"
+    id: "pull up bar pintu"
+    th: "บาร์โหนติดประตู"
+
+exercise-mat:
+  order: 4
+  category: gear
+  i18n:
+    en: { name: "Exercise mat", note: "Cushions knees and back for planks, crunches and glute bridges." }
+    vi: { name: "Thảm tập", note: "Đỡ đau gối và lưng khi tập plank, gập bụng, nâng mông." }
+  search:
+    en: "exercise mat"
+    vi: "thảm tập gym yoga"
+    zh-hans: "健身垫"
+    zh-hant: "健身墊"
+    ja: "トレーニングマット"
+    ko: "운동 매트"
+    ru: "коврик для фитнеса"
+    pl: "mata do ćwiczeń"
+    de: "fitnessmatte"
+    fr: "tapis de fitness"
+    es: "esterilla fitness"
+    pt-br: "colchonete para exercícios"
+    it: "tappetino fitness"
+    nl: "fitnessmat"
+    tr: "egzersiz matı"
+    id: "matras olahraga"
+    th: "เสื่อออกกำลังกาย"
+
+resistance-bands:
+  order: 5
+  category: gear
+  office: true
+  i18n:
+    en: { name: "Resistance bands", note: "Light enough for a desk drawer. Also makes pull-ups easier." }
+    vi: { name: "Dây kháng lực", note: "Nhẹ, để vừa ngăn bàn làm việc. Còn giúp tập kéo xà dễ hơn." }
+  search:
+    en: "resistance bands set"
+    vi: "dây kháng lực tập gym"
+    zh-hans: "弹力带 健身"
+    zh-hant: "彈力帶 健身"
+    ja: "トレーニングチューブ"
+    ko: "운동 밴드"
+    ru: "эспандер резинка для фитнеса"
+    pl: "gumy oporowe"
+    de: "fitnessbänder"
+    fr: "bandes élastiques musculation"
+    es: "bandas elásticas fitness"
+    pt-br: "elástico extensor treino"
+    it: "elastici fitness"
+    nl: "weerstandsbanden"
+    tr: "direnç bandı"
+    id: "resistance band"
+    th: "ยางยืดออกกำลังกาย"
+
+jump-rope:
+  order: 6
+  category: gear
+  i18n:
+    en: { name: "Jump rope", note: "The cheapest cardio tool. Needs only a small space." }
+    vi: { name: "Dây nhảy", note: "Dụng cụ cardio rẻ nhất, chỉ cần một khoảng trống nhỏ." }
+  search:
+    en: "jump rope fitness"
+    vi: "dây nhảy thể dục"
+    zh-hans: "跳绳"
+    zh-hant: "跳繩"
+    ja: "縄跳び トレーニング"
+    ko: "줄넘기"
+    ru: "скакалка"
+    pl: "skakanka"
+    de: "springseil"
+    fr: "corde à sauter"
+    es: "comba saltar"
+    pt-br: "corda de pular"
+    it: "corda per saltare"
+    nl: "springtouw"
+    tr: "atlama ipi"
+    id: "lompat tali skipping"
+    th: "เชือกกระโดด"
+
+exercise-bike:
+  order: 7
+  category: gear
+  i18n:
+    en: { name: "Exercise bike", note: "Low-impact cardio that is easy on the knees." }
+    vi: { name: "Xe đạp tập tại nhà", note: "Cardio ít va đập, nhẹ cho khớp gối." }
+  search:
+    en: "exercise bike"
+    vi: "xe đạp tập thể dục tại nhà"
+    zh-hans: "动感单车 家用"
+    zh-hant: "健身車"
+    ja: "フィットネスバイク"
+    ko: "실내자전거"
+    ru: "велотренажер"
+    pl: "rower stacjonarny"
+    de: "heimtrainer fahrrad"
+    fr: "vélo d’appartement"
+    es: "bicicleta estática"
+    pt-br: "bicicleta ergométrica"
+    it: "cyclette"
+    nl: "hometrainer"
+    tr: "kondisyon bisikleti"
+    id: "sepeda statis"
+    th: "จักรยานออกกำลังกาย"
+
+foam-roller:
+  order: 8
+  category: gear
+  i18n:
+    en: { name: "Foam roller", note: "Loosens tight muscles after training." }
+    vi: { name: "Con lăn giãn cơ", note: "Giúp thả lỏng cơ sau buổi tập." }
+  search:
+    en: "foam roller"
+    vi: "con lăn giãn cơ"
+    zh-hans: "泡沫轴"
+    zh-hant: "瑜珈滾筒"
+    ja: "フォームローラー"
+    ko: "폼롤러"
+    ru: "массажный ролик"
+    pl: "roller do masażu"
+    de: "faszienrolle"
+    fr: "rouleau de massage"
+    es: "rodillo de espuma"
+    pt-br: "rolo de liberação miofascial"
+    it: "rullo massaggio"
+    nl: "foamroller"
+    tr: "köpük rulo"
+    id: "foam roller"
+    th: "โฟมโรลเลอร์"
+
+under-desk-bike:
+  order: 9
+  category: gear
+  office: true
+  i18n:
+    en: { name: "Under-desk pedal exerciser", note: "Keep your legs moving while you work." }
+    vi: { name: "Máy đạp chân dưới gầm bàn", note: "Vận động chân ngay khi đang ngồi làm việc." }
+  search:
+    en: "under desk pedal exerciser"
+    vi: "máy đạp chân dưới gầm bàn"
+    zh-hans: "桌下脚踏车"
+    zh-hant: "桌下腳踏車"
+    ja: "足こぎ 運動器具"
+    ko: "책상 밑 자전거"
+    ru: "мини велотренажер"
+    pl: "rotor rehabilitacyjny"
+    de: "pedaltrainer schreibtisch"
+    fr: "pédalier de bureau"
+    es: "pedales estáticos escritorio"
+    pt-br: "mini bicicleta ergométrica"
+    it: "pedaliera da scrivania"
+    nl: "stoelfiets"
+    tr: "mini pedal bisiklet"
+    id: "sepeda statis mini"
+    th: "จักรยานมินิใต้โต๊ะ"
+
+running-shoes:
+  order: 10
+  category: wear
+  i18n:
+    en: { name: "Running shoes", note: "Pick a size with a thumb’s width of room at the toes." }
+    vi: { name: "Giày chạy bộ", note: "Chọn cỡ còn dư khoảng một ngón tay ở mũi giày." }
+  search:
+    en: "running shoes"
+    vi: "giày chạy bộ"
+    zh-hans: "跑步鞋"
+    zh-hant: "慢跑鞋"
+    ja: "ランニングシューズ"
+    ko: "러닝화"
+    ru: "кроссовки для бега"
+    pl: "buty do biegania"
+    de: "laufschuhe"
+    fr: "chaussures de running"
+    es: "zapatillas running"
+    pt-br: "tênis de corrida"
+    it: "scarpe running"
+    nl: "hardloopschoenen"
+    tr: "koşu ayakkabısı"
+    id: "sepatu lari"
+    th: "รองเท้าวิ่ง"
+
+training-gloves:
+  order: 11
+  category: wear
+  i18n:
+    en: { name: "Training gloves", note: "Better grip and fewer blisters on the bar." }
+    vi: { name: "Găng tay tập gym", note: "Bám xà chắc hơn, đỡ chai tay." }
+  search:
+    en: "gym gloves"
+    vi: "găng tay tập gym"
+    zh-hans: "健身手套"
+    zh-hant: "健身手套"
+    ja: "トレーニンググローブ"
+    ko: "헬스 장갑"
+    ru: "перчатки для фитнеса"
+    pl: "rękawiczki treningowe"
+    de: "fitness handschuhe"
+    fr: "gants de musculation"
+    es: "guantes gimnasio"
+    pt-br: "luva para academia"
+    it: "guanti palestra"
+    nl: "fitness handschoenen"
+    tr: "fitness eldiveni"
+    id: "sarung tangan gym"
+    th: "ถุงมือฟิตเนส"
+
+whey-protein:
+  order: 12
+  category: nutrition
+  i18n:
+    en: { name: "Whey protein", note: "A convenient supplement, not a meal replacement. Check the label if you have allergies or kidney disease." }
+    vi: { name: "Whey protein", note: "Bổ sung đạm tiện lợi, không thay bữa ăn. Người dị ứng hoặc có bệnh thận cần đọc kỹ nhãn." }
+  search:
+    en: "whey protein"
+    vi: "whey protein"
+    zh-hans: "乳清蛋白粉"
+    zh-hant: "乳清蛋白"
+    ja: "ホエイプロテイン"
+    ko: "웨이 프로틴"
+    ru: "сывороточный протеин"
+    pl: "białko serwatkowe wpc"
+    de: "whey protein pulver"
+    fr: "whey protéine"
+    es: "proteína whey"
+    pt-br: "whey protein"
+    it: "proteine whey"
+    nl: "whey eiwit"
+    tr: "whey protein"
+    id: "whey protein"
+    th: "เวย์โปรตีน"
+
+shaker-bottle:
+  order: 13
+  category: nutrition
+  office: true
+  i18n:
+    en: { name: "Shaker / water bottle", note: "Keep water within reach at the gym or the office." }
+    vi: { name: "Bình lắc / bình nước", note: "Luôn có nước bên cạnh ở phòng gym hay văn phòng." }
+  search:
+    en: "shaker bottle"
+    vi: "bình lắc tập gym"
+    zh-hans: "摇摇杯"
+    zh-hant: "搖搖杯"
+    ja: "プロテインシェイカー"
+    ko: "쉐이커 보틀"
+    ru: "шейкер спортивный"
+    pl: "shaker do odżywek"
+    de: "protein shaker"
+    fr: "shaker protéine"
+    es: "botella mezcladora shaker"
+    pt-br: "coqueteleira"
+    it: "shaker proteine"
+    nl: "shakebeker"
+    tr: "shaker matara"
+    id: "botol shaker"
+    th: "แก้วเชค"
+
+heart-rate-watch:
+  order: 14
+  category: measure
+  i18n:
+    en: { name: "Heart-rate watch", note: "Track effort and heart rate during cardio." }
+    vi: { name: "Đồng hồ đo nhịp tim", note: "Theo dõi nhịp tim và cường độ khi tập cardio." }
+  search:
+    en: "heart rate monitor watch"
+    vi: "đồng hồ thông minh đo nhịp tim"
+    zh-hans: "心率手表 运动"
+    zh-hant: "心率手錶 運動"
+    ja: "スポーツウォッチ 心拍"
+    ko: "심박 스마트워치"
+    ru: "фитнес часы с пульсометром"
+    pl: "zegarek sportowy z pulsometrem"
+    de: "sportuhr herzfrequenz"
+    fr: "montre cardio"
+    es: "reloj deportivo pulsómetro"
+    pt-br: "relógio monitor cardíaco"
+    it: "orologio cardiofrequenzimetro"
+    nl: "sporthorloge hartslagmeter"
+    tr: "nabız ölçer akıllı saat"
+    id: "jam tangan olahraga detak jantung"
+    th: "นาฬิกาวัดหัวใจ"
+
+body-scale:
+  order: 15
+  category: measure
+  i18n:
+    en: { name: "Smart body scale", note: "Weekly averages tell you more than daily numbers." }
+    vi: { name: "Cân sức khỏe thông minh", note: "Nên xem trung bình theo tuần thay vì từng ngày." }
+  search:
+    en: "smart body scale"
+    vi: "cân sức khỏe thông minh"
+    zh-hans: "体脂秤"
+    zh-hant: "體脂計"
+    ja: "体組成計"
+    ko: "체지방 체중계"
+    ru: "умные весы"
+    pl: "waga łazienkowa smart"
+    de: "körperfettwaage"
+    fr: "balance connectée"
+    es: "báscula inteligente"
+    pt-br: "balança bioimpedância"
+    it: "bilancia pesapersone smart"
+    nl: "slimme weegschaal"
+    tr: "akıllı tartı"
+    id: "timbangan badan digital"
+    th: "เครื่องชั่งน้ำหนักอัจฉริยะ"

@@ -77,6 +77,16 @@ const en = {
   'log.thisWeek': 'This week', 'log.sessions': 'sessions', 'log.totalReps': 'total reps', 'log.empty': 'No workouts yet. Use the camera counter or add a set manually.',
   'log.add': 'Add a set', 'log.export': 'Export file', 'log.import': 'Import file', 'log.clear': 'Delete all', 'log.confirmClear': 'Delete all workouts on this device?',
   'log.imported': '{n} entries imported.', 'log.badFile': 'This file is not a Gym A4 log.', 'log.delete': 'Delete', 'log.week': 'Week of {d}', 'log.month': 'By month',
+  'shop.title': 'Shop', 'shop.lead': 'Gear and products picked for the exercises on Gym A4. You buy directly from the store.',
+  'shop.for': 'Showing stores for:', 'shop.note': 'Buttons open a search on the store’s website. Prices, sellers and delivery are set by the store.',
+  'shop.disc': 'Some links are affiliate links: Gym A4 may earn a small commission when you buy, at no extra cost to you.', 'shop.learn': 'Learn more',
+  'shop.amazon': 'As an Amazon Associate, Gym A4 earns from qualifying purchases.',
+  'shop.aff': 'Affiliate link', 'shop.newTab': 'opens in a new tab', 'shop.filter': 'Filter products',
+  'shop.all': 'All', 'shop.gear': 'Equipment', 'shop.wear': 'Clothing', 'shop.nutrition': 'Nutrition', 'shop.measure': 'Trackers', 'shop.office': 'For the office',
+  'shop.empty': 'No products in this group for the selected country.', 'shop.hint': 'Wrong country? Change it at the top. Products not sold in the selected country are hidden.',
+  'pwa.install': 'Install app', 'pwa.ios': 'To install on iPhone or iPad: tap Share, then “Add to Home Screen”.',
+  'off.title': 'You are offline', 'off.text': 'This page has not been saved on your device yet. Pages you have opened, the tools and your log still work.',
+  'off.counter': 'The rep counter works offline after you have used it once with a connection.', 'off.retry': 'Try again',
 };
 type Dict = typeof en;
 export type UIKey = keyof Dict;
@@ -152,6 +162,16 @@ const vi: Partial<Dict> = {
   'log.thisWeek': 'Tuần này', 'log.sessions': 'buổi', 'log.totalReps': 'tổng số lần', 'log.empty': 'Chưa có buổi tập nào. Hãy dùng đếm rep bằng camera hoặc thêm hiệp bằng tay.',
   'log.add': 'Thêm hiệp', 'log.export': 'Xuất file', 'log.import': 'Nhập file', 'log.clear': 'Xóa tất cả', 'log.confirmClear': 'Xóa toàn bộ nhật ký tập trên máy này?',
   'log.imported': 'Đã nhập {n} bản ghi.', 'log.badFile': 'File này không phải nhật ký Gym A4.', 'log.delete': 'Xóa', 'log.week': 'Tuần từ {d}', 'log.month': 'Theo tháng',
+  'shop.title': 'Cửa hàng', 'shop.lead': 'Dụng cụ và sản phẩm được chọn cho các bài tập trên Gym A4. Bạn mua trực tiếp trên sàn thương mại.',
+  'shop.for': 'Đang hiển thị cho:', 'shop.note': 'Nút bên dưới mở trang tìm kiếm của sàn. Giá, người bán và giao hàng do sàn quyết định.',
+  'shop.disc': 'Một số link là link affiliate: Gym A4 có thể nhận hoa hồng nhỏ khi bạn mua, giá của bạn không đổi.', 'shop.learn': 'Tìm hiểu thêm',
+  'shop.amazon': 'Với tư cách là Cộng tác viên Amazon, Gym A4 nhận hoa hồng từ các giao dịch mua đủ điều kiện.',
+  'shop.aff': 'Link affiliate', 'shop.newTab': 'mở tab mới', 'shop.filter': 'Lọc sản phẩm',
+  'shop.all': 'Tất cả', 'shop.gear': 'Dụng cụ', 'shop.wear': 'Trang phục', 'shop.nutrition': 'Dinh dưỡng', 'shop.measure': 'Thiết bị đo', 'shop.office': 'Cho văn phòng',
+  'shop.empty': 'Nhóm này chưa có sản phẩm cho quốc gia đã chọn.', 'shop.hint': 'Chưa đúng quốc gia của bạn? Đổi quốc gia ở góc trên. Sản phẩm không bán ở quốc gia đã chọn sẽ được ẩn.',
+  'pwa.install': 'Cài ứng dụng', 'pwa.ios': 'Cài trên iPhone, iPad: bấm Chia sẻ, rồi chọn “Thêm vào MH chính”.',
+  'off.title': 'Bạn đang ngoại tuyến', 'off.text': 'Trang này chưa được lưu trên máy. Các trang bạn đã mở, công cụ và nhật ký vẫn dùng được.',
+  'off.counter': 'Đếm rep bằng camera dùng được khi không có mạng, sau khi bạn đã dùng một lần lúc có mạng.', 'off.retry': 'Thử lại',
 };
 
 const dicts: Record<string, Partial<Dict>> = { en, vi };

@@ -118,6 +118,8 @@ Hình người cơ bắp thật hơn, tô đỏ cơ chính và cam nhạt cơ ph
 [🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-05-nhom-co-giai-phau.html)
 
 ### M4. Cửa hàng affiliate (mới)
+Bản đã code khác mockup một điểm: không hiện giá, vì Amazon cấm hiện giá tĩnh và giá trên sàn đổi liên tục. Ảnh bản đã code: [app-cua-hang.png](../../screenshots/app-cua-hang.png)
+
 ![M4](../../mockups/001-gym-a4-mockup-04-cua-hang.png)
 
 [🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-04-cua-hang.html)

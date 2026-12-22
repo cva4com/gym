@@ -31,8 +31,19 @@ npm run preview  # xem bản build
 | `src/i18n/locales.mjs` | 20 ngôn ngữ; bật ngôn ngữ bằng `enabled: true` khi đã dịch xong |
 | `src/i18n/ui.ts` | Chuỗi giao diện theo ngôn ngữ (thiếu thì dùng tiếng Anh) |
 | `src/config/site.ts` | Cấu hình chung, gồm `illustrations: 'vector' \| '3d'` để đổi bộ hình minh họa |
+| `src/content/products.yaml` | Sản phẩm của Cửa hàng: tên, từ khóa tìm kiếm, link affiliate riêng |
+| `src/lib/shop.ts` | Quốc gia, sàn và quy tắc tạo link mua |
+| `src/pwa/` | Service worker (chạy khi không có mạng), `dist/sw.js` được tạo lúc build |
 | `src/lib/body.ts` | Hình người giải phẫu vector (nam/nữ, trước/sau) |
 | `src/lib/calc.ts` | Công thức BMI, TDEE (Mifflin–St Jeor), 1RM (Epley) |
+
+## Bật link affiliate
+
+Khi chưa điền gì, Cửa hàng dùng link tìm kiếm thường và không gắn nhãn affiliate. Khi có tài khoản, điền một trong ba chỗ rồi push:
+
+- Mã Amazon của từng nước: `affiliate.amazonTags` trong `src/config/site.ts`.
+- Link rút gọn của từng sản phẩm: `links` trong `src/content/products.yaml`.
+- Mẫu deep link của mạng affiliate: `affiliate.wrap` trong `src/config/site.ts`.
 
 ## Thêm bài tập
 

@@ -4,7 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import TabBar from '../components/TabBar.astro';
 import { ENABLED_LOCALES, localeInfo, t } from '../i18n/ui';
-import { swapLang } from '../lib/url';
+import { asset, swapLang } from '../lib/url';
 import { SITE_CONFIG } from '../config/site';
 
 interface Props { lang: string; title?: string; description?: string; section?: string; noindex?: boolean }
@@ -34,6 +34,8 @@ const xDefault = new URL(swapLang(path, 'en'), Astro.site).href;
   <meta property="og:locale" content={info.hreflang.replace('-', '_')} />
   <meta name="theme-color" content="#C2410C" />
   <link rel="icon" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`} type="image/svg+xml" />
+  <link rel="manifest" href={asset('manifest.webmanifest')} />
+  <link rel="apple-touch-icon" href={asset('icons/apple-touch-icon.png')} />
   <!-- Đặt theme và hình nam/nữ trước khi vẽ trang để không bị nháy (AC-5) -->
   <script is:inline>
     (function(){try{var d=document.documentElement;var t=localStorage.getItem('gymA4.theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t;var s=localStorage.getItem('gymA4.sex')||d.dataset.defaultSex||'m';d.dataset.sex=s;localStorage.setItem('gymA4.lang',d.lang.toLowerCase());}catch(e){}})();

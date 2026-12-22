@@ -90,6 +90,7 @@ const cfg = {
 <script>
   import { RepCounter, type Exercise } from '../../../lib/repcounter';
   import { addLog } from '../../../lib/log';
+  import { keepOffline } from '../../../lib/pwa';
 
   const root = document.querySelector<HTMLElement>('.counter-page')!;
   const cfg = JSON.parse(root.dataset.cfg!);
@@ -141,6 +142,7 @@ const cfg = {
       minPoseDetectionConfidence: 0.5, minPosePresenceConfidence: 0.5, minTrackingConfidence: 0.5,
     });
     try { landmarker = await make('GPU'); } catch { landmarker = await make('CPU'); }
+    keepOffline([cfg.model, fileset.wasmLoaderPath, fileset.wasmBinaryPath]);
     return landmarker;
   }
   async function openCamera() {
