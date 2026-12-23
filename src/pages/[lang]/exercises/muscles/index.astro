@@ -11,7 +11,7 @@ const exs = await allExercises();
 const n = (m: string) => exs.filter((e) => e.data.primary.includes(m as any) || e.data.secondary.includes(m as any)).length;
 const all = ['chest', 'shoulders', 'biceps', 'forearms', 'abs', 'quads', 'calves'];
 ---
-<Base lang={lang} section="exercises" title={t(lang, 'muscles.title')}>
+<Base lang={lang} section="exercises" title={t(lang, 'muscles.title')} description={t(lang, 'muscles.lead')}>
   <div class="wrap" style="padding-top:24px">
     <div class="sechead">
       <div><h1>{t(lang, 'muscles.title')}</h1><p class="muted" style="margin:0">{t(lang, 'muscles.lead')}</p></div>

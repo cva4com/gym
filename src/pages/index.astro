@@ -1,6 +1,6 @@
 ---
 // /gym/ → tự chuyển sang ngôn ngữ phù hợp (AC-10). Có link dự phòng khi tắt JavaScript.
-import { ENABLED_LOCALES } from '../i18n/ui';
+import { ENABLED_LOCALES, t } from '../i18n/ui';
 import { href } from '../lib/url';
 const codes = ENABLED_LOCALES.map((l) => l.code);
 const base = href(null);
@@ -9,7 +9,9 @@ const base = href(null);
 <html lang="en">
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Gym A4</title>
+  <title>{`Gym A4 · ${t('en', 'site.tagline')}`}</title>
+  <meta name="description" content={t('en', 'site.description')} />
+  <link rel="canonical" href={new URL(base, Astro.site).href} />
   {ENABLED_LOCALES.map((l) => <link rel="alternate" hreflang={l.hreflang} href={new URL(href(l.code), Astro.site).href} />)}
   <link rel="alternate" hreflang="x-default" href={new URL(href('en'), Astro.site).href} />
   <script is:inline define:vars={{ codes, base }}>

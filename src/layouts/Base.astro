@@ -4,7 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import TabBar from '../components/TabBar.astro';
 import { ENABLED_LOCALES, localeInfo, t } from '../i18n/ui';
-import { asset, swapLang } from '../lib/url';
+import { asset, href, swapLang } from '../lib/url';
 import { SITE_CONFIG } from '../config/site';
 
 interface Props { lang: string; title?: string; description?: string; section?: string; noindex?: boolean }
@@ -16,6 +16,17 @@ const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site);
 const alternates = ENABLED_LOCALES.map((l) => ({ hreflang: l.hreflang, href: new URL(swapLang(path, l.code), Astro.site).href }));
 const xDefault = new URL(swapLang(path, 'en'), Astro.site).href;
+const ogImage = new URL(asset('og.png'), Astro.site).href;
+const homeUrl = new URL(href(lang), Astro.site).href;
+// Dữ liệu có cấu trúc schema.org: trang chủ là WebApplication, trang con có vụn bánh mì về trang chủ.
+const jsonLd = title
+  ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Gym A4', item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: title, item: canonical.href },
+    ] }
+  : { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Gym A4', url: homeUrl, description: desc, image: ogImage,
+      applicationCategory: 'HealthApplication', operatingSystem: 'Any', inLanguage: info.hreflang, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } };
+const gaId = import.meta.env.PROD && SITE_CONFIG.analytics.provider === 'ga4' ? SITE_CONFIG.analytics.token : '';
 ---
 <!doctype html>
 <html lang={info.hreflang} dir={info.dir} data-default-sex={SITE_CONFIG.defaultSex}>
@@ -31,15 +42,35 @@ const xDefault = new URL(swapLang(path, 'en'), Astro.site).href;
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={desc} />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Gym A4" />
+  <meta property="og:url" content={canonical.href} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta property="og:locale" content={info.hreflang.replace('-', '_')} />
   <meta name="theme-color" content="#C2410C" />
   <link rel="icon" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`} type="image/svg+xml" />
   <link rel="manifest" href={asset('manifest.webmanifest')} />
   <link rel="apple-touch-icon" href={asset('icons/apple-touch-icon.png')} />
+  {!noindex && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
   <!-- Đặt theme và hình nam/nữ trước khi vẽ trang để không bị nháy (AC-5) -->
   <script is:inline>
     (function(){try{var d=document.documentElement;var t=localStorage.getItem('gymA4.theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t;var s=localStorage.getItem('gymA4.sex')||d.dataset.defaultSex||'m';d.dataset.sex=s;localStorage.setItem('gymA4.lang',d.lang.toLowerCase());}catch(e){}})();
   </script>
+  {gaId && <script is:inline define:vars={{ gaId, gaHost: Astro.site?.hostname }}>
+    // Google Analytics 4: chỉ chạy trên tên miền thật để chạy thử không làm sai số liệu.
+    if (location.hostname === gaHost) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', gaId);
+      const s = document.createElement('script');
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtag/js?id=${gaId}`;
+      document.head.append(s);
+    }
+  </script>}
 </head>
 <body>
   <a class="skip" href="#main">{t(lang, 'ui.skip')}</a>

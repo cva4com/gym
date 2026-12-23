@@ -10,7 +10,7 @@ const L = (k: string) => t(lang, k as any);
 const names = Object.fromEntries((await allExercises()).map((e) => [e.id, exText(e, lang).title]));
 const i18n = { week: L('log.week'), imported: L('log.imported'), bad: L('log.badFile'), confirm: L('log.confirmClear'), del: L('log.delete'), reps: L('c.reps') };
 ---
-<Base lang={lang} section="log" title={L('log.title')}>
+<Base lang={lang} section="log" title={L('log.title')} description={L('log.lead')}>
   <div class="wrap" style="padding-top:24px;max-width:820px" id="logRoot" data-names={JSON.stringify(names)} data-i18n={JSON.stringify(i18n)} data-lang={localeInfo(lang).hreflang}>
     <h1>{L('log.title')}</h1>
     <p class="muted">{L('log.lead')}</p>

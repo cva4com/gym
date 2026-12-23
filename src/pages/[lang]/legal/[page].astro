@@ -8,10 +8,10 @@ export function getStaticPaths() {
 const { lang, page } = Astro.params as { lang: string; page: keyof typeof LEGAL };
 const doc = LEGAL[page][lang as 'en' | 'vi'] ?? LEGAL[page].en;
 ---
-<Base lang={lang} section="more" title={doc.title}>
+<Base lang={lang} section="more" title={doc.title} description={doc.body[0]}>
   <article class="wrap prose">
     <h1>{doc.title}</h1>
-    <p class="muted small">{t(lang, 'legal.updated')}: 2026-12-21</p>
+    <p class="muted small">{t(lang, 'legal.updated')}: 2026-12-23</p>
     {doc.body.map((p) => (p.startsWith('## ') ? <h2>{p.slice(3)}</h2> : <p>{p}</p>))}
   </article>
 </Base>

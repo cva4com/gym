@@ -16,5 +16,6 @@ export const SITE_CONFIG = {
    *   wrap: { 'shopee:VN': 'https://.../deeplink?url={url}' }  mẫu deep link của mạng affiliate, {url} = link gốc
    */
   affiliate: { amazonTags: {}, wrap: {} } as AffiliateConfig,
-  analytics: { provider: 'none' as 'none' | 'cloudflare' | 'goatcounter', token: '' },
+  /** Thống kê lượt xem. 'ga4' dùng cookie: đổi hoặc tắt thì sửa mục Thống kê ở lib/legal.ts cho khớp. */
+  analytics: { provider: 'ga4' as 'none' | 'ga4' | 'cloudflare' | 'goatcounter', token: 'G-0SM6SYKD3T' },
 };
