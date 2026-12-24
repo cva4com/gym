@@ -1,0 +1,37 @@
+places: [home, office, outdoor, gym]
+equipment: [band]
+primary: [back]
+secondary: [biceps, forearms]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 10", intermediate: "4 × 15" }
+order: 44
+i18n:
+  en:
+    title: Seated band row
+    summary: Back training that fits in a drawer. All you need is a resistance band.
+    steps:
+      - Sit on the floor or on the front of a stable chair with your legs forward.
+      - Loop the band around the middle of your feet and hold one end in each hand.
+      - Sit tall and pull your elbows back past your ribs.
+      - Squeeze your shoulder blades, then return slowly.
+    mistakes:
+      - Leaning back to pull
+      - Letting the band snap back
+      - Using a band with cracks or tears
+    easier: Use a lighter band
+    harder: Hold for 3 seconds at the end of each pull
+  vi:
+    title: Ngồi kéo dây kháng lực
+    summary: Bài tập lưng với dụng cụ bỏ vừa ngăn kéo. Chỉ cần một sợi dây kháng lực.
+    steps:
+      - Ngồi trên sàn hoặc nửa trước ghế chắc chắn, hai chân đưa ra trước.
+      - Vòng dây qua giữa lòng bàn chân, mỗi tay cầm một đầu dây.
+      - Ngồi thẳng lưng, kéo khuỷu tay ra sau qua sườn.
+      - Siết hai bả vai rồi trả dây về chậm.
+    mistakes:
+      - Ngả người ra sau để kéo
+      - Để dây bật về
+      - Dùng dây đã nứt hoặc rách
+    easier: Dùng dây nhẹ hơn
+    harder: Giữ 3 giây ở cuối mỗi lần kéo

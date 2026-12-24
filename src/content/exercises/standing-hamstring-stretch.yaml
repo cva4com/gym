@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [hamstrings]
+secondary: [calves]
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 20 s each side", intermediate: "2 × 40 s each side" }
+order: 59
+i18n:
+  en:
+    title: Standing hamstring stretch
+    summary: A stretch for the back of the thighs that needs no floor space, good after running or sitting.
+    steps:
+      - Stand tall and place your right heel a small step in front, toes up.
+      - Bend the left knee slightly and rest your hands on the left thigh.
+      - Push your hips back with a flat back until you feel a stretch behind the right thigh.
+      - Hold, then switch legs.
+    mistakes:
+      - Rounding the back to reach the toes
+      - Bouncing up and down
+    easier: Bend the front knee a little
+    harder: Rest the heel on a low step
+  vi:
+    title: Đứng giãn cơ đùi sau
+    summary: Giãn mặt sau đùi mà không cần nằm xuống sàn, hợp sau khi chạy hoặc ngồi lâu.
+    steps:
+      - Đứng thẳng, đặt gót chân phải ra trước một bước ngắn, mũi chân hướng lên.
+      - Hơi chùng gối trái, hai tay đặt lên đùi trái.
+      - Đẩy hông ra sau, giữ lưng phẳng đến khi thấy căng ở mặt sau đùi phải.
+      - Giữ rồi đổi chân.
+    mistakes:
+      - Gù lưng để với tới mũi chân
+      - Nhún lên nhún xuống
+    easier: Hơi gập gối chân trước
+    harder: Gác gót chân lên bậc thấp

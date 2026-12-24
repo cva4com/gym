@@ -6,6 +6,7 @@ import ExerciseCard from '../../../components/ExerciseCard.astro';
 import { t, ENABLED_LOCALES } from '../../../i18n/ui';
 import { href } from '../../../lib/url';
 import { allExercises, exText } from '../../../lib/exercises';
+import { setsText } from '../../../lib/session';
 export async function getStaticPaths() {
   const exs = await allExercises();
   return ENABLED_LOCALES.flatMap((l) => exs.map((ex) => ({ params: { lang: l.code, slug: ex.id }, props: { ex } })));
@@ -15,6 +16,7 @@ const { ex } = Astro.props;
 const d = ex.data;
 const tx = exText(ex, lang);
 const mname = (m: string) => t(lang, `m.${m}` as any);
+const sets = (s: string) => setsText((k) => t(lang, k as any), s);
 const related = (await allExercises()).filter((e) => e.id !== ex.id && e.data.primary.some((p) => d.primary.includes(p))).slice(0, 3);
 const showMt = tx.fallback || tx.translation === 'machine';
 ---
@@ -25,7 +27,7 @@ const showMt = tx.fallback || tx.translation === 'machine';
       <div>
         <div class="stage">
           <span class="lbl">{t(lang, 'ex.front')} · {t(lang, 'ex.backView')}</span>
-          <div class="figs"><Figure views={['front', 'back']} primary={d.primary} secondary={d.secondary} label={tx.title} slug={ex.id} override={d.illustration} /></div>
+          <div class="figs"><Figure views={['front', 'back']} primary={d.primary} secondary={d.secondary} label={tx.title} slug={ex.id} animated override={d.illustration} /></div>
           <div class="ctl"><SexToggle lang={lang} /></div>
         </div>
         <div class="legend"><span><i style="background:#ee5b33"></i>{t(lang, 'ex.legendPrimary')}</span><span><i style="background:#f7ae88"></i>{t(lang, 'ex.legendSecondary')}</span></div>
@@ -59,7 +61,7 @@ const showMt = tx.fallback || tx.translation === 'machine';
           <div><dt>{t(lang, 'ex.primary')}</dt><dd>{d.primary.map(mname).join(', ')}</dd></div>
           {d.secondary.length > 0 && <div><dt>{t(lang, 'ex.secondary')}</dt><dd>{d.secondary.map(mname).join(', ')}</dd></div>}
           <div><dt>{t(lang, 'ex.equipment')}</dt><dd>{d.equipment.map((e) => t(lang, `eq.${e}` as any)).join(', ')}</dd></div>
-          <div><dt>{t(lang, 'ex.sets')}</dt><dd>{t(lang, 'lvl.beginner')}: {d.sets.beginner} · {t(lang, 'lvl.intermediate')}: {d.sets.intermediate}</dd></div>
+          <div><dt>{t(lang, 'ex.sets')}</dt><dd>{t(lang, 'lvl.beginner')}: {sets(d.sets.beginner)} · {t(lang, 'lvl.intermediate')}: {sets(d.sets.intermediate)}</dd></div>
         </dl>
 
         {(tx.easier || tx.harder) && (
@@ -88,6 +90,7 @@ const showMt = tx.fallback || tx.translation === 'machine';
   .stage{background:#fff;border:1px solid var(--border);border-radius:18px;position:relative;padding:34px 12px 56px}
   .figs{display:flex;justify-content:center;gap:4px}.figs :global(.sex-m),.figs :global(.sex-f){gap:4px}
   .figs :global(.body-svg){height:420px;width:auto}
+  .figs :global(.body-3d){display:block;width:100%;height:420px;object-fit:contain}.stage:has(.body-3d) .lbl{display:none}
   .lbl{position:absolute;inset-inline-start:14px;top:10px;font-size:12px;color:#666}
   .ctl{position:absolute;inset-inline-end:12px;bottom:12px}
   .legend{display:flex;gap:16px;font-size:13px;margin:10px 0}.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-inline-end:6px;vertical-align:-1px}
@@ -99,5 +102,5 @@ const showMt = tx.fallback || tx.translation === 'machine';
   .facts{margin:0}.facts div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px}
   .facts dt{color:var(--muted)}.facts dd{margin:0;font-weight:600;text-align:end}
   .chips{display:flex;gap:8px;flex-wrap:wrap}
-  @media (max-width:760px){.det{grid-template-columns:1fr}.det>div:last-child{order:-1}.figs :global(.body-svg){height:300px}}
+  @media (max-width:760px){.det{grid-template-columns:1fr}.det>div:last-child{order:-1}.figs :global(.body-svg),.figs :global(.body-3d){height:300px}}
 </style>

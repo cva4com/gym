@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, gym]
+equipment: [none]
+primary: [back]
+secondary: [shoulders, glutes]
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 30 s", intermediate: "2 × 60 s" }
+order: 56
+i18n:
+  en:
+    title: Child's pose
+    summary: A resting stretch for the back, hips and shoulders. A calm way to end any session.
+    steps:
+      - Kneel on the floor with your big toes together and knees apart.
+      - Sit your hips back toward your heels.
+      - Reach your arms forward and rest your forehead on the floor.
+      - Breathe slowly into your lower back.
+    mistakes:
+      - Forcing the hips down when the knees hurt
+      - Tensing the shoulders
+    easier: Put a pillow between your hips and heels
+    harder: Walk both hands to one side to stretch the ribs
+  vi:
+    title: Giãn lưng tư thế em bé
+    summary: Tư thế nghỉ giúp giãn lưng, hông và vai. Rất hợp để kết thúc buổi tập.
+    steps:
+      - Quỳ trên sàn, hai ngón chân cái chạm nhau, hai gối mở rộng.
+      - Ngồi lùi hông về phía gót chân.
+      - Vươn hai tay ra trước, đặt trán xuống sàn.
+      - Thở chậm và sâu vào vùng lưng dưới.
+    mistakes:
+      - Cố ép hông xuống khi đau gối
+      - Gồng vai
+    easier: Kê gối mềm giữa hông và gót chân
+    harder: Đưa hai tay sang một bên để giãn sườn

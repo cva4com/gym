@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [calves]
+secondary: [hamstrings]
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 20 s each side", intermediate: "2 × 40 s each side" }
+order: 60
+i18n:
+  en:
+    title: Standing calf stretch
+    summary: Use a wall to loosen your calves after walking, running or a day in heels.
+    steps:
+      - Stand facing a wall with your hands on it at shoulder height.
+      - Step your right foot back, heel on the floor and toes pointing forward.
+      - Keep the right leg straight and bend the front knee until you feel a stretch in the calf.
+      - Hold, then switch legs.
+    mistakes:
+      - Letting the back heel lift
+      - Turning the back foot outward
+    easier: Take a shorter step back
+    harder: Bend the back knee slightly to stretch the lower calf
+  vi:
+    title: Đứng giãn bắp chân
+    summary: Dựa vào tường để giãn bắp chân sau khi đi bộ, chạy hoặc đi giày cao gót cả ngày.
+    steps:
+      - Đứng đối diện tường, chống hai tay lên tường ngang vai.
+      - Bước chân phải ra sau, gót chạm sàn, mũi chân hướng ra trước.
+      - Giữ chân phải thẳng, gập gối trước đến khi thấy căng ở bắp chân.
+      - Giữ rồi đổi chân.
+    mistakes:
+      - Nhấc gót chân sau
+      - Xoay bàn chân sau ra ngoài
+    easier: Bước chân sau ngắn hơn
+    harder: Hơi gập gối sau để giãn phần dưới bắp chân

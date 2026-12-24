@@ -1,0 +1,37 @@
+places: [home, outdoor, gym]
+equipment: [bike]
+primary: [cardio, quads]
+secondary: [glutes, hamstrings, calves]
+level: beginner
+minutes: 15
+sets: { beginner: "1 × 15 min", intermediate: "1 × 20 min" }
+order: 46
+i18n:
+  en:
+    title: Easy cycling
+    summary: Low-impact cardio on a road bike or an exercise bike.
+    steps:
+      - Set the saddle so your knee stays slightly bent when the pedal is at its lowest point.
+      - Start with 3 minutes of light pedalling.
+      - Ride at a pace where you can still talk in full sentences.
+      - Slow down gradually for the last 2 minutes.
+    mistakes:
+      - Saddle too low, which strains the knees
+      - Pushing a heavy gear at a slow cadence
+      - Riding on the road without a helmet
+    easier: Ride for 5–10 minutes with light resistance
+    harder: Add a 30-second faster effort every 2 minutes
+  vi:
+    title: Đạp xe nhẹ nhàng
+    summary: Bài tim mạch ít va chạm cho khớp, tập với xe đạp thường hoặc xe đạp tập.
+    steps:
+      - Chỉnh yên để gối vẫn hơi chùng khi bàn đạp ở điểm thấp nhất.
+      - Bắt đầu bằng 3 phút đạp nhẹ.
+      - Đạp ở tốc độ vẫn nói được trọn câu.
+      - Giảm tốc dần trong 2 phút cuối.
+    mistakes:
+      - Để yên quá thấp, gây áp lực lên gối
+      - Đạp nặng với nhịp chậm
+      - Đi ngoài đường mà không đội mũ bảo hiểm
+    easier: Đạp 5–10 phút với lực cản nhẹ
+    harder: Cứ 2 phút thêm 30 giây đạp nhanh

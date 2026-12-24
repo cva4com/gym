@@ -1,0 +1,38 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [traps]
+secondary: [shoulders]
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 15 s each side", intermediate: "2 × 30 s each side" }
+order: 49
+i18n:
+  en:
+    title: Neck side stretch
+    summary: Eases the tight neck that comes from looking at a screen.
+    steps:
+      - Sit or stand tall with your shoulders relaxed.
+      - Tilt your right ear toward your right shoulder until you feel a gentle stretch.
+      - Keep the left shoulder down and breathe slowly.
+      - Return to the centre and switch sides.
+    mistakes:
+      - Pulling hard on the head with your hand
+      - Lifting the shoulder toward the ear
+      - Rolling the head in full circles
+    easier: Tilt only a little
+    harder: Reach the opposite hand toward the floor
+  vi:
+    title: Giãn cơ cổ nghiêng
+    summary: Giảm mỏi cổ do nhìn màn hình lâu.
+    steps:
+      - Ngồi hoặc đứng thẳng, thả lỏng vai.
+      - Nghiêng tai phải về phía vai phải đến khi thấy căng nhẹ.
+      - Giữ vai trái thấp, thở chậm.
+      - Trở về giữa rồi đổi bên.
+    mistakes:
+      - Dùng tay kéo mạnh đầu
+      - Nhún vai lên phía tai
+      - Xoay đầu thành vòng tròn
+    easier: Chỉ nghiêng một chút
+    harder: Với tay đối diện xuống phía sàn

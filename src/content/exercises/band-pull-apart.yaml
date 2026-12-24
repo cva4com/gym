@@ -1,0 +1,37 @@
+places: [home, office, outdoor, gym]
+equipment: [band]
+primary: [traps, shoulders]
+secondary: [back]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 12", intermediate: "3 × 20" }
+order: 45
+i18n:
+  en:
+    title: Band pull-apart
+    summary: A quick posture break that works the muscles between your shoulder blades.
+    steps:
+      - Hold a band in front of you at chest height, hands shoulder-width apart, arms straight.
+      - Pull the band apart until it touches your chest.
+      - Squeeze your shoulder blades together.
+      - Return slowly with control.
+    mistakes:
+      - Shrugging the shoulders
+      - Bending the elbows to make it easier
+      - Arching the lower back
+    easier: Hold the band wider
+    harder: Hold the band narrower
+  vi:
+    title: Kéo dây ngang ngực
+    summary: Bài nghỉ giữa giờ giúp chỉnh tư thế, tập các cơ giữa hai bả vai.
+    steps:
+      - Cầm dây trước mặt ngang ngực, hai tay rộng bằng vai, tay thẳng.
+      - Kéo dây sang hai bên đến khi dây chạm ngực.
+      - Siết hai bả vai lại gần nhau.
+      - Trả dây về chậm, có kiểm soát.
+    mistakes:
+      - Nhún vai
+      - Gập khuỷu tay cho dễ
+      - Cong lưng dưới
+    easier: Cầm dây rộng hơn
+    harder: Cầm dây hẹp hơn

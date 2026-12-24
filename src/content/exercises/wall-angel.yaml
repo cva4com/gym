@@ -1,0 +1,35 @@
+places: [home, office, gym]
+equipment: [none]
+primary: [back]
+secondary: [shoulders, traps]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 8", intermediate: "3 × 12" }
+order: 32
+i18n:
+  en:
+    title: Wall angel
+    summary: Opens the chest and works the upper back after hours of leaning over a screen.
+    steps:
+      - Stand with your back, hips and head against a wall, feet a little in front.
+      - Raise your arms into a goalpost shape with elbows bent at 90°.
+      - Slide your arms up the wall as far as you can while keeping contact.
+      - Slide back down, squeezing your shoulder blades together.
+    mistakes:
+      - Lower back arching away from the wall
+      - Shrugging the shoulders toward the ears
+    easier: Use a smaller range of motion
+    harder: Pause for 3 seconds at the bottom of each rep
+  vi:
+    title: Trượt tay trên tường
+    summary: Mở ngực và tập lưng trên sau nhiều giờ cúi trước màn hình.
+    steps:
+      - Đứng áp lưng, hông và đầu vào tường, chân hơi bước ra trước.
+      - Giơ hai tay thành hình khung thành, khuỷu tay gập 90°.
+      - Trượt tay lên theo tường, cao nhất có thể mà tay vẫn chạm tường.
+      - Trượt tay xuống, siết hai bả vai lại gần nhau.
+    mistakes:
+      - Cong lưng dưới khỏi tường
+      - Nhún vai lên sát tai
+    easier: Trượt tay biên độ ngắn hơn
+    harder: Giữ 3 giây ở điểm thấp nhất

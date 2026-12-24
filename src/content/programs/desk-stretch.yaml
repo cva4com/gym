@@ -1,0 +1,19 @@
+places: [office, home]
+equipment: [bench]
+level: beginner
+minutes: 10
+rest: 10
+figure: neck-stretch
+order: 6
+sessions:
+  a: [neck-stretch, cross-body-shoulder-stretch, wrist-forearm-stretch, seated-spinal-twist]
+  b: [doorway-chest-stretch, overhead-triceps-stretch, seated-figure-four-stretch, standing-hamstring-stretch]
+weeks:
+  - days: [0, 1, 2, 3, 4]
+    plan: [a, b, a, b, a]
+    sets: { neck-stretch: "2 × 15 s each side", cross-body-shoulder-stretch: "2 × 15 s each side", wrist-forearm-stretch: "2 × 15 s each side", seated-spinal-twist: "2 × 15 s each side", doorway-chest-stretch: "2 × 20 s", overhead-triceps-stretch: "2 × 15 s each side", seated-figure-four-stretch: "2 × 20 s each side", standing-hamstring-stretch: "2 × 20 s each side" }
+  - plan: [b, a, b, a, b]
+    sets: { neck-stretch: "2 × 20 s each side", cross-body-shoulder-stretch: "2 × 20 s each side", wrist-forearm-stretch: "2 × 20 s each side", seated-spinal-twist: "2 × 20 s each side", doorway-chest-stretch: "2 × 30 s", overhead-triceps-stretch: "2 × 20 s each side" }
+i18n:
+  en: { title: Desk stretches, summary: "Loosen your neck, shoulders, wrists and hips between meetings. Nothing on the floor." }
+  vi: { title: Giãn cơ tại bàn làm việc, summary: "Giảm mỏi cổ, vai, cổ tay và hông giữa giờ làm. Không cần nằm xuống sàn." }

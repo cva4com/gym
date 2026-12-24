@@ -1,0 +1,20 @@
+places: [home]
+equipment: [none]
+level: beginner
+minutes: 15
+rest: 10
+figure: childs-pose
+order: 7
+sessions:
+  a: [neck-stretch, cross-body-shoulder-stretch, cat-cow, hip-flexor-stretch, standing-hamstring-stretch, childs-pose]
+  b: [doorway-chest-stretch, overhead-triceps-stretch, cat-cow, hip-flexor-stretch, standing-calf-stretch, childs-pose]
+weeks:
+  - days: [0, 2, 4, 6]
+    plan: [a, b, a, b]
+    sets: { neck-stretch: "2 × 15 s each side", cross-body-shoulder-stretch: "2 × 15 s each side", cat-cow: "2 × 8", hip-flexor-stretch: "2 × 20 s each side", standing-hamstring-stretch: "2 × 20 s each side", childs-pose: "2 × 30 s", doorway-chest-stretch: "2 × 20 s", overhead-triceps-stretch: "2 × 15 s each side", standing-calf-stretch: "2 × 20 s each side" }
+  - {}
+  - sets: { neck-stretch: "2 × 20 s each side", cross-body-shoulder-stretch: "2 × 20 s each side", cat-cow: "2 × 10", hip-flexor-stretch: "2 × 25 s each side", standing-hamstring-stretch: "2 × 25 s each side", childs-pose: "2 × 40 s", doorway-chest-stretch: "2 × 30 s", overhead-triceps-stretch: "2 × 20 s each side", standing-calf-stretch: "2 × 25 s each side" }
+  - {}
+i18n:
+  en: { title: Evening stretch, summary: "Slow full-body stretching to unwind before bed, four evenings a week." }
+  vi: { title: Giãn cơ buổi tối, summary: "Giãn cơ chậm cho cả người trước khi ngủ, 4 buổi tối mỗi tuần." }

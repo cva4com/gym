@@ -2,13 +2,13 @@ import type { AffiliateConfig } from '../lib/shop';
 /**
  * Cấu hình chung của Gym A4.
  * `illustrations` chọn bộ hình minh họa giải phẫu (AC-32):
- *   - 'vector': hình vector tự vẽ (mặc định, 0 đồng)
- *   - '3d'    : bộ hình 3D (khi có), đặt tại public/illustrations/3d/{slug}-{sex}.webp
+ *   - 'vector': hình vector tự vẽ (0 đồng)
+ *   - '3d'    : bộ hình 3D dựng bằng Blender, đặt tại public/illustrations/3d/{slug}-{sex}.webp (động) và {slug}-{sex}-poster.webp (tĩnh)
  * Mỗi bài tập có thể ghi đè bằng trường `illustration` trong file nội dung.
  * Bài chưa có hình 3D sẽ tự dùng hình vector.
  */
 export const SITE_CONFIG = {
-  illustrations: 'vector' as 'vector' | '3d',
+  illustrations: '3d' as 'vector' | '3d',
   defaultSex: 'm' as 'm' | 'f',
   /**
    * Tài khoản affiliate (T17). Để trống = link mua là link tìm kiếm thường, không có hoa hồng và không gắn nhãn affiliate.

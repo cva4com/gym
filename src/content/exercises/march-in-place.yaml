@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [cardio, quads]
+secondary: [abs, calves]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 40 s", intermediate: "3 × 60 s" }
+order: 31
+i18n:
+  en:
+    title: March in place
+    summary: Quiet, joint-friendly cardio that works in any room, even in office clothes.
+    steps:
+      - Stand tall with your feet hip-width apart.
+      - Lift one knee toward hip height and swing the opposite arm.
+      - Place the foot down softly and switch sides.
+      - Keep a steady rhythm that makes you breathe a little faster.
+    mistakes:
+      - Leaning back to lift the knee
+      - Stamping the feet
+    easier: Lift the knees lower and hold a chair
+    harder: High knees
+  vi:
+    title: Đi bộ tại chỗ
+    summary: Bài tim mạch êm, nhẹ cho khớp, tập được ở mọi phòng kể cả khi mặc đồ công sở.
+    steps:
+      - Đứng thẳng, hai chân rộng bằng hông.
+      - Nâng một gối lên gần ngang hông, đánh tay đối diện.
+      - Đặt chân xuống nhẹ nhàng rồi đổi bên.
+      - Giữ nhịp đều, sao cho thở nhanh hơn bình thường một chút.
+    mistakes:
+      - Ngả người ra sau để nâng gối
+      - Giậm chân mạnh
+    easier: Nâng gối thấp hơn và vịn ghế
+    harder: Chạy bước cao tại chỗ

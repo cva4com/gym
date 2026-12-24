@@ -1,0 +1,37 @@
+places: [home, gym]
+equipment: [dumbbell]
+primary: [quads, glutes]
+secondary: [hamstrings, abs]
+level: beginner
+minutes: 4
+sets: { beginner: "3 × 10", intermediate: "4 × 12" }
+order: 38
+i18n:
+  en:
+    title: Goblet squat
+    summary: Holding a weight in front helps you stay upright and squat deeper.
+    steps:
+      - Hold one dumbbell vertically against your chest with both hands.
+      - Stand with feet slightly wider than your shoulders.
+      - Sit down between your hips, keeping your chest up and elbows inside your knees.
+      - Press through your heels to stand up.
+    mistakes:
+      - Letting the dumbbell drift away from your chest
+      - Heels lifting off the floor
+      - Rounding the upper back
+    easier: Squat down to a chair
+    harder: Lower for 3 seconds and pause at the bottom
+  vi:
+    title: Squat ôm tạ
+    summary: Ôm tạ trước ngực giúp giữ lưng thẳng và ngồi sâu hơn.
+    steps:
+      - Hai tay ôm một quả tạ đơn dựng đứng trước ngực.
+      - Đứng hai chân rộng hơn vai một chút.
+      - Ngồi xuống giữa hai hông, giữ ngực thẳng, khuỷu tay ở phía trong gối.
+      - Đạp gót chân để đứng lên.
+    mistakes:
+      - Để tạ rời xa ngực
+      - Nhấc gót chân
+      - Gù lưng trên
+    easier: Squat ngồi chạm ghế
+    harder: Hạ chậm 3 giây và dừng ở điểm thấp nhất

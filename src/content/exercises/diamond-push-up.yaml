@@ -1,0 +1,37 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [triceps, chest]
+secondary: [shoulders, abs]
+level: advanced
+minutes: 3
+sets: { beginner: "3 × 5", intermediate: "4 × 12" }
+order: 23
+i18n:
+  en:
+    title: Diamond push-up
+    summary: A narrow push-up that shifts the work to the back of the arms.
+    steps:
+      - Start in a high plank with your hands under your chest, thumbs and index fingers touching.
+      - Keep your body straight and your elbows close to your ribs.
+      - Lower your chest toward your hands.
+      - Push the floor away until your arms are straight.
+    mistakes:
+      - Elbows flaring out
+      - Hips sagging
+      - Hands too far forward, near the head
+    easier: Diamond push-up on your knees
+    harder: Lower for 3 seconds each rep
+  vi:
+    title: Hít đất kim cương
+    summary: Kiểu hít đất tay hẹp, dồn lực vào cơ tay sau.
+    steps:
+      - Chống tay thẳng, hai bàn tay đặt dưới ngực, ngón cái và ngón trỏ chạm nhau.
+      - Giữ người thẳng, khuỷu tay sát sườn.
+      - Hạ ngực về phía hai bàn tay.
+      - Đẩy sàn đến khi tay thẳng.
+    mistakes:
+      - Khuỷu tay mở rộng ra ngoài
+      - Võng hông
+      - Đặt tay quá xa về phía đầu
+    easier: Hít đất kim cương chống gối
+    harder: Hạ người chậm trong 3 giây mỗi lần

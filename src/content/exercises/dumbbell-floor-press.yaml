@@ -1,0 +1,35 @@
+places: [home, gym]
+equipment: [dumbbell]
+primary: [chest]
+secondary: [triceps, shoulders]
+level: beginner
+minutes: 4
+sets: { beginner: "3 × 10", intermediate: "4 × 12" }
+order: 41
+i18n:
+  en:
+    title: Dumbbell floor press
+    summary: A chest press without a bench. The floor limits the range, which is easier on the shoulders.
+    steps:
+      - Lie on your back with your knees bent, a dumbbell in each hand above your chest.
+      - Lower your elbows at about 45° from your body until your upper arms touch the floor.
+      - Pause briefly without relaxing.
+      - Press the dumbbells back up until your arms are straight.
+    mistakes:
+      - Bouncing the elbows off the floor
+      - Elbows straight out to the sides
+    easier: Press one arm at a time with a light weight
+    harder: Hold a glute bridge while pressing
+  vi:
+    title: Đẩy ngực với tạ trên sàn
+    summary: Bài đẩy ngực không cần ghế. Mặt sàn giới hạn biên độ nên nhẹ cho vai hơn.
+    steps:
+      - Nằm ngửa, gập gối, mỗi tay một quả tạ đơn giơ trên ngực.
+      - Hạ khuỷu tay chếch khoảng 45° so với thân đến khi bắp tay chạm sàn.
+      - Dừng một nhịp, không thả lỏng.
+      - Đẩy tạ lên đến khi tay thẳng.
+    mistakes:
+      - Để khuỷu tay nảy trên sàn
+      - Mở khuỷu tay ngang hẳn sang hai bên
+    easier: Đẩy từng tay với tạ nhẹ
+    harder: Giữ tư thế nâng hông trong khi đẩy

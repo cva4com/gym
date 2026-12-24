@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [shoulders]
+secondary: [back]
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 15 s each side", intermediate: "2 × 30 s each side" }
+order: 51
+i18n:
+  en:
+    title: Cross-body shoulder stretch
+    summary: A simple stretch for the back of the shoulder, at your desk or after training.
+    steps:
+      - Bring your right arm straight across your chest.
+      - Use your left forearm to hold it just above the elbow.
+      - Pull gently toward your chest, keeping the right shoulder down.
+      - Hold, then switch arms.
+    mistakes:
+      - Pressing directly on the elbow joint
+      - Twisting the body
+    easier: Let the arm rest without pulling
+    harder: Turn your head away from the stretched arm
+  vi:
+    title: Giãn cơ vai chéo ngực
+    summary: Động tác đơn giản cho phần sau vai, làm tại bàn hoặc sau buổi tập.
+    steps:
+      - Đưa thẳng tay phải ngang qua ngực.
+      - Dùng cẳng tay trái giữ ngay phía trên khuỷu tay.
+      - Kéo nhẹ về phía ngực, giữ vai phải thấp.
+      - Giữ rồi đổi tay.
+    mistakes:
+      - Ấn thẳng vào khớp khuỷu tay
+      - Xoay cả người
+    easier: Để tay nghỉ ngang ngực, không kéo
+    harder: Quay đầu về phía ngược với tay đang giãn

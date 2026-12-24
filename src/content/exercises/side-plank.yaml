@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [abs]
+secondary: [shoulders, glutes]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 15 s each side", intermediate: "3 × 40 s each side" }
+order: 25
+i18n:
+  en:
+    title: Side plank
+    summary: Trains the side of your waist and helps keep your spine steady.
+    steps:
+      - Lie on your side with your elbow directly under your shoulder.
+      - Stack your feet, or place one in front of the other.
+      - Lift your hips until your body is a straight line.
+      - Hold and breathe steadily, then switch sides.
+    mistakes:
+      - Hips sinking toward the floor
+      - Rolling the chest forward
+    easier: Keep the bottom knee on the floor
+    harder: Lift the top leg
+  vi:
+    title: Plank nghiêng
+    summary: Tập cơ hai bên eo và giúp cột sống vững hơn.
+    steps:
+      - Nằm nghiêng, khuỷu tay đặt ngay dưới vai.
+      - Xếp hai bàn chân chồng lên nhau hoặc chân trước chân sau.
+      - Nâng hông đến khi người thành một đường thẳng.
+      - Giữ và thở đều, sau đó đổi bên.
+    mistakes:
+      - Để hông chùng xuống sàn
+      - Xoay ngực úp về phía trước
+    easier: Chống gối dưới xuống sàn
+    harder: Nâng chân trên lên

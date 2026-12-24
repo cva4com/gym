@@ -2,22 +2,28 @@
 /**
  * Hình minh họa giải phẫu theo cấu hình (AC-31, AC-32).
  * Vẽ cả bản nam và nữ; CSS hiện bản theo lựa chọn người dùng (html[data-sex]).
- * Nếu cấu hình là '3d' và bài có ảnh 3D thì dùng ảnh; nếu không thì dùng vector.
+ * Nếu cấu hình là '3d' và bài có đủ ảnh 3D nam và nữ thì dùng ảnh; nếu không thì dùng vector.
+ * `animated`: dùng ảnh động (trang chi tiết). Mặc định dùng ảnh tĩnh `-poster` cho nhẹ (thẻ, danh sách).
  */
 import { bodySvg, type View } from '../lib/body';
-import { SITE_CONFIG } from '../config/site';
+import { path3d } from '../lib/illustration';
 import { asset } from '../lib/url';
-interface Props { view?: View; views?: View[]; primary?: string[]; secondary?: string[]; label?: string; slug?: string; override?: { style: 'vector' | '3d'; src?: string } }
-const { view = 'front', views, primary = [], secondary = [], label = '', slug, override } = Astro.props;
-const style = override?.style ?? SITE_CONFIG.illustrations;
-const src3d = style === '3d' && slug ? (override?.src ?? `illustrations/3d/${slug}`) : null;
+interface Props { view?: View; views?: View[]; primary?: string[]; secondary?: string[]; label?: string; slug?: string; animated?: boolean; override?: { style: 'vector' | '3d'; src?: string } }
+const { view = 'front', views, primary = [], secondary = [], label = '', slug, animated = false, override } = Astro.props;
+const src3d = slug ? path3d(slug, override) : null;
 const vs = views ?? [view];
 ---
 {src3d ? (
-  <>
-    <span class="sex-m"><img src={asset(`${src3d}-m.webp`)} alt={label} loading="lazy" onerror="this.remove()" /></span>
-    <span class="sex-f"><img src={asset(`${src3d}-f.webp`)} alt={label} loading="lazy" onerror="this.remove()" /></span>
-  </>
+  (['m', 'f'] as const).map((s) => (
+    <span class={`sex-${s}`}>
+      {animated ? (
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset={asset(`${src3d}-${s}-poster.webp`)} />
+          <img class="body-3d" src={asset(`${src3d}-${s}.webp`)} alt={label} loading="lazy" decoding="async" />
+        </picture>
+      ) : <img class="body-3d" src={asset(`${src3d}-${s}-poster.webp`)} alt={label} loading="lazy" decoding="async" />}
+    </span>
+  ))
 ) : (
   <>
     <span class="sex-m">{vs.map((v) => <Fragment set:html={bodySvg(v, 'm', primary, secondary, label)} />)}</span>

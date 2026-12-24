@@ -10,9 +10,9 @@ export function dayName(lang: string, day: number, weekday: 'long' | 'short' = '
   const s = new Intl.DateTimeFormat(lang, { weekday, timeZone: 'UTC' }).format(new Date(Date.UTC(2024, 0, 1 + day)));
   return s.charAt(0).toUpperCase() + s.slice(1);
 }
-/** "3 × 20 s" → "3 × 20 giây"; "3 × 8 each leg" → "3 × 8 mỗi chân". */
+/** "3 × 20 s each side" → "3 × 20 giây mỗi bên"; "3 × 8 each leg" → "3 × 8 mỗi chân"; "8 × 1 min" → "8 × 1 phút". */
 export function setsText(t: T, sets: string): string {
-  return sets.replace('each leg', t('pg.eachLeg')).replace(/ s$/, ` ${t('pg.sec')}`);
+  return sets.replace(/ s(?= |$)/, ` ${t('pg.sec')}`).replace(/ min$/, ` ${t('pg.minute')}`).replace('each leg', t('pg.eachLeg')).replace('each side', t('pg.eachSide'));
 }
 export function sessionHtml(t: T, s: SessionView, counterUrl: string): string {
   const img = (src: string) => `<img src="${esc(src)}" alt="" width="20" height="54" loading="lazy">`;

@@ -1,0 +1,35 @@
+places: [outdoor, gym]
+equipment: [none]
+primary: [cardio, calves]
+secondary: [glutes, hamstrings, quads]
+level: beginner
+minutes: 10
+sets: { beginner: "1 × 10 min", intermediate: "1 × 15 min" }
+order: 47
+i18n:
+  en:
+    title: Brisk walk
+    summary: The easiest cardio to start and to keep. Only needs comfortable shoes.
+    steps:
+      - Stand tall, look ahead and relax your shoulders.
+      - Walk faster than usual, landing on your heel and rolling to your toes.
+      - Bend your elbows and swing your arms naturally.
+      - Keep a pace where you can talk but not sing.
+    mistakes:
+      - Looking down at your phone
+      - Taking overly long steps
+    easier: Split it into 5-minute walks during the day
+    harder: Walk uphill or on stairs
+  vi:
+    title: Đi bộ nhanh
+    summary: Bài tim mạch dễ bắt đầu và dễ duy trì nhất. Chỉ cần đôi giày thoải mái.
+    steps:
+      - Đứng thẳng, mắt nhìn trước, thả lỏng vai.
+      - Đi nhanh hơn bình thường, chạm gót trước rồi lăn đến mũi chân.
+      - Gập khuỷu tay, đánh tay tự nhiên.
+      - Giữ tốc độ vẫn nói chuyện được nhưng không hát được.
+    mistakes:
+      - Cúi nhìn điện thoại
+      - Bước quá dài
+    easier: Chia thành các lần đi 5 phút trong ngày
+    harder: Đi lên dốc hoặc cầu thang

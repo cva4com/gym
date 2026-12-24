@@ -1,0 +1,35 @@
+places: [home, gym]
+equipment: [none]
+primary: [abs]
+secondary: [quads]
+level: intermediate
+minutes: 3
+sets: { beginner: "3 × 8", intermediate: "4 × 15" }
+order: 28
+i18n:
+  en:
+    title: Lying leg raise
+    summary: Targets the lower part of the abs using only the weight of your legs.
+    steps:
+      - Lie on your back with your legs straight and your hands beside your hips.
+      - Press your lower back into the floor.
+      - Raise both legs until they point at the ceiling.
+      - Lower slowly and stop before your lower back starts to arch.
+    mistakes:
+      - Lower back arching at the bottom
+      - Using momentum to swing the legs
+    easier: Bend your knees
+    harder: Lift your hips off the floor at the top
+  vi:
+    title: Nằm nâng chân
+    summary: Tập phần bụng dưới, chỉ dùng trọng lượng của đôi chân.
+    steps:
+      - Nằm ngửa, hai chân duỗi thẳng, tay đặt cạnh hông.
+      - Ép lưng dưới xuống sàn.
+      - Nâng hai chân đến khi hướng thẳng lên trần.
+      - Hạ chậm, dừng trước khi lưng dưới bắt đầu cong lên.
+    mistakes:
+      - Cong lưng dưới khi hạ chân
+      - Vung chân lấy đà
+    easier: Gập gối
+    harder: Nhấc hông khỏi sàn ở điểm cao nhất

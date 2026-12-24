@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, gym]
+equipment: [none]
+primary: [chest]
+secondary: [shoulders, biceps]
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 20 s", intermediate: "3 × 30 s" }
+order: 50
+i18n:
+  en:
+    title: Doorway chest stretch
+    summary: Opens a chest that has been hunched over a keyboard all day.
+    steps:
+      - Stand in a doorway with your forearms on the frame, elbows at shoulder height.
+      - Step one foot forward.
+      - Lean gently until you feel a stretch across your chest.
+      - Hold and breathe slowly.
+    mistakes:
+      - Arching the lower back
+      - Leaning so far that the shoulders hurt
+    easier: Stretch one side at a time
+    harder: Raise your elbows slightly higher
+  vi:
+    title: Giãn cơ ngực ở khung cửa
+    summary: Mở ngực sau một ngày gù người trước bàn phím.
+    steps:
+      - Đứng giữa khung cửa, áp hai cẳng tay lên khung, khuỷu tay ngang vai.
+      - Bước một chân lên trước.
+      - Nhẹ nhàng đổ người ra trước đến khi thấy căng ngang ngực.
+      - Giữ và thở chậm.
+    mistakes:
+      - Cong lưng dưới
+      - Đổ người quá sâu làm đau vai
+    easier: Giãn từng bên
+    harder: Đặt khuỷu tay cao hơn một chút

@@ -1,0 +1,23 @@
+places: [home, office]
+equipment: [bench]
+level: beginner
+minutes: 15
+rest: 60
+figure: march-in-place
+order: 8
+sessions:
+  a: [march-in-place, seated-knee-extension, wall-push-up, calf-raise, standing-calf-stretch]
+  b: [march-in-place, seated-knee-extension, wall-angel, calf-raise, seated-spinal-twist]
+weeks:
+  - days: [0, 2, 4]
+    plan: [a, b, a]
+    sets: { march-in-place: "2 × 30 s", seated-knee-extension: "2 × 8 each leg", wall-push-up: "2 × 6", calf-raise: "2 × 8", wall-angel: "2 × 6", standing-calf-stretch: "2 × 15 s each side", seated-spinal-twist: "2 × 10 s each side" }
+  - plan: [b, a, b]
+    sets: { march-in-place: "2 × 40 s", wall-push-up: "2 × 8", calf-raise: "2 × 10", wall-angel: "2 × 8" }
+  - plan: [a, b, a]
+    sets: { march-in-place: "2 × 50 s", seated-knee-extension: "2 × 10 each leg", wall-push-up: "2 × 10", calf-raise: "2 × 12", standing-calf-stretch: "2 × 20 s each side", seated-spinal-twist: "2 × 15 s each side" }
+  - plan: [b, a, b]
+    sets: { march-in-place: "2 × 60 s", seated-knee-extension: "2 × 12 each leg", wall-push-up: "2 × 12", calf-raise: "2 × 15", wall-angel: "2 × 10" }
+i18n:
+  en: { title: Gentle start, summary: "For older adults or anyone coming back after a long break. A chair and a wall are always within reach." }
+  vi: { title: Khởi đầu nhẹ nhàng, summary: "Cho người lớn tuổi hoặc lâu không vận động. Luôn có ghế và tường để vịn." }

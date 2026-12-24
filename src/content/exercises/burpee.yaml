@@ -1,0 +1,37 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [cardio, quads]
+secondary: [chest, shoulders, abs]
+level: advanced
+minutes: 3
+sets: { beginner: "3 × 5", intermediate: "4 × 12" }
+order: 30
+i18n:
+  en:
+    title: Burpee
+    summary: One move for the whole body. Hard, quick and needs no equipment.
+    steps:
+      - From standing, squat down and place your hands on the floor.
+      - Jump or step your feet back into a high plank.
+      - Jump or step your feet back toward your hands.
+      - Stand up and finish with a small jump, arms overhead.
+    mistakes:
+      - Lower back sagging in the plank
+      - Landing with stiff legs
+      - Starting too fast and losing form
+    easier: Step back and forward, and skip the jump
+    harder: Add a push-up in the plank
+  vi:
+    title: Burpee
+    summary: Một động tác cho cả người. Nặng, nhanh và không cần dụng cụ.
+    steps:
+      - Từ tư thế đứng, ngồi xổm xuống và chống hai tay xuống sàn.
+      - Bật hoặc bước chân ra sau thành tư thế chống tay thẳng.
+      - Bật hoặc bước chân trở lại gần tay.
+      - Đứng lên, kết thúc bằng một cú nhảy nhỏ, tay giơ qua đầu.
+    mistakes:
+      - Võng lưng dưới khi chống tay
+      - Tiếp đất khi chân cứng
+      - Vào quá nhanh rồi sai tư thế
+    easier: Bước chân ra vào, bỏ cú nhảy
+    harder: Thêm một lần hít đất khi chống tay

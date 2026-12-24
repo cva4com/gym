@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, gym]
+equipment: [none]
+primary: [back]
+secondary: [abs]
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 8", intermediate: "2 × 12" }
+order: 55
+i18n:
+  en:
+    title: Cat-cow
+    summary: A slow movement that loosens the whole spine, good in the morning or before bed.
+    steps:
+      - Start on hands and knees, hands under shoulders and knees under hips.
+      - Breathe in, let your belly sink and lift your chest and gaze.
+      - Breathe out, round your back toward the ceiling and drop your head.
+      - Move slowly with your breath.
+    mistakes:
+      - Moving faster than your breath
+      - Throwing the head back
+    easier: Do it seated on a chair with hands on your knees
+    harder: Pause for one full breath in each position
+  vi:
+    title: Giãn lưng mèo bò
+    summary: Chuyển động chậm giúp cả cột sống linh hoạt, hợp vào buổi sáng hoặc trước khi ngủ.
+    steps:
+      - Quỳ chống hai tay, tay dưới vai, gối dưới hông.
+      - Hít vào, để bụng hạ xuống, nâng ngực và mắt nhìn lên.
+      - Thở ra, cong lưng lên trần nhà và cúi đầu.
+      - Chuyển động chậm theo nhịp thở.
+    mistakes:
+      - Tập nhanh hơn nhịp thở
+      - Ngửa đầu quá mạnh ra sau
+    easier: Ngồi trên ghế, hai tay đặt lên gối
+    harder: Dừng một nhịp thở ở mỗi tư thế

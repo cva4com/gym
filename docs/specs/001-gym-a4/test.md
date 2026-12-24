@@ -9,6 +9,7 @@
 - **Đã chạy bằng Chrome tự động, máy chủ giả lập GitHub Pages (2026-12-22 23:18):** cửa hàng VN/US, lọc, nhớ quốc gia, 360px không tràn; đủ điều kiện cài PWA; tắt máy chủ vẫn mở được trang đã xem, công cụ, nhật ký, đếm rep (camera giả); nâng phiên bản dọn cache cũ. Tất cả đạt. Script không nằm trong repo.
 - `tests/planner.test.ts`: 11 test, gồm 3.600 tổ hợp lựa chọn đều đúng nơi tập, dụng cụ, thời lượng, số buổi. Kết quả 2026-12-22: 11/11 đạt (tổng 36/36).
 - `tests/programs.test.ts`: 11 test (dữ liệu 5 chương trình đúng bài, nơi tập, dụng cụ, thời lượng; tiến độ, sang tuần mới, dữ liệu hỏng; dịch số hiệp). Kết quả 2026-12-22: 11/11 đạt (tổng 47/47).
+- **Cập nhật 2026-12-24:** thêm test cho bài giãn cơ, đơn vị số hiệp, bản en/vi khớp nhau của 60 bài. Ba test tạo lịch dựa vào việc thư viện thiếu bài được chuyển sang danh sách bài thu gọn. Tổng 115/115 đạt.
 - **Đã chạy bằng Chrome tự động (2026-12-22 23:52):** lọc, theo chương trình, tập và hoàn thành buổi, bỏ đánh dấu, tải lại vẫn giữ; tạo lịch, đổi bài, lưu, hỏi trước khi thay lịch; 360px không tràn; mở danh sách và tạo lịch khi tắt máy chủ.
 - **Test sẽ viết:**
   - Đếm rep: cho chuỗi điểm khớp ghi sẵn từ video mẫu → số lần đúng, cho cả 6 bài (AC-22)
@@ -57,6 +58,7 @@ Lần test gần nhất: chưa test
 | FE-15 | Tạo lịch: mục tiêu giảm mỡ, nơi tập văn phòng, không dụng cụ, 3 buổi/tuần → lịch chỉ có bài tay không, đủ 3 buổi (AC-16) | ⬜ Chưa test | | |
 | FE-29 | Mở "Xà đơn công viên cho người mới" → bấm "Theo chương trình này" → "Bắt đầu", đánh dấu vài bài, "Hoàn thành buổi" → tiến độ 1/12, trang danh sách hiện thẻ "Đang theo" (AC-16) | ⬜ Chưa test | | |
 | FE-30 | Tạo lịch, lưu, đóng rồi mở lại trình duyệt → lịch và tiến độ còn nguyên; tạo lịch khác → hỏi trước khi thay (AC-16) | ⬜ Chưa test | | |
+| FE-31 | Mở "Giãn cơ tại bàn làm việc" và "Chạy bộ 20 phút không dừng" bản tiếng Việt → số hiệp hiện "giây", "phút", "mỗi bên", không còn chữ tiếng Anh; mọi bài đều có hình (AC-16, AC-32) | ⬜ Chưa test | | |
 | FE-16 | Mục Xu hướng có cả nhóm truyền thống và hiện đại (AC-17) | ⬜ Chưa test | | |
 | FE-17 | Mục Đối tượng có đủ 6 nhóm (AC-18) | ⬜ Chưa test | | |
 | FE-18 | Blog có bài, ảnh, video; video chỉ tải khi bấm; mục Dinh dưỡng có thực đơn cho 3 mục tiêu (AC-19) | ⬜ Chưa test | | |

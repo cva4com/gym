@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [shoulders]
+secondary: [triceps, chest]
+level: intermediate
+minutes: 3
+sets: { beginner: "3 × 5", intermediate: "4 × 10" }
+order: 24
+i18n:
+  en:
+    title: Pike push-up
+    summary: A shoulder press without weights, using your own body as the load.
+    steps:
+      - From a high plank, walk your feet in and lift your hips so your body forms an upside-down V.
+      - Look toward your feet and keep your legs as straight as is comfortable.
+      - Bend your elbows and lower the top of your head toward the floor, slightly in front of your hands.
+      - Push back up to straight arms.
+    mistakes:
+      - Letting the hips drop into a regular push-up
+      - Dropping the head onto the floor
+    easier: Hands on a desk or bench
+    harder: Feet on a chair
+  vi:
+    title: Hít đất chữ V ngược
+    summary: Bài đẩy vai không cần tạ, dùng chính trọng lượng cơ thể.
+    steps:
+      - Từ tư thế chống tay thẳng, bước chân lại gần và nâng hông để người thành hình chữ V ngược.
+      - Mắt nhìn về phía bàn chân, giữ chân thẳng trong mức thoải mái.
+      - Gập khuỷu tay, hạ đỉnh đầu về phía sàn, hơi trước hai bàn tay.
+      - Đẩy lên đến khi tay thẳng.
+    mistakes:
+      - Để hông hạ xuống thành hít đất thường
+      - Để đầu rơi chạm sàn
+    easier: Đặt tay lên bàn hoặc ghế
+    harder: Gác chân lên ghế

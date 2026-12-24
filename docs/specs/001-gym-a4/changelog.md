@@ -102,6 +102,7 @@ Github Pages sau này có thể sẽ chuyển sang Cloudflare Pages
 - test: tạo Checklist FE, PWA/Camera, Nội dung, Triển khai
 
 ## Nhật ký triển khai
+- 2026-12-24 15:35 — T21: đủ 60 bài tập và 10 chương trình (en + vi) (Opus 5.6). Sửa số hiệp tiếng Anh ở trang chi tiết bản tiếng Việt, tên nhóm cơ "Cầu vai" bị thiếu; thẻ buổi tập dùng ảnh 3D tĩnh, bài chưa có ảnh 3D dùng vector. Tổng 115 test đạt
 - 2026-12-22 23:55 — T10 hoàn thành (Opus 5.6): 5 chương trình, trang danh sách, chi tiết, tạo lịch. Thêm 11 test, tổng 47 test đạt
 - 2026-12-22 23:46 — Người dùng duyệt mockup M6–M8
 - 2026-12-22 23:42 — T10: xong thuật toán tạo lịch và 11 test; vẽ mockup M6–M8, chờ duyệt (Opus 5.6)

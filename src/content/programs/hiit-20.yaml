@@ -1,0 +1,27 @@
+places: [home, outdoor, gym]
+equipment: [none]
+level: intermediate
+minutes: 20
+rest: 30
+figure: mountain-climber
+order: 10
+sessions:
+  a: [jump-squat, mountain-climber, push-up, jumping-jack, plank]
+  b: [burpee, squat, mountain-climber, side-plank, jumping-jack]
+weeks:
+  - days: [0, 2, 4]
+    plan: [a, b, a]
+    sets: { jump-squat: "3 × 6", mountain-climber: "3 × 20 s", push-up: "3 × 8", jumping-jack: "3 × 30 s", plank: "3 × 30 s", burpee: "3 × 4", squat: "3 × 15", side-plank: "2 × 20 s each side" }
+  - plan: [b, a, b]
+    sets: { mountain-climber: "3 × 25 s", burpee: "3 × 5" }
+  - plan: [a, b, a]
+    sets: { jump-squat: "3 × 8", push-up: "3 × 10", jumping-jack: "3 × 40 s", plank: "3 × 40 s", squat: "3 × 20" }
+  - plan: [b, a, b]
+    sets: { mountain-climber: "3 × 30 s", burpee: "3 × 6", side-plank: "2 × 30 s each side" }
+  - plan: [a, b, a]
+    sets: { jump-squat: "3 × 10", push-up: "3 × 12", jumping-jack: "3 × 50 s", plank: "3 × 50 s" }
+  - plan: [b, a, b]
+    sets: { mountain-climber: "3 × 40 s", burpee: "3 × 8", squat: "3 × 25" }
+i18n:
+  en: { title: 20-minute HIIT, summary: "Short, hard efforts with short rests, three times a week. No equipment." }
+  vi: { title: HIIT 20 phút, summary: "Tập ngắn, cường độ cao, nghỉ ít, 3 buổi mỗi tuần. Không cần dụng cụ." }

@@ -1,0 +1,35 @@
+places: [outdoor, gym, home]
+equipment: [pullupbar]
+primary: [abs]
+secondary: [forearms, quads]
+level: intermediate
+minutes: 3
+sets: { beginner: "3 × 6", intermediate: "4 × 12" }
+order: 36
+i18n:
+  en:
+    title: Hanging knee raise
+    summary: Trains the abs and the grip together on any pull-up bar.
+    steps:
+      - Hang from the bar with straight arms and shoulders pulled slightly down.
+      - Tighten your abs and pull your knees up toward your chest.
+      - Pause for a moment at the top.
+      - Lower slowly without swinging.
+    mistakes:
+      - Swinging the body for momentum
+      - Letting the legs drop
+    easier: Lift one knee at a time
+    harder: Raise straight legs
+  vi:
+    title: Treo xà nâng gối
+    summary: Tập cơ bụng và tay nắm cùng lúc trên bất kỳ thanh xà nào.
+    steps:
+      - Treo người trên xà, tay thẳng, vai kéo nhẹ xuống.
+      - Siết bụng, kéo hai gối lên về phía ngực.
+      - Dừng một nhịp ở điểm cao nhất.
+      - Hạ chậm, không để người đung đưa.
+    mistakes:
+      - Đung đưa người lấy đà
+      - Thả rơi chân
+    easier: Nâng từng gối
+    harder: Nâng hai chân thẳng

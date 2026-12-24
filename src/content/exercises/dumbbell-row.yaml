@@ -1,0 +1,37 @@
+places: [home, gym]
+equipment: [dumbbell]
+primary: [back]
+secondary: [biceps, forearms]
+level: beginner
+minutes: 4
+sets: { beginner: "3 × 10 each side", intermediate: "4 × 12 each side" }
+order: 37
+i18n:
+  en:
+    title: Dumbbell row
+    summary: The simplest way to train your back at home with a single dumbbell.
+    steps:
+      - Hinge forward with a flat back and rest one hand on your thigh or a sturdy support.
+      - Hold the dumbbell in the other hand, arm hanging straight down.
+      - Pull the elbow up and back toward your hip.
+      - Lower slowly. Finish one side, then switch.
+    mistakes:
+      - Rounding the back
+      - Twisting the body to lift the weight
+      - Pulling toward the shoulder instead of the hip
+    easier: Use a lighter dumbbell and pause between reps
+    harder: Pause for 2 seconds at the top
+  vi:
+    title: Kéo tạ đơn một tay
+    summary: Cách đơn giản nhất để tập lưng tại nhà với một quả tạ đơn.
+    steps:
+      - Gập người ra trước, lưng phẳng, một tay chống lên đùi hoặc điểm tựa chắc chắn.
+      - Tay còn lại cầm tạ, để tay buông thẳng xuống.
+      - Kéo khuỷu tay lên và ra sau, về phía hông.
+      - Hạ chậm. Tập xong một bên rồi đổi tay.
+    mistakes:
+      - Gù lưng
+      - Xoay người để nhấc tạ
+      - Kéo tạ về phía vai thay vì về phía hông
+    easier: Dùng tạ nhẹ hơn, nghỉ một nhịp giữa các lần
+    harder: Giữ 2 giây ở điểm cao nhất

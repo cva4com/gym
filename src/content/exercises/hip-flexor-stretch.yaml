@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, gym]
+equipment: [none]
+primary: [quads]
+secondary: [glutes, abs]
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 20 s each side", intermediate: "2 × 40 s each side" }
+order: 57
+i18n:
+  en:
+    title: Kneeling hip flexor stretch
+    summary: Stretches the front of the hip, which gets short and stiff from long hours of sitting.
+    steps:
+      - Kneel on your right knee with your left foot in front, both knees at 90°.
+      - Tuck your tailbone under and squeeze your right glute.
+      - Shift your body slightly forward until you feel a stretch at the front of the right hip.
+      - Hold, then switch sides.
+    mistakes:
+      - Arching the lower back
+      - Pushing the front knee far past the toes
+    easier: Put a cushion under your knee and hold a chair
+    harder: Raise the arm on the kneeling side overhead
+  vi:
+    title: Quỳ giãn cơ gập hông
+    summary: Giãn mặt trước hông, vùng dễ bị co cứng khi ngồi nhiều giờ.
+    steps:
+      - Quỳ gối phải, bàn chân trái đặt phía trước, hai gối gập 90°.
+      - Cuộn nhẹ xương cụt xuống dưới, siết mông phải.
+      - Đưa người ra trước một chút đến khi thấy căng ở mặt trước hông phải.
+      - Giữ rồi đổi bên.
+    mistakes:
+      - Cong lưng dưới
+      - Đẩy gối trước vượt xa mũi chân
+    easier: Lót đệm dưới gối và vịn ghế
+    harder: Giơ tay cùng bên chân quỳ qua đầu

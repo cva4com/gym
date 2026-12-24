@@ -1,0 +1,37 @@
+places: [home, gym]
+equipment: [none]
+primary: [abs]
+secondary: []
+level: beginner
+minutes: 3
+sets: { beginner: "2 × 6 each side", intermediate: "3 × 12 each side" }
+order: 27
+i18n:
+  en:
+    title: Dead bug
+    summary: A core exercise done on your back, with very little load on the spine.
+    steps:
+      - Lie on your back, arms straight up, hips and knees bent at 90°.
+      - Press your lower back gently into the floor.
+      - Slowly lower your right arm and left leg toward the floor.
+      - Stop before your lower back lifts, return, then switch sides.
+    mistakes:
+      - Lower back arching off the floor
+      - Moving too fast
+      - Holding your breath
+    easier: Move only the legs, tapping one heel at a time
+    harder: Straighten the leg fully and pause for 3 seconds
+  vi:
+    title: Nằm ngửa hạ tay chân đối diện
+    summary: Bài cơ trung tâm tập khi nằm ngửa, rất ít áp lực lên cột sống.
+    steps:
+      - Nằm ngửa, hai tay giơ thẳng lên trần, hông và gối gập 90°.
+      - Ép nhẹ lưng dưới xuống sàn.
+      - Hạ chậm tay phải và chân trái về phía sàn.
+      - Dừng trước khi lưng dưới bị nhấc lên, thu về rồi đổi bên.
+    mistakes:
+      - Lưng dưới cong lên khỏi sàn
+      - Tập quá nhanh
+      - Nín thở
+    easier: Chỉ hạ chân, chạm từng gót xuống sàn
+    harder: Duỗi thẳng hẳn chân và giữ 3 giây

@@ -1,0 +1,35 @@
+places: [home, gym]
+equipment: [none]
+primary: [abs]
+secondary: [back, glutes]
+level: beginner
+minutes: 3
+sets: { beginner: "2 × 8 each side", intermediate: "3 × 12 each side" }
+order: 26
+i18n:
+  en:
+    title: Bird dog
+    summary: A slow balance drill that teaches your core to protect your lower back.
+    steps:
+      - Start on hands and knees, hands under shoulders and knees under hips.
+      - Tighten your belly gently and keep your back flat.
+      - Reach your right arm forward and your left leg back until both are level with your back.
+      - Hold for 2 seconds, return with control, then switch sides.
+    mistakes:
+      - Lifting the leg so high that the lower back arches
+      - Letting the hips tilt to one side
+    easier: Move only the leg, keep both hands down
+    harder: Touch elbow to knee under your body between reps
+  vi:
+    title: Quỳ duỗi tay chân đối diện
+    summary: Bài thăng bằng chậm, giúp cơ trung tâm biết cách bảo vệ lưng dưới.
+    steps:
+      - Quỳ chống hai tay, tay dưới vai, gối dưới hông.
+      - Siết nhẹ bụng, giữ lưng phẳng.
+      - Duỗi tay phải ra trước và chân trái ra sau đến khi ngang lưng.
+      - Giữ 2 giây, thu về có kiểm soát rồi đổi bên.
+    mistakes:
+      - Nâng chân quá cao làm võng lưng dưới
+      - Để hông nghiêng sang một bên
+    easier: Chỉ duỗi chân, hai tay vẫn chống sàn
+    harder: Chạm khuỷu tay vào gối dưới bụng giữa các lần

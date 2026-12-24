@@ -20,6 +20,8 @@ const text = z.object({
 const exercises = defineCollection({
   loader: glob({ pattern: '*.yaml', base: './src/content/exercises' }),
   schema: z.object({
+    /** 'stretch' = bài giãn cơ: có trong thư viện và chương trình, không dùng khi tự tạo lịch tập */
+    kind: z.enum(['workout', 'stretch']).default('workout'),
     places: z.array(z.enum(PLACES)).min(1),
     equipment: z.array(z.enum(EQUIP)).min(1),
     primary: z.array(z.enum(MUSCLES)).min(1),

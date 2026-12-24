@@ -1,0 +1,37 @@
+places: [home, outdoor, gym]
+equipment: [bench]
+primary: [quads, glutes]
+secondary: [hamstrings]
+level: advanced
+minutes: 5
+sets: { beginner: "3 × 6 each leg", intermediate: "4 × 10 each leg" }
+order: 20
+i18n:
+  en:
+    title: Bulgarian split squat
+    summary: A demanding single-leg squat that loads the thighs and glutes without heavy weights.
+    steps:
+      - Stand about one big step in front of a bench and rest the top of one foot on it.
+      - Keep your chest up and most of your weight on the front leg.
+      - Lower until the front thigh is close to parallel to the floor.
+      - Press through the front heel to stand up. Finish one side, then switch.
+    mistakes:
+      - Front foot too close to the bench
+      - Front knee caving inward
+      - Pushing with the back leg
+    easier: Split squat with both feet on the floor
+    harder: Hold a dumbbell in each hand
+  vi:
+    title: Squat một chân kê ghế
+    summary: Bài squat một chân khá nặng, tập đùi và mông hiệu quả mà không cần tạ nặng.
+    steps:
+      - Đứng trước ghế khoảng một bước dài, gác mu bàn chân sau lên ghế.
+      - Giữ ngực thẳng, dồn phần lớn trọng lượng vào chân trước.
+      - Hạ người đến khi đùi trước gần song song mặt sàn.
+      - Đạp gót chân trước để đứng lên. Tập xong một bên rồi đổi chân.
+    mistakes:
+      - Chân trước đứng quá sát ghế
+      - Gối trước chụm vào trong
+      - Dùng chân sau để đẩy
+    easier: Tập với cả hai chân đặt trên sàn
+    harder: Mỗi tay cầm một quả tạ đơn

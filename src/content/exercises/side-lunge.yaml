@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [hamstrings]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 8 each leg", intermediate: "4 × 12 each leg" }
+order: 18
+i18n:
+  en:
+    title: Side lunge
+    summary: Works the legs sideways, a direction that sitting and walking never train.
+    steps:
+      - Stand tall with your feet together.
+      - Take a wide step to the right, toes pointing forward.
+      - Push your hips back and bend the right knee, keeping the left leg straight.
+      - Push off the right foot to return, then switch sides.
+    mistakes:
+      - Bending forward instead of pushing the hips back
+      - Letting the heel of the bent leg lift
+    easier: Take a shorter step and hold a chair
+    harder: Hold a dumbbell in front of your chest
+  vi:
+    title: Lunge ngang
+    summary: Tập chân theo hướng ngang, hướng mà khi ngồi và đi bộ hầu như không dùng đến.
+    steps:
+      - Đứng thẳng, hai chân chụm.
+      - Bước rộng sang phải, mũi chân hướng ra trước.
+      - Đẩy hông ra sau, gập gối phải, giữ chân trái thẳng.
+      - Đạp chân phải để trở về, rồi đổi bên.
+    mistakes:
+      - Gập người ra trước thay vì đẩy hông ra sau
+      - Nhấc gót của chân đang gập
+    easier: Bước ngắn hơn và vịn ghế
+    harder: Ôm một quả tạ đơn trước ngực

@@ -1,0 +1,37 @@
+places: [outdoor, gym]
+equipment: [pullupbar]
+primary: [back]
+secondary: [biceps, forearms, abs]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 6", intermediate: "4 × 12" }
+order: 35
+i18n:
+  en:
+    title: Inverted row
+    summary: A horizontal pull under a low bar. The best stepping stone to your first pull-up.
+    steps:
+      - Find a fixed bar at about waist height and lie under it.
+      - Grip the bar a little wider than your shoulders, body straight, heels on the ground.
+      - Pull your chest toward the bar, squeezing your shoulder blades.
+      - Lower slowly until your arms are straight.
+    mistakes:
+      - Hips sagging
+      - Pulling with the neck instead of the chest
+      - Using a bar that can roll or move
+    easier: Use a higher bar or bend your knees
+    harder: Put your feet on a bench
+  vi:
+    title: Kéo xà thấp nằm ngửa
+    summary: Kéo người theo phương ngang dưới xà thấp. Bước đệm tốt để kéo được xà lần đầu.
+    steps:
+      - Tìm xà cố định cao khoảng ngang hông và nằm ngửa bên dưới.
+      - Nắm xà rộng hơn vai một chút, người thẳng, gót chân chạm đất.
+      - Kéo ngực về phía xà, siết hai bả vai.
+      - Hạ chậm đến khi tay thẳng.
+    mistakes:
+      - Võng hông
+      - Rướn cổ lên thay vì đưa ngực lên
+      - Dùng xà có thể lăn hoặc xê dịch
+    easier: Dùng xà cao hơn hoặc gập gối
+    harder: Gác chân lên ghế

@@ -48,4 +48,4 @@ Khi chưa điền gì, Cửa hàng dùng link tìm kiếm thường và không g
 
 ## Thêm bài tập
 
-Tạo file `src/content/exercises/ten-bai.yaml` theo mẫu `squat.yaml`. Tên file là đường dẫn của bài (`/gym/vi/exercises/ten-bai/`).
+Tạo file `src/content/exercises/ten-bai.yaml` theo mẫu `squat.yaml`. Tên file là đường dẫn của bài (`/gym/vi/exercises/ten-bai/`). Bài giãn cơ thêm dòng `kind: stretch` để không bị xếp vào lịch tập tự tạo.

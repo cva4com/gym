@@ -132,7 +132,8 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 - **Lý do cần Opus:** logic nhiều điều kiện chồng chéo (mục tiêu, nơi tập, dụng cụ, cấp độ, ngày nghỉ, cân bằng nhóm cơ)
 - **Đã xong:** thuật toán `src/lib/planner.ts`; 5 chương trình trong `src/content/programs/`; trang danh sách, chi tiết, tạo lịch theo M6–M8; lưu lịch và tiến độ trên máy (`src/lib/active.ts`).
 - **Quy tắc tạo lịch:** chỉ lấy bài đúng nơi tập và dụng cụ đang có; đúng cấp độ, nhóm nào trống thì lấy bài khó hơn một bậc và gợi ý biến thể dễ; cân bằng chân / đẩy / kéo / bụng / cardio theo mục tiêu; dưới 4 buổi tập toàn thân, từ 4 buổi chia thân trên / thân dưới; nghỉ 30, 60 hoặc 90 giây theo mục tiêu; nhóm không có bài phù hợp thì báo cho người dùng.
-- **Để lại cho T21:** 5 chương trình còn lại, cần thêm bài tập (ví dụ bài giãn cơ).
+- **Để lại cho T21:** 5 chương trình còn lại, cần thêm bài tập (ví dụ bài giãn cơ). Đã xong 2026-12-24.
+- **Bài giãn cơ** (`kind: stretch`) không được dùng khi tự tạo lịch, chỉ có trong thư viện và chương trình có sẵn.
 - **Bổ sung so với mockup:** bấm "Bắt đầu" thì thẻ buổi tập có ô đánh dấu từng bài và nút "Hoàn thành buổi".
 - **Trạng thái:** ✅ Hoàn thành
 #### T11. Xu hướng và Đối tượng `[SONNET]`
@@ -199,7 +200,9 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 - **Lý do cần Opus:** thiết kế quy trình nhiều bước, nội dung sức khỏe sai sót gây hậu quả
 - **Trạng thái:** ⬜ Chưa làm
 #### T21. Nội dung khởi đầu (en + vi): 60 bài tập, 10 chương trình, 20 bài viết, 10 thực đơn, 6 nhóm đối tượng, 12 xu hướng `[SONNET]`
-- **AC:** AC-14 → AC-19 · **Công sức:** 8 · **Phụ thuộc:** T20 · **Trạng thái:** 🔄 Đang làm (16/60 bài tập en + vi)
+- **AC:** AC-14 → AC-19 · **Công sức:** 8 · **Phụ thuộc:** T20 · **Trạng thái:** 🔄 Đang làm
+- **Đã xong:** 60/60 bài tập (48 bài tập, 12 bài giãn cơ), 10/10 chương trình, đều có en + vi, chưa có người duyệt (`reviewed: false`)
+- **Còn lại:** 20 bài viết, 10 thực đơn, 6 nhóm đối tượng, 12 xu hướng (chờ trang của T11, T12); hình 3D cho 44 bài mới (đang dùng hình vector)
 #### T22. Dịch sang các ngôn ngữ còn lại và gửi duyệt `[SONNET]`
 - **AC:** AC-9, AC-11 · **Công sức:** 3 · **Phụ thuộc:** T5, T21 · **Trạng thái:** ⬜ Chưa làm
 #### T23. Trang pháp lý: miễn trừ y tế, quyền riêng tư, công bố affiliate, giới thiệu, liên hệ `[SONNET]`
@@ -220,7 +223,7 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 - URL tìm kiếm của các sàn chưa được bấm thử từ từng quốc gia, xem FE-28.
 - Từ khóa tìm kiếm ngoài tiếng Anh và tiếng Việt do AI dịch, nên nhờ người bản xứ xem lại cùng T22.
 - Trên điện thoại không có đường dẫn tới Xu hướng, Blog, Dinh dưỡng (menu trên bị ẩn, nút "Thêm" mở trang Giới thiệu). Chương trình, Công cụ và Cửa hàng đã có link ở chân trang.
-- Trang chi tiết bài tập bản tiếng Việt còn hiện số hiệp bằng tiếng Anh ("each leg", "s"). Trang chương trình đã dịch bằng `setsText`, có thể dùng lại.
+- Thư viện chưa có bộ lọc riêng cho bài giãn cơ; hiện tìm bằng ô tìm kiếm (gõ "giãn" hoặc "stretch"). Thêm bộ lọc cần duyệt mockup.
 
 ## Rủi ro và rollback
 | Rủi ro | Cách giảm |

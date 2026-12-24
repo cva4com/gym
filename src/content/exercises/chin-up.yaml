@@ -1,0 +1,35 @@
+places: [outdoor, gym, home]
+equipment: [pullupbar]
+primary: [biceps, back]
+secondary: [forearms, abs]
+level: intermediate
+minutes: 4
+sets: { beginner: "3 × 3–5", intermediate: "4 × 8" }
+order: 33
+i18n:
+  en:
+    title: Chin-up
+    summary: A pull-up with palms facing you. The biceps help more, so many people get their first rep here.
+    steps:
+      - Hang from the bar with hands shoulder-width apart, palms facing you.
+      - Pull your shoulder blades down before bending your arms.
+      - Pull until your chin passes the bar.
+      - Lower slowly until your arms are straight.
+    mistakes:
+      - Swinging the legs
+      - Lowering only halfway
+    easier: Jump up and lower yourself slowly for 5 seconds
+    harder: Hold for 3 seconds at the top
+  vi:
+    title: Kéo xà ngửa tay
+    summary: Kéo xà với lòng bàn tay hướng về mình. Tay trước hỗ trợ nhiều hơn nên nhiều người kéo được lần đầu ở bài này.
+    steps:
+      - Treo người trên xà, hai tay rộng bằng vai, lòng bàn tay hướng về mình.
+      - Kéo hai bả vai xuống trước khi gập tay.
+      - Kéo đến khi cằm qua xà.
+      - Hạ chậm đến khi tay thẳng.
+    mistakes:
+      - Đung đưa chân
+      - Chỉ hạ nửa chừng
+    easier: Bật lên rồi hạ người chậm trong 5 giây
+    harder: Giữ 3 giây ở điểm cao nhất

@@ -1,0 +1,35 @@
+places: [outdoor, gym, home]
+equipment: [pullupbar]
+primary: [forearms, back]
+secondary: [shoulders]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 15 s", intermediate: "3 × 45 s" }
+order: 34
+i18n:
+  en:
+    title: Dead hang
+    summary: Simply hang from a bar. Builds the grip you need for pull-ups.
+    steps:
+      - Use a step to reach the bar and grip it with both hands, shoulder-width apart.
+      - Take your weight off the step and hang with straight arms.
+      - Keep your shoulders slightly pulled down, away from your ears.
+      - Hold for the target time and step down. Do not drop.
+    mistakes:
+      - Holding your breath
+      - Dropping from a high bar
+    easier: Keep your toes on the ground to take some weight
+    harder: Pull your shoulder blades down and release, for reps
+  vi:
+    title: Treo người trên xà
+    summary: Chỉ cần treo người trên xà. Bài này giúp tay nắm khỏe để kéo xà.
+    steps:
+      - Dùng bậc kê để với tới xà, nắm hai tay rộng bằng vai.
+      - Rời chân khỏi bậc, treo người với tay thẳng.
+      - Kéo nhẹ vai xuống, không để vai sát tai.
+      - Giữ đủ thời gian rồi bước xuống bậc. Không thả rơi người.
+    mistakes:
+      - Nín thở
+      - Nhảy xuống từ xà cao
+    easier: Để mũi chân chạm đất đỡ bớt trọng lượng
+    harder: Kéo bả vai xuống rồi thả ra, lặp lại nhiều lần

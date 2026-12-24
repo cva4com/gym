@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [chest]
+secondary: [shoulders, triceps]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 10", intermediate: "3 × 25" }
+order: 22
+i18n:
+  en:
+    title: Wall push-up
+    summary: The gentlest push-up. A good first step for beginners, older adults and anyone coming back to training.
+    steps:
+      - Stand an arm's length from a wall, palms flat on it at chest height.
+      - Keep your body in a straight line from head to heels.
+      - Bend your elbows and bring your chest toward the wall.
+      - Push back until your arms are straight.
+    mistakes:
+      - Bending at the hips
+      - Elbows flaring straight out to the sides
+    easier: Stand closer to the wall
+    harder: Desk incline push-up
+  vi:
+    title: Hít đất với tường
+    summary: Kiểu hít đất nhẹ nhất. Phù hợp để bắt đầu với người mới, người lớn tuổi hoặc lâu không tập.
+    steps:
+      - Đứng cách tường một cánh tay, áp hai lòng bàn tay lên tường ngang ngực.
+      - Giữ người thành một đường thẳng từ đầu đến gót chân.
+      - Gập khuỷu tay, đưa ngực về phía tường.
+      - Đẩy người ra đến khi tay thẳng.
+    mistakes:
+      - Gập người ở hông
+      - Khuỷu tay mở ngang hẳn sang hai bên
+    easier: Đứng gần tường hơn
+    harder: Hít đất nghiêng trên bàn

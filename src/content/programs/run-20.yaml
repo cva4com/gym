@@ -1,0 +1,24 @@
+# Nghỉ 90 giây giữa các lượt chạy = đi bộ. Tổng thời gian chạy: 8, 12, 15, 16, 18, 21, 22, 20 phút (tuần cuối chạy liền).
+places: [outdoor]
+equipment: [running]
+level: beginner
+minutes: 30
+rest: 90
+figure: run-walk
+order: 9
+sessions:
+  a: [run-walk, standing-calf-stretch, standing-hamstring-stretch]
+weeks:
+  - days: [1, 3, 5]
+    plan: [a, a, a]
+    sets: { run-walk: "8 × 1 min", standing-calf-stretch: "2 × 20 s each side", standing-hamstring-stretch: "2 × 20 s each side" }
+  - sets: { run-walk: "6 × 2 min" }
+  - sets: { run-walk: "5 × 3 min" }
+  - sets: { run-walk: "4 × 4 min" }
+  - sets: { run-walk: "3 × 6 min" }
+  - sets: { run-walk: "3 × 7 min" }
+  - sets: { run-walk: "2 × 11 min" }
+  - sets: { run-walk: "1 × 20 min" }
+i18n:
+  en: { title: Run 20 minutes non-stop, summary: "From 1-minute runs to 20 minutes without stopping, in 8 weeks. Walk during each 90-second rest." }
+  vi: { title: Chạy bộ 20 phút không dừng, summary: "Từ chạy 1 phút đến 20 phút liên tục sau 8 tuần. Đi bộ trong mỗi quãng nghỉ 90 giây." }

@@ -1,0 +1,38 @@
+kind: stretch
+places: [home, office]
+equipment: [bench]
+primary: [back]
+secondary: [abs, glutes]
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 15 s each side", intermediate: "2 × 30 s each side" }
+order: 54
+i18n:
+  en:
+    title: Seated spinal twist
+    summary: Relieves a stiff back without getting out of your chair.
+    steps:
+      - Sit tall on a stable chair without wheels, feet flat on the floor.
+      - Place your right hand on the outside of your left thigh.
+      - Turn your chest to the left as you breathe out, other hand on the backrest.
+      - Hold and breathe, then switch sides.
+    mistakes:
+      - Forcing the twist by pulling with the arms
+      - Slouching while turning
+      - Using a swivel chair
+    easier: Turn only as far as your shoulders move easily
+    harder: Turn a little further with each breath out
+  vi:
+    title: Ngồi xoay giãn lưng
+    summary: Giảm cứng lưng mà không cần rời ghế.
+    steps:
+      - Ngồi thẳng lưng trên ghế chắc chắn không có bánh xe, hai bàn chân chạm sàn.
+      - Đặt tay phải lên mặt ngoài đùi trái.
+      - Thở ra và xoay ngực sang trái, tay còn lại vịn lưng ghế.
+      - Giữ và thở đều, sau đó đổi bên.
+    mistakes:
+      - Dùng tay kéo mạnh để xoay thêm
+      - Gù lưng khi xoay
+      - Dùng ghế xoay
+    easier: Chỉ xoay trong mức vai chuyển động thoải mái
+    harder: Mỗi lần thở ra xoay thêm một chút

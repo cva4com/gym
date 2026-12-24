@@ -1,0 +1,37 @@
+places: [outdoor, gym]
+equipment: [running]
+primary: [cardio, quads]
+secondary: [calves, hamstrings, glutes]
+level: beginner
+minutes: 22
+sets: { beginner: "8 × 1 min", intermediate: "3 × 7 min" }
+order: 48
+i18n:
+  en:
+    title: Run-walk intervals
+    summary: Run a little, walk a little. The kindest way to start running and build up to 20 minutes non-stop.
+    steps:
+      - Warm up with a few minutes of brisk walking.
+      - Run slowly for the set time, at a pace where you can still talk.
+      - Walk for about 90 seconds to recover, then run again.
+      - Finish with a few minutes of easy walking.
+    mistakes:
+      - Running the first intervals too fast
+      - Long steps that land far in front of your body
+      - Adding more running every day without rest days
+    easier: Run for 30 seconds and walk for 2 minutes
+    harder: Run for 20 minutes without stopping
+  vi:
+    title: Chạy xen kẽ đi bộ
+    summary: Chạy một chút, đi bộ một chút. Cách nhẹ nhàng nhất để bắt đầu và tiến tới 20 phút chạy liên tục.
+    steps:
+      - Khởi động bằng vài phút đi bộ nhanh.
+      - Chạy chậm trong thời gian quy định, ở tốc độ vẫn nói chuyện được.
+      - Đi bộ khoảng 90 giây để hồi sức rồi chạy tiếp.
+      - Kết thúc bằng vài phút đi bộ nhẹ.
+    mistakes:
+      - Chạy quá nhanh ở những lượt đầu
+      - Bước quá dài, chân tiếp đất xa phía trước người
+      - Ngày nào cũng tăng thời gian chạy mà không nghỉ
+    easier: Chạy 30 giây rồi đi bộ 2 phút
+    harder: Chạy 20 phút không dừng

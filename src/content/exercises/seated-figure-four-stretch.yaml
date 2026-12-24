@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office]
+equipment: [bench]
+primary: [glutes]
+secondary: [hamstrings]
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 20 s each side", intermediate: "2 × 40 s each side" }
+order: 58
+i18n:
+  en:
+    title: Seated figure-four stretch
+    summary: Loosens tight glutes and hips while you sit at your desk.
+    steps:
+      - Sit tall on a stable chair, feet flat on the floor.
+      - Place your right ankle on your left knee.
+      - Keep your back straight and lean forward from the hips until you feel a stretch in the right glute.
+      - Hold, then switch sides.
+    mistakes:
+      - Rounding the back to go lower
+      - Pushing down hard on the raised knee
+    easier: Stay upright without leaning forward
+    harder: Lean further, keeping your back flat
+  vi:
+    title: Ngồi vắt chân giãn mông
+    summary: Giãn cơ mông và hông bị cứng ngay khi ngồi tại bàn.
+    steps:
+      - Ngồi thẳng lưng trên ghế chắc chắn, hai bàn chân chạm sàn.
+      - Gác mắt cá chân phải lên gối trái.
+      - Giữ lưng thẳng, gập hông đưa người ra trước đến khi thấy căng ở mông phải.
+      - Giữ rồi đổi bên.
+    mistakes:
+      - Gù lưng để cúi sâu hơn
+      - Ấn mạnh xuống đầu gối đang gác
+    easier: Ngồi thẳng, không cúi ra trước
+    harder: Cúi sâu hơn mà lưng vẫn phẳng

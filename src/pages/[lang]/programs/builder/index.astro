@@ -10,7 +10,7 @@ export const getStaticPaths = langPaths;
 const { lang } = Astro.params as { lang: string };
 const exs = await allExercises();
 const gear = ['bench', 'dumbbell', 'pullupbar', 'kettlebell', 'band', 'bike', 'running'].filter((q) => exs.some((e) => e.data.equipment.includes(q as any)));
-const data = { lang, strings: stringsFor(lang, 'pg.', ['ex.easier', 'ex.cameraTitle']), counter: href(lang, 'counter'), exercises: exs.map((e) => ({ ...exView(e, lang), places: e.data.places, equipment: e.data.equipment, primary: e.data.primary, level: e.data.level, minutes: e.data.minutes, sets: e.data.sets })) };
+const data = { lang, strings: stringsFor(lang, 'pg.', ['ex.easier', 'ex.cameraTitle']), counter: href(lang, 'counter'), exercises: exs.map((e) => ({ ...exView(e, lang), kind: e.data.kind, places: e.data.places, equipment: e.data.equipment, primary: e.data.primary, level: e.data.level, minutes: e.data.minutes, sets: e.data.sets })) };
 const T = (k: string, v?: Record<string, string | number>) => t(lang, k as any, v);
 const radios = [
   { name: 'goal', label: 'pg.q1', def: 'health', items: ['fatloss', 'muscle', 'health'].map((v) => [v, T(`pg.goal.${v}`)]) },

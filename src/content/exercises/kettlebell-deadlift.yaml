@@ -1,0 +1,37 @@
+places: [home, gym]
+equipment: [kettlebell]
+primary: [glutes, hamstrings]
+secondary: [back, forearms, quads]
+level: beginner
+minutes: 4
+sets: { beginner: "3 × 8", intermediate: "4 × 12" }
+order: 42
+i18n:
+  en:
+    title: Kettlebell deadlift
+    summary: Learn to lift things off the floor safely. Master this one before the swing.
+    steps:
+      - Stand with the kettlebell between your ankles, feet hip-width apart.
+      - Push your hips back, keep your back flat and grip the handle with both hands.
+      - Tighten your belly and press the floor away to stand up.
+      - Lower the kettlebell to the same spot by pushing your hips back.
+    mistakes:
+      - Rounding the back
+      - Leaning back at the top
+      - Starting with the kettlebell too far in front
+    easier: Place the kettlebell on a low step
+    harder: Kettlebell swing
+  vi:
+    title: Nhấc tạ ấm từ sàn
+    summary: Học cách nhấc đồ từ sàn an toàn. Nên thành thạo bài này trước khi vung tạ ấm.
+    steps:
+      - Đứng hai chân rộng bằng hông, tạ ấm đặt giữa hai mắt cá.
+      - Đẩy hông ra sau, giữ lưng phẳng, hai tay nắm quai tạ.
+      - Siết bụng, đạp sàn để đứng thẳng lên.
+      - Đẩy hông ra sau để hạ tạ về đúng chỗ cũ.
+    mistakes:
+      - Gù lưng
+      - Ngả người ra sau khi đã đứng thẳng
+      - Để tạ quá xa phía trước
+    easier: Đặt tạ trên bậc thấp
+    harder: Vung tạ ấm

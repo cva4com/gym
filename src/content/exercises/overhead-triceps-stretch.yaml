@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [triceps]
+secondary: [shoulders, back]
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 15 s each side", intermediate: "2 × 30 s each side" }
+order: 52
+i18n:
+  en:
+    title: Overhead triceps stretch
+    summary: Stretches the back of the arm and the side of the body.
+    steps:
+      - Raise your right arm and bend the elbow so your hand reaches down your back.
+      - Hold the right elbow with your left hand.
+      - Pull gently until you feel a stretch at the back of the arm.
+      - Hold, then switch sides.
+    mistakes:
+      - Pushing the head forward
+      - Arching the lower back
+    easier: Support the arm from the front instead of pulling
+    harder: Lean slightly to the opposite side
+  vi:
+    title: Giãn cơ tay sau qua đầu
+    summary: Giãn mặt sau cánh tay và bên sườn.
+    steps:
+      - Giơ tay phải lên, gập khuỷu tay để bàn tay chạm lưng trên.
+      - Tay trái giữ khuỷu tay phải.
+      - Kéo nhẹ đến khi thấy căng ở mặt sau cánh tay.
+      - Giữ rồi đổi bên.
+    mistakes:
+      - Đẩy đầu ra trước
+      - Cong lưng dưới
+    easier: Đỡ tay từ phía trước thay vì kéo
+    harder: Nghiêng nhẹ người sang bên đối diện

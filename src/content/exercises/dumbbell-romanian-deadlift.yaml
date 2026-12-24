@@ -1,0 +1,37 @@
+places: [home, gym]
+equipment: [dumbbell]
+primary: [hamstrings, glutes]
+secondary: [back, forearms]
+level: intermediate
+minutes: 4
+sets: { beginner: "3 × 8", intermediate: "4 × 12" }
+order: 39
+i18n:
+  en:
+    title: Dumbbell Romanian deadlift
+    summary: Teaches the hip hinge and strengthens the back of the thighs, often weak in people who sit a lot.
+    steps:
+      - Stand with a dumbbell in each hand in front of your thighs, knees slightly bent.
+      - Push your hips back and slide the dumbbells down along your legs.
+      - Stop when you feel a stretch behind your thighs, back still flat.
+      - Drive your hips forward to stand up.
+    mistakes:
+      - Rounding the back
+      - Turning it into a squat by bending the knees too much
+      - Letting the weights drift away from the legs
+    easier: Practise with no weight, touching your hips to a wall behind you
+    harder: Single-leg version
+  vi:
+    title: Gập hông với tạ đơn
+    summary: Tập động tác gập hông và làm khỏe đùi sau, nhóm cơ thường yếu ở người ngồi nhiều.
+    steps:
+      - Đứng thẳng, mỗi tay một quả tạ đơn trước đùi, gối hơi chùng.
+      - Đẩy hông ra sau, trượt tạ xuống dọc theo chân.
+      - Dừng khi thấy căng ở mặt sau đùi, lưng vẫn phẳng.
+      - Đẩy hông ra trước để đứng thẳng lên.
+    mistakes:
+      - Gù lưng
+      - Gập gối quá nhiều thành squat
+      - Để tạ rời xa chân
+    easier: Tập không tạ, đẩy hông chạm bức tường phía sau
+    harder: Tập trên một chân

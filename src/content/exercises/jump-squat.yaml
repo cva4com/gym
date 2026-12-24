@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [calves, hamstrings]
+level: intermediate
+minutes: 3
+sets: { beginner: "3 × 6", intermediate: "4 × 12" }
+order: 17
+i18n:
+  en:
+    title: Jump squat
+    summary: An explosive squat that builds leg power and raises your heart rate quickly.
+    steps:
+      - Stand with feet shoulder-width apart, arms in front of your chest.
+      - Lower into a squat until your thighs are close to parallel to the floor.
+      - Drive through your whole foot and jump straight up.
+      - Land softly on the balls of your feet, bend your knees and go into the next squat.
+    mistakes:
+      - Landing with straight, stiff legs
+      - Knees caving inward on landing
+    easier: Bodyweight squat, rising onto your toes
+    harder: Pause for 2 seconds at the bottom before each jump
+  vi:
+    title: Squat nhảy
+    summary: Bài squat bật nhảy giúp chân khỏe, có sức bật và làm nhịp tim tăng nhanh.
+    steps:
+      - Đứng hai chân rộng bằng vai, hai tay để trước ngực.
+      - Hạ người như squat đến khi đùi gần song song mặt sàn.
+      - Đạp cả bàn chân, bật thẳng người lên.
+      - Tiếp đất nhẹ bằng nửa trước bàn chân, chùng gối rồi vào lần tiếp theo.
+    mistakes:
+      - Tiếp đất khi chân duỗi thẳng cứng
+      - Đầu gối chụm vào trong khi tiếp đất
+    easier: Squat tay không, đứng lên thì nhón gót
+    harder: Dừng 2 giây ở điểm thấp nhất trước khi nhảy

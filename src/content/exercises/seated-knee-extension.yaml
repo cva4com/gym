@@ -1,0 +1,35 @@
+places: [home, office]
+equipment: [bench]
+primary: [quads]
+secondary: [abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 10 each leg", intermediate: "3 × 20 each leg" }
+order: 21
+i18n:
+  en:
+    title: Seated knee extension
+    summary: Wake up your thighs without leaving your chair. Gentle on the knees and easy to do under a desk.
+    steps:
+      - Sit tall near the front of a stable chair, feet flat on the floor.
+      - Straighten one leg until it is level with the seat.
+      - Squeeze the thigh for 2 seconds.
+      - Lower slowly without letting the foot drop, then switch legs.
+    mistakes:
+      - Slouching against the backrest
+      - Swinging the leg up fast
+    easier: Lift the foot only halfway
+    harder: Hold each lift for 5 seconds
+  vi:
+    title: Ngồi duỗi gối
+    summary: Vận động cơ đùi ngay trên ghế. Nhẹ cho khớp gối, tập được dưới gầm bàn.
+    steps:
+      - Ngồi thẳng lưng ở nửa trước ghế chắc chắn, hai bàn chân chạm sàn.
+      - Duỗi thẳng một chân đến khi ngang mặt ghế.
+      - Siết cơ đùi trong 2 giây.
+      - Hạ chân chậm, không thả rơi, rồi đổi chân.
+    mistakes:
+      - Ngồi gù, dựa hẳn vào lưng ghế
+      - Vung chân lên nhanh
+    easier: Chỉ nâng chân nửa chừng
+    harder: Giữ 5 giây mỗi lần nâng

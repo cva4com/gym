@@ -6,7 +6,7 @@ export type Pattern = 'legs' | 'push' | 'pull' | 'core' | 'cardio';
 export type Focus = 'full' | 'upper' | 'lower';
 
 export interface PlanExercise {
-  id: string; places: string[]; equipment: string[]; primary: string[]; level: Level; minutes: number;
+  id: string; kind?: 'workout' | 'stretch'; places: string[]; equipment: string[]; primary: string[]; level: Level; minutes: number;
   sets: { beginner: string; intermediate: string };
 }
 export interface PlanInput {
@@ -62,7 +62,7 @@ export function buildPlan(all: PlanExercise[], input: PlanInput): Plan {
   const weight = WEIGHT[input.goal];
   const have = new Set([...input.equipment, 'none']);
   const userLevel = LEVELS.indexOf(input.level);
-  const usable = all.filter((e) => e.places.includes(input.place) && e.equipment.every((q) => have.has(q)));
+  const usable = all.filter((e) => e.kind !== 'stretch' && e.places.includes(input.place) && e.equipment.every((q) => have.has(q)));
 
   // Bài đúng cấp độ; nhóm nào trống thì lấy bài khó hơn một bậc.
   const pool = new Map<Pattern, PlanExercise[]>();

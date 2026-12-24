@@ -1,0 +1,37 @@
+places: [home, outdoor, gym]
+equipment: [kettlebell]
+primary: [glutes, hamstrings]
+secondary: [back, abs, forearms]
+level: intermediate
+minutes: 4
+sets: { beginner: "3 × 10", intermediate: "5 × 15" }
+order: 43
+i18n:
+  en:
+    title: Kettlebell swing
+    summary: A powerful hip exercise that trains strength and stamina together.
+    steps:
+      - Place the kettlebell a step in front of you. Hinge at the hips and grip it with both hands.
+      - Swing it back between your legs, keeping your back flat.
+      - Snap your hips forward so the kettlebell floats up to chest height.
+      - Let it fall back between your legs and go straight into the next rep.
+    mistakes:
+      - Lifting with the arms instead of the hips
+      - Squatting instead of hinging
+      - Rounding the back
+    easier: Kettlebell deadlift
+    harder: One-hand swing
+  vi:
+    title: Vung tạ ấm
+    summary: Bài dùng lực hông mạnh, tập sức mạnh và sức bền cùng lúc.
+    steps:
+      - Đặt tạ ấm phía trước một bước. Gập hông, hai tay nắm quai tạ.
+      - Vung tạ ra sau giữa hai chân, giữ lưng phẳng.
+      - Bật hông ra trước để tạ bay lên ngang ngực.
+      - Để tạ rơi về giữa hai chân rồi vào ngay lần tiếp theo.
+    mistakes:
+      - Dùng tay nhấc tạ thay vì dùng hông
+      - Ngồi xổm thay vì gập hông
+      - Gù lưng
+    easier: Nhấc tạ ấm từ sàn
+    harder: Vung tạ một tay

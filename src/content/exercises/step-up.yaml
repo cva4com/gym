@@ -1,0 +1,37 @@
+places: [home, office, outdoor, gym]
+equipment: [bench]
+primary: [quads, glutes]
+secondary: [hamstrings, calves]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 8 each leg", intermediate: "4 × 12 each leg" }
+order: 19
+i18n:
+  en:
+    title: Step-up
+    summary: Turn a stair or a low bench into a leg workout. Close to how you climb stairs every day.
+    steps:
+      - Stand facing a stable step or low bench.
+      - Place your whole right foot on it.
+      - Press through the right heel to stand up on the step.
+      - Lower slowly with control. Finish one side, then switch legs.
+    mistakes:
+      - Pushing off with the back foot
+      - Using a step that wobbles or slides
+      - Dropping down instead of lowering slowly
+    easier: Use a lower step and hold a handrail
+    harder: Hold a dumbbell in each hand
+  vi:
+    title: Bước lên bậc
+    summary: Biến bậc thang hoặc ghế thấp thành chỗ tập chân. Gần giống động tác leo cầu thang hằng ngày.
+    steps:
+      - Đứng đối diện bậc thang hoặc ghế thấp chắc chắn.
+      - Đặt cả bàn chân phải lên bậc.
+      - Đạp gót chân phải để đứng hẳn lên bậc.
+      - Hạ xuống chậm, có kiểm soát. Tập xong một bên rồi đổi chân.
+    mistakes:
+      - Lấy đà bằng chân sau
+      - Dùng bậc hoặc ghế bị lung lay, dễ trượt
+      - Thả người rơi xuống thay vì hạ chậm
+    easier: Chọn bậc thấp hơn và vịn lan can
+    harder: Mỗi tay cầm một quả tạ đơn

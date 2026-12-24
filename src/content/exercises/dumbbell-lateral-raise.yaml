@@ -1,0 +1,35 @@
+places: [home, gym]
+equipment: [dumbbell]
+primary: [shoulders]
+secondary: [traps]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 10", intermediate: "4 × 15" }
+order: 40
+i18n:
+  en:
+    title: Dumbbell lateral raise
+    summary: Builds the side of the shoulders. Light dumbbells or water bottles are enough.
+    steps:
+      - Stand with a light dumbbell in each hand, arms by your sides, elbows slightly bent.
+      - Raise your arms out to the sides until they reach shoulder height.
+      - Pause for a moment.
+      - Lower slowly.
+    mistakes:
+      - Using weights that are too heavy and swinging the body
+      - Raising above shoulder height with shrugged shoulders
+    easier: Raise one arm at a time
+    harder: Lower for 3 seconds each rep
+  vi:
+    title: Dang tạ ngang vai
+    summary: Tập phần vai giữa. Tạ nhẹ hoặc chai nước là đủ.
+    steps:
+      - Đứng thẳng, mỗi tay một quả tạ nhẹ, tay xuôi theo người, khuỷu tay hơi chùng.
+      - Dang hai tay sang ngang đến khi cao bằng vai.
+      - Dừng một nhịp.
+      - Hạ chậm.
+    mistakes:
+      - Dùng tạ quá nặng rồi vung người
+      - Nâng cao quá vai và nhún vai
+    easier: Nâng từng tay
+    harder: Hạ tạ chậm 3 giây mỗi lần

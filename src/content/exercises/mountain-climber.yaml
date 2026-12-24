@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [cardio, abs]
+secondary: [shoulders, quads]
+level: intermediate
+minutes: 2
+sets: { beginner: "3 × 20 s", intermediate: "4 × 40 s" }
+order: 29
+i18n:
+  en:
+    title: Mountain climber
+    summary: Running in a plank position. Works the core and the heart at the same time.
+    steps:
+      - Start in a high plank with your hands under your shoulders.
+      - Pull your right knee toward your chest.
+      - Switch legs quickly, as if running on the spot.
+      - Keep your hips level and breathe steadily.
+    mistakes:
+      - Hips rising high into the air
+      - Hands drifting forward of the shoulders
+    easier: Step one foot at a time, with no jump
+    harder: Bring each knee toward the opposite elbow
+  vi:
+    title: Leo núi tại chỗ
+    summary: Chạy trong tư thế plank. Tập cơ bụng và tim mạch cùng lúc.
+    steps:
+      - Bắt đầu ở tư thế chống tay thẳng, tay ngay dưới vai.
+      - Kéo gối phải về phía ngực.
+      - Đổi chân nhanh như đang chạy tại chỗ.
+      - Giữ hông ngang, thở đều.
+    mistakes:
+      - Đẩy hông lên cao
+      - Tay trượt ra trước vai
+    easier: Bước từng chân, không nhảy
+    harder: Đưa gối về phía khuỷu tay đối diện

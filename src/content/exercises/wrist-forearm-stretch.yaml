@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [forearms]
+secondary: []
+level: beginner
+minutes: 1.5
+sets: { beginner: "2 × 15 s each side", intermediate: "2 × 30 s each side" }
+order: 53
+i18n:
+  en:
+    title: Wrist and forearm stretch
+    summary: A break for hands that type, swipe or grip weights for hours.
+    steps:
+      - Hold your right arm straight in front of you, palm facing up.
+      - Use your left hand to gently bend the fingers down and back toward you.
+      - Hold, then turn the palm down and bend the hand toward the floor.
+      - Switch arms.
+    mistakes:
+      - Pulling on the fingertips with force
+      - Continuing when you feel tingling or numbness
+    easier: Bend your elbow slightly
+    harder: Place your palms on a desk, fingers toward you, and lean back gently
+  vi:
+    title: Giãn cổ tay và cẳng tay
+    summary: Cho đôi tay nghỉ sau nhiều giờ gõ phím, lướt điện thoại hoặc cầm tạ.
+    steps:
+      - Duỗi thẳng tay phải ra trước, lòng bàn tay ngửa.
+      - Dùng tay trái kéo nhẹ các ngón tay xuống và về phía mình.
+      - Giữ, sau đó úp lòng bàn tay và gập bàn tay về phía sàn.
+      - Đổi tay.
+    mistakes:
+      - Kéo mạnh đầu ngón tay
+      - Vẫn tiếp tục khi thấy tê hoặc châm chích
+    easier: Hơi gập khuỷu tay
+    harder: Chống lòng bàn tay lên bàn, ngón tay hướng về mình, ngả nhẹ ra sau

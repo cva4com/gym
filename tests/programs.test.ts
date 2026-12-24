@@ -33,6 +33,14 @@ describe('chương trình có sẵn (AC-16)', () => {
   });
 });
 
+describe('nội dung bài tập (AC-15)', () => {
+  it.each([...exercises])('%s: bản en và vi khớp nhau', (_, e) => {
+    const { en, vi: v } = e.i18n;
+    expect([v.steps.length, v.mistakes.length, !!v.easier, !!v.harder]).toEqual([en.steps.length, en.mistakes.length, !!en.easier, !!en.harder]);
+    expect([...en.steps, ...en.mistakes, ...v.steps, ...v.mistakes].every((x) => typeof x === 'string')).toBe(true);
+  });
+});
+
 describe('tiến độ lưu trên máy', () => {
   let store: Record<string, string>;
   beforeEach(() => {
@@ -67,10 +75,15 @@ describe('tiến độ lưu trên máy', () => {
 });
 
 describe('thẻ buổi tập', () => {
-  const T = (k: string) => ({ 'pg.eachLeg': 'mỗi chân', 'pg.sec': 'giây' })[k] ?? k;
+  const T = (k: string) => ({ 'pg.eachLeg': 'mỗi chân', 'pg.eachSide': 'mỗi bên', 'pg.sec': 'giây', 'pg.minute': 'phút' })[k] ?? k;
   it('tên thứ và số hiệp theo ngôn ngữ', () => {
     expect([dayName('en', 0), dayName('vi', 6), dayName('en', 2, 'short')]).toEqual(['Monday', 'Chủ Nhật', 'Wed']);
     expect([setsText(T, '3 × 20 s'), setsText(T, '3 × 8 each leg'), setsText(T, '3 × 8')]).toEqual(['3 × 20 giây', '3 × 8 mỗi chân', '3 × 8']);
+    expect([setsText(T, '2 × 20 s each side'), setsText(T, '8 × 1 min')]).toEqual(['2 × 20 giây mỗi bên', '8 × 1 phút']);
+  });
+  it('mọi số hiệp trong nội dung đều dịch được hết', () => {
+    const all = [...exercises.values()].flatMap((e) => Object.values(e.sets as Record<string, string>)).concat([...programs].flatMap(([n, p]) => programSessions(n, p).flatMap((s) => s.items.map((i) => i.sets))));
+    for (const s of all) expect(setsText(T, s)).toMatch(/^\d+ × \d+(–\d+)?( giây| phút)?( mỗi chân| mỗi bên)?$/);
   });
   it('mã hóa ký tự HTML trong nội dung', () => {
     const ex = { id: 'x', title: '<b>&"', camera: false, url: '/', thumb: { m: 'm', f: 'f' } };
