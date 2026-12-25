@@ -1,0 +1,90 @@
+---
+// Dinh dưỡng: chia đĩa ăn theo mục tiêu, tính calo, thực đơn mẫu và bài viết (T12, AC-19, mockup M14).
+// Thực đơn chưa duyệt không hiện trên web (lib/review.ts); khi đó mục tiêu chỉ để xem, không lọc.
+import Base from '../../../layouts/Base.astro';
+import MenuCard from '../../../components/MenuCard.astro';
+import PostCard from '../../../components/PostCard.astro';
+import { t, langPaths, stringsFor } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { GOALS, nutrition, PLATE } from '../../../lib/nutrition';
+import { allPosts } from '../../../lib/posts';
+import { isDraft } from '../../../lib/review';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+const { menus, meals } = await nutrition();
+const posts = (await allPosts(lang)).filter((p) => p.data.category === 'nutrition').slice(0, 3);
+const COLORS = ['var(--accent)', 'var(--brand)', '#E0A100'];
+/** Ba miếng của đĩa ăn, bắt đầu từ đỉnh, theo chiều kim đồng hồ. */
+const slices = (parts: readonly number[]) => parts.map((x, i) => {
+  const at = (pct: number) => { const a = (pct / 100) * 2 * Math.PI - Math.PI / 2; return `${(60 + 44 * Math.cos(a)).toFixed(1)} ${(60 + 44 * Math.sin(a)).toFixed(1)}`; };
+  const from = parts.slice(0, i).reduce((s, y) => s + y, 0);
+  return { d: `M60 60L${at(from)}A44 44 0 ${x > 50 ? 1 : 0} 1 ${at(from + x)}Z`, fill: COLORS[i] };
+});
+const Goal = menus.length ? 'button' : 'div';
+const tags = ['viet', 'portable', 'vegan'] as const;
+---
+<Base lang={lang} section="nutrition" title={t(lang, 'nav.nutrition')} description={t(lang, menus.length ? 'nu.lead' : 'nu.leadShort')}>
+  <div class="wrap" style="padding-top:24px">
+    <h1>{t(lang, 'nav.nutrition')}</h1><p class="lead">{t(lang, menus.length ? 'nu.lead' : 'nu.leadShort')}</p>
+    <div class="grid cols3 goals" id="goals" role="group" aria-label={t(lang, 'nu.goal')}>
+      {GOALS.map((g) => { const [v, p, c] = PLATE[g]; return (
+        <Goal class="card goal" {...(menus.length ? { type: 'button', 'data-goal-btn': g, 'aria-pressed': 'false' } : {})}>
+          <svg viewBox="0 0 120 120" role="img" aria-label={t(lang, 'nu.plate', { v, p, c })}><circle cx="60" cy="60" r="58" fill="var(--surface2)" stroke="var(--border)" stroke-width="2" />{slices(PLATE[g]).map((s) => <path d={s.d} fill={s.fill} stroke="var(--surface2)" stroke-width="3" />)}</svg>
+          <span><b>{t(lang, `nu.g.${g}`)}</b><span class="muted small">{t(lang, `nu.g.${g}.d`)}</span></span>
+        </Goal>
+      ); })}
+    </div>
+    <div class="lg">{(['nu.veg', 'nu.protein', 'nu.carbs'] as const).map((k, i) => <span><i style={`background:${COLORS[i]}`} />{t(lang, k)}</span>)}</div>
+    <section class="cta2"><div><h2>{t(lang, 'nu.calTitle')}</h2><p class="muted" id="calText">{t(lang, 'nu.calText')}</p></div><a class="btn primary" id="calGo" href={`${href(lang, 'tools')}#tdee`}>{t(lang, 'nu.calGo')}</a></section>
+    {menus.length === 0 ? <><h2>{t(lang, 'nu.menus')}</h2><p class="note">{t(lang, 'nu.soon')}</p></> : (
+      <>
+        {menus.some((m) => isDraft(m.data)) && <p class="note"><b>{t(lang, 'rv.draft')}</b></p>}
+        <div class="sechead"><h2>{t(lang, 'nu.menus')}</h2>
+          <div class="chips scr" id="tags" role="group" aria-label={t(lang, 'nu.menus')}><button class="pill" type="button" data-f="" aria-pressed="true">{t(lang, 'shop.all')}</button>{tags.map((x) => <button class="pill" type="button" data-f={x} aria-pressed="false">{t(lang, `nu.t.${x}`)}</button>)}</div>
+        </div>
+        <div class="grid cols3 rows1 lim" id="menus">{menus.map((m) => <MenuCard menu={m} meals={meals} lang={lang} />)}</div>
+        <p class="note" id="none" hidden aria-live="polite">{t(lang, 'nu.none')}</p>
+        {menus.length > 3 && <div class="morebtn"><button class="btn ghost" id="more" type="button">{t(lang, 'nu.more', { n: menus.length })}</button></div>}
+      </>
+    )}
+    <section class="sec"><div class="sechead"><h2>{t(lang, 'nu.articles')}</h2><a class="muted small" href={href(lang, 'blog')}>{t(lang, 'ui.seeAll')}</a></div>
+      <div class="grid cols3 rows1">{posts.map((p) => <PostCard post={p} lang={lang} />)}</div></section>
+    <p class="warn">{t(lang, 'nu.warn')}</p>
+  </div>
+  <script type="application/json" id="nuData" set:html={JSON.stringify(stringsFor(lang, 'nu.cal')).replace(/</g, '\\u003c')} />
+</Base>
+<script>
+  import { onPick } from '../../../lib/filter';
+  import { fromStrings } from '../../../lib/strings';
+  import { GOAL_DELTA, readTdee } from '../../../lib/tdee';
+  const t = fromStrings(JSON.parse(document.getElementById('nuData')!.textContent!));
+  const fmt = (n: number) => (Math.round(n / 10) * 10).toLocaleString(document.documentElement.lang);
+  const tdee = readTdee();
+  if (tdee) {
+    document.getElementById('calText')!.textContent = t('nu.calLast', { t: fmt(tdee), c: fmt(tdee + GOAL_DELTA.fatloss) });
+    document.getElementById('calGo')!.textContent = t('nu.calAgain');
+  }
+  const list = document.getElementById('menus');
+  if (list) {
+    let goal = '', tag = '';
+    const cards = [...list.querySelectorAll<HTMLElement>('[data-goal]')], goals = [...document.querySelectorAll<HTMLElement>('[data-goal-btn]')], more = document.getElementById('more');
+    const showAll = () => { list.classList.remove('lim'); if (more) more.hidden = true; };
+    const apply = () => {
+      showAll();
+      cards.forEach((c) => { c.hidden = (!!goal && c.dataset.goal !== goal) || (!!tag && !c.dataset.k!.split(' ').includes(tag)); });
+      document.getElementById('none')!.hidden = cards.some((c) => !c.hidden);
+    };
+    more?.addEventListener('click', showAll);
+    goals.forEach((b) => b.addEventListener('click', () => {
+      goal = goal === b.dataset.goalBtn ? '' : b.dataset.goalBtn!;
+      goals.forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.goalBtn === goal))); apply();
+    }));
+    onPick(document.getElementById('tags')!, (v) => { tag = v; apply(); });
+  }
+</script>
+<style>
+  .goal{display:flex;flex-direction:column;padding:18px;text-align:start;color:inherit;width:100%}button.goal{cursor:pointer}.goal svg{width:132px;margin:4px auto 12px}.goal[aria-pressed=true]{outline:2px solid var(--brand);outline-offset:-1px}.goal b{display:block;font-size:18px;line-height:1.3;margin-bottom:4px}
+  .lg{display:flex;gap:6px 14px;flex-wrap:wrap;justify-content:center;font-size:13px;color:var(--muted);margin:12px 0 22px}.lg i{width:10px;height:10px;border-radius:3px;display:inline-block;margin-inline-end:5px}
+  .morebtn{display:none;text-align:center;margin-top:14px}
+  @media (max-width:760px){.goals{grid-template-columns:minmax(0,1fr)}.goal{flex-direction:row;gap:16px;align-items:center;padding:14px}.goal svg{width:92px;margin:0;flex:none}.morebtn{display:block}.lim>:global(:nth-child(n+4)){display:none}}
+</style>

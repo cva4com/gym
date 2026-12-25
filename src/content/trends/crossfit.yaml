@@ -1,0 +1,26 @@
+kind: modern
+figure: dumbbell-shoulder-press
+intensity: high
+minutes: 45–60
+equipment: [dumbbell, kettlebell, pullupbar]
+places: [gym]
+exercises: [goblet-squat, kettlebell-swing, burpee]
+program: dumbbell-home
+order: 9
+i18n:
+  en:
+    title: CrossFit
+    summary: Weights, cardio and whole-body moves in one class.
+    lead: "CrossFit is a branded style of class that mixes weightlifting, bodyweight moves and cardio. The workout changes daily and is usually done in a group with a coach."
+    why: "The variety and group energy keep many people coming back. A good coach scales each workout to your level, so ask about beginner classes before you sign up."
+    sessions: ["Learn the squat, hip hinge and overhead press with light weights.", "Do a short circuit: squats, rows, easy running, 3 rounds.", "Join a beginner class and tell the coach about past injuries."]
+    fits: ["You like group energy and variety", "You already know basic lifts", "You have a coach to watch your form"]
+    cautions: ["You are new to lifting: learn technique before speed", "You tend to push through pain"]
+  vi:
+    title: CrossFit
+    summary: Phối hợp tạ, tim mạch và động tác toàn thân.
+    lead: "CrossFit là tên một thương hiệu lớp tập kết hợp nâng tạ, động tác tay không và bài tim mạch. Bài tập đổi mỗi ngày, thường tập theo nhóm có huấn luyện viên."
+    why: "Sự đa dạng và không khí nhóm giúp nhiều người theo lâu. Huấn luyện viên tốt sẽ chỉnh bài theo sức bạn, nên hỏi lớp cho người mới trước khi đăng ký."
+    sessions: ["Học squat, gập hông và đẩy tạ qua đầu với tạ nhẹ.", "Tập vòng ngắn: squat, kéo tạ, chạy nhẹ, 3 vòng.", "Vào lớp cho người mới, báo huấn luyện viên các chấn thương cũ."]
+    fits: ["Thích tập nhóm và đổi bài liên tục", "Đã biết các động tác tạ cơ bản", "Có huấn luyện viên sửa tư thế"]
+    cautions: ["Mới tập tạ: học kỹ thuật trước, tốc độ sau", "Hay cố tập khi đang đau"]

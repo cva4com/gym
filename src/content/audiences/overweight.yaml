@@ -1,0 +1,36 @@
+figure: pose:walk
+program: gentle-start
+order: 6
+sources:
+  - { title: "WHO guidelines on physical activity and sedentary behaviour (2020)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/" }
+stages:
+  - [{ ex: brisk-walk, sets: "10 min" }, { ex: seated-knee-extension, sets: "2 × 10 each leg" }, { ex: wall-push-up, sets: "2 × 8" }]
+  - [{ ex: cycling, sets: "15 min" }, { ex: squat, sets: "2 × 8" }, { ex: glute-bridge, sets: "2 × 10" }]
+  - [{ ex: brisk-walk, sets: "30 min" }, { ex: step-up, sets: "3 × 8 each leg" }, { ex: desk-push-up, sets: "3 × 8" }]
+i18n:
+  en:
+    title: Training with extra weight
+    short: Carrying extra weight
+    lead: "Choose movement that is kind to your joints and that you can repeat tomorrow. Fitness improves from the first weeks, even before the scale moves."
+    facts: ["Build up to 150 minutes a week", "Add strength work 2 days a week"]
+    stop: "Stop and see a doctor if you have chest pain, unusual breathlessness, dizziness or a swollen, painful knee."
+    stagesTitle: Where are you now?
+    stages:
+      - { name: Just starting, text: "Ten minutes counts. Split it into two walks if that is easier." }
+      - { name: Used to walking, text: "Mix in cycling and simple strength work. Squat to a chair if your knees complain." }
+      - { name: Ready for more, text: "Walk longer or faster, and add one set to each exercise." }
+    do: ["Wear cushioned shoes that fit", "Track minutes and how you feel, not only weight", "Ask your doctor first if you have diabetes, high blood pressure or heart disease"]
+    avoid: ["Jumping and long runs in the first weeks", "Very low-calorie diets while training", "Comparing yourself with others"]
+  vi:
+    title: Tập cho người thừa cân
+    short: Người thừa cân
+    lead: "Hãy chọn bài nhẹ cho khớp và ngày mai vẫn muốn tập tiếp. Sức bền tốt lên ngay từ những tuần đầu, trước cả khi cân nặng thay đổi."
+    facts: ["Tăng dần tới 150 phút mỗi tuần", "Thêm tập sức mạnh 2 ngày mỗi tuần"]
+    stop: "Dừng tập và đi khám nếu đau ngực, khó thở bất thường, chóng mặt, hoặc gối sưng đau."
+    stagesTitle: Bạn đang ở mức nào?
+    stages:
+      - { name: Mới bắt đầu, text: "Mười phút cũng tính. Có thể chia thành hai lượt đi bộ." }
+      - { name: Đã quen đi bộ, text: "Xen thêm đạp xe và tập sức mạnh đơn giản. Đau gối thì squat xuống ghế." }
+      - { name: Muốn tập thêm, text: "Đi bộ lâu hơn hoặc nhanh hơn, mỗi bài thêm một hiệp." }
+    do: ["Mang giày êm, vừa chân", "Theo dõi số phút và cảm giác, đừng chỉ nhìn cân nặng", "Hỏi bác sĩ trước nếu có tiểu đường, huyết áp cao hoặc bệnh tim"]
+    avoid: ["Nhảy và chạy dài trong những tuần đầu", "Ăn quá ít trong lúc tập", "So sánh mình với người khác"]

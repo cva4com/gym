@@ -75,4 +75,109 @@ const programs = defineCollection({
   }),
 });
 
-export const collections = { exercises, products, programs };
+const GOALS = ['fatloss', 'maintain', 'muscle'] as const;
+const sources = z.array(z.object({ title: z.string(), url: z.url() })).default([]);
+const three = z.array(z.string()).length(3);
+/** Bài kèm số hiệp, cùng cách ghi với chương trình tập: "2 × 20 s each side" */
+const moves = z.array(z.object({ ex: z.string(), sets: z.string() }));
+/** Hình: id bài tập, hoặc "pose:tên" cho tư thế riêng ở public/illustrations/poses */
+const figure = z.string();
+/** Tên hiện theo ngôn ngữ; luôn có `en`. */
+const i18n = <T extends z.ZodType>(o: T) => z.object({ en: o }).catchall(o);
+
+/** Xu hướng tập luyện (T11, AC-17) */
+const trends = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/trends' }),
+  schema: z.object({
+    kind: z.enum(['traditional', 'modern']),
+    figure,
+    intensity: z.enum(['light', 'light-moderate', 'moderate', 'moderate-high', 'high']),
+    minutes: z.string(),
+    equipment: z.array(z.enum(EQUIP)).min(1),
+    places: z.array(z.enum(PLACES)).min(1),
+    exercises: three,
+    program: z.string().optional(),
+    youtube: z.string().optional(),
+    bilibili: z.url().optional(),
+    sources,
+    reviewed: z.boolean().default(false),
+    order: z.number().default(100),
+    i18n: i18n(z.object({
+      title: z.string(), summary: z.string(), lead: z.string(), why: z.string(), videoTitle: z.string().optional(),
+      sessions: three, fits: z.array(z.string()).min(1), cautions: z.array(z.string()).min(1),
+    })),
+  }),
+});
+
+/** Hướng dẫn theo đối tượng (T11, AC-18) */
+const audiences = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/audiences' }),
+  schema: z.object({
+    figure,
+    /** Luôn dùng hình nam hoặc nữ, bỏ qua lựa chọn của người dùng */
+    sex: z.enum(['m', 'f']).optional(),
+    /** true = chỉ hiện trên web khi `reviewed` là true (xem lib/review.ts) */
+    sensitive: z.boolean().default(false),
+    reviewed: z.boolean().default(false),
+    program: z.string().optional(),
+    order: z.number().default(100),
+    sources,
+    stages: z.array(moves.length(3)).min(1),
+    i18n: i18n(z.object({
+      title: z.string(), short: z.string(), lead: z.string(), facts: z.array(z.string()), stop: z.string(), stagesTitle: z.string(),
+      stages: z.array(z.object({ name: z.string(), text: z.string() })), do: three, avoid: three,
+    })),
+  }),
+});
+
+/** Bài viết blog (T12, AC-19): thông tin chung ở posts.yaml, nội dung ở blog/{bài}/{ngôn ngữ}.md */
+const posts = defineCollection({
+  loader: file('src/content/posts.yaml'),
+  schema: z.object({
+    category: z.enum(['training', 'office', 'nutrition']),
+    figure,
+    date: z.coerce.date(),
+    youtube: z.string().optional(),
+    bilibili: z.url().optional(),
+    program: z.string().optional(),
+    products: z.array(z.string()).default([]),
+    moves: moves.default([]),
+    sources,
+    reviewed: z.boolean().default(false),
+  }),
+});
+const blog = defineCollection({
+  loader: glob({ pattern: '*/*.md', base: './src/content/blog' }),
+  schema: z.object({ title: z.string(), summary: z.string(), videoTitle: z.string().optional() }),
+});
+
+/** Dinh dưỡng (T12, AC-19): thực phẩm → món → thực đơn; lượng và calo tính ở lib/menus.ts */
+const foods = defineCollection({
+  loader: file('src/content/foods.yaml'),
+  schema: z.object({
+    group: z.enum(['starch', 'protein', 'veg', 'fruit', 'dairy', 'fat']),
+    p: z.number(), c: z.number(), f: z.number(),
+    unit: z.number().optional(),
+    liquid: z.boolean().default(false),
+    buy: z.object({ factor: z.number(), en: z.string() }).catchall(z.string()).optional(),
+    i18n: i18n(z.string()),
+  }),
+});
+const meals = defineCollection({
+  loader: file('src/content/meals.yaml'),
+  schema: z.object({ slot: z.enum(['breakfast', 'lunch', 'snack', 'dinner']), vegan: z.boolean().default(false), items: z.record(z.string(), z.number()), i18n: i18n(z.string()) }),
+});
+const menus = defineCollection({
+  loader: file('src/content/menus.yaml'),
+  schema: z.object({
+    goal: z.enum(GOALS),
+    kcal: z.number(),
+    tags: z.array(z.enum(['viet', 'portable', 'vegan'])),
+    order: z.number().default(100),
+    reviewed: z.boolean().default(false),
+    days: z.array(z.array(z.string()).length(4)).length(3),
+    i18n: i18n(z.object({ title: z.string() })),
+  }),
+});
+
+export const collections = { exercises, products, programs, trends, audiences, posts, blog, foods, meals, menus };

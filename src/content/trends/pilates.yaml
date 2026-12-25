@@ -1,0 +1,26 @@
+kind: modern
+figure: glute-bridge
+intensity: light-moderate
+minutes: 20–50
+equipment: [none]
+places: [home, gym]
+exercises: [glute-bridge, dead-bug, side-plank]
+program: evening-stretch
+order: 10
+i18n:
+  en:
+    title: Pilates
+    summary: Control for your abs, back and hips.
+    lead: "Pilates uses small, precise movements to train the muscles around your trunk and hips. You can start on a mat at home, without the studio machines."
+    why: "Quality matters more than quantity, so ten careful reps are a good session. The control you learn carries over to lifting, running and sitting well."
+    sessions: ["Glute bridge and dead bug, 2 × 8, breathing out on the effort.", "Add side plank, 2 × 15 seconds each side.", "Do all three slowly with no breaks between moves."]
+    fits: ["You sit all day and want a stronger trunk", "You prefer low-impact training", "You like slow, careful work"]
+    cautions: ["You want cardio: pair it with walking or cycling", "You are pregnant: choose a prenatal class and skip lying flat after the first trimester"]
+  vi:
+    title: Pilates
+    summary: Kiểm soát cơ bụng, lưng và hông.
+    lead: "Pilates dùng những động tác nhỏ, chính xác để luyện nhóm cơ quanh thân và hông. Bạn có thể bắt đầu trên thảm ở nhà, không cần máy ở phòng tập."
+    why: "Tập đúng quan trọng hơn tập nhiều, nên mười lần thật kỹ đã là buổi tập tốt. Khả năng kiểm soát này giúp ích khi nâng tạ, chạy và cả khi ngồi làm việc."
+    sessions: ["Nâng hông và nằm ngửa hạ tay chân, 2 hiệp × 8 lần, thở ra khi gắng sức.", "Thêm plank nghiêng, 2 hiệp × 15 giây mỗi bên.", "Tập cả ba động tác thật chậm, không nghỉ giữa bài."]
+    fits: ["Ngồi cả ngày, muốn thân người khỏe hơn", "Thích bài tập ít va chạm", "Thích tập chậm và kỹ"]
+    cautions: ["Muốn tập tim mạch: kết hợp thêm đi bộ hoặc đạp xe", "Đang mang thai: chọn lớp cho bà bầu và tránh nằm ngửa sau 3 tháng đầu"]

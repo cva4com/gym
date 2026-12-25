@@ -1,0 +1,20 @@
+---
+import MacroBar from './MacroBar.astro';
+import { t } from '../i18n/ui';
+import { href } from '../lib/url';
+import { named, num, type MenuEntry } from '../lib/nutrition';
+import type { CollectionEntry } from 'astro:content';
+const { menu, meals, lang } = Astro.props as { menu: MenuEntry; meals: Record<string, CollectionEntry<'meals'>['data']>; lang: string };
+const d = menu.data, main = menu.plan.days[0].meals.filter((m) => m.slot !== 'snack');
+---
+<a class="card menu" href={href(lang, `nutrition/${menu.id}`)} data-goal={d.goal} data-k={d.tags.join(' ')}>
+  <span class="tag brand">{t(lang, `nu.g.${d.goal}`)}</span>{d.tags.includes('vegan') && <span class="tag">{t(lang, 'nu.t.vegan')}</span>}
+  <h3>{(d.i18n[lang] ?? d.i18n.en).title}</h3>
+  <div class="k">{num(d.kcal, lang)} <small>{t(lang, 'nu.perDay')}</small></div>
+  <MacroBar m={menu.plan.average} lang={lang} />
+  <ul>{main.map((m) => <li><b>{t(lang, `nu.${m.slot}`)}</b> {named(meals[m.id].i18n, lang)}</li>)}</ul>
+</a>
+<style>
+  .menu{padding:16px 18px}.k{font-size:26px;font-weight:800;letter-spacing:-.5px;line-height:1.1}.k small{font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0}
+  ul{list-style:none;padding:0;margin:10px 0 0;font-size:14px}li{padding:4px 0;color:var(--muted)}li b{color:var(--text);font-weight:600}
+</style>

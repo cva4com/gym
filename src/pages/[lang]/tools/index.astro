@@ -67,6 +67,7 @@ const i18n = { under: L('t.bmi.under'), normal: L('t.bmi.normal'), over: L('t.bm
 </Base>
 <script>
   import { bmi, bmiClass, bmr, ACTIVITY, oneRm } from '../../../lib/calc';
+  import { saveTdee } from '../../../lib/tdee';
   const root = document.getElementById('tools')!;
   const T = JSON.parse(root.dataset.i18n!);
   const asian = root.dataset.asian === 'true';
@@ -76,16 +77,19 @@ const i18n = { under: L('t.bmi.under'), normal: L('t.bmi.normal'), over: L('t.bm
   const fb = document.getElementById('fbmi') as HTMLFormElement;
   fb.addEventListener('submit', (e) => { e.preventDefault(); const v = bmi(num(fb, 'kg'), num(fb, 'cm'));
     document.getElementById('obmi')!.innerHTML = `<b>${fmt(v, 1)}</b> · ${T[bmiClass(v, asian)]}`; });
+  let ready = false; // lần tính tự chạy khi mở trang dùng số mẫu, không lưu
   const ft = document.getElementById('ftdee') as HTMLFormElement;
   ft.addEventListener('submit', (e) => { e.preventDefault();
     const b = bmr((ft.elements.namedItem('sex') as HTMLSelectElement).value as 'm' | 'f', num(ft, 'kg'), num(ft, 'cm'), num(ft, 'age'));
     const td = b * ACTIVITY[num(ft, 'act')];
+    if (ready) saveTdee(td);
     document.getElementById('otdee')!.innerHTML = `${T.bmr}: <b>${fmt(b)}</b> kcal<br>${T.tdee}: <b>${fmt(td)}</b> kcal<br>${T.cut}: ${fmt(td - 500)} kcal · ${T.bulk}: ${fmt(td + 300)} kcal`; });
   const fo = document.getElementById('form') as HTMLFormElement;
   fo.addEventListener('submit', (e) => { e.preventDefault(); const r = oneRm(num(fo, 'w'), num(fo, 'r'));
     const pct = [90, 80, 70, 60].map((p) => `${p}%: ${fmt(r * p / 100, 1)} kg`).join(' · ');
     document.getElementById('oorm')!.innerHTML = `${T.est}: <b>${fmt(r, 1)} kg</b><br><span class="small">${pct}</span>`; });
   [fb, ft, fo].forEach((f) => f.requestSubmit());
+  ready = true;
 
   // HIIT timer
   const $ = (id: string) => document.getElementById(id)!;

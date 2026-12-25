@@ -1,0 +1,73 @@
+---
+// Một bài viết (T12, AC-19, mockup M13). Dòng [[moves]] trong bài được thay bằng danh sách bài tập ở posts.yaml.
+import { getCollection, getEntry, render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Pic from '../../../components/Pic.astro';
+import PostCard from '../../../components/PostCard.astro';
+import Video from '../../../components/Video.astro';
+import { t, ENABLED_LOCALES, localeInfo } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { allExercises, exText } from '../../../lib/exercises';
+import { allPosts, relatedPosts, type Post } from '../../../lib/posts';
+import { programText } from '../../../lib/programView';
+import { setsText } from '../../../lib/session';
+export async function getStaticPaths() {
+  return (await Promise.all(ENABLED_LOCALES.map(async (l) => (await allPosts(l.code)).map((post) => ({ params: { lang: l.code, slug: post.id }, props: { post } }))))).flat();
+}
+const { lang } = Astro.params as { lang: string };
+const { post } = Astro.props as { post: Post };
+const d = post.data, tx = post.body.data;
+const { headings } = await render(post.body);
+const [before, after = ''] = post.body.rendered!.html.split('<p>[[moves]]</p>');
+const exs = new Map((await allExercises()).map((e) => [e.id, e]));
+const moves = d.moves.map((m) => ({ ...m, tx: exText(exs.get(m.ex)!, lang) }));
+const program = d.program ? await getEntry('programs', d.program) : undefined;
+const ptx = program && programText(program, lang);
+const products = (await getCollection('products')).filter((p) => d.products.includes(p.id)).map((p) => (p.data.i18n[lang] ?? p.data.i18n.en).name);
+const date = d.date.toLocaleDateString(localeInfo(lang).hreflang, { timeZone: 'UTC' });
+---
+<Base lang={lang} section="blog" title={tx.title} description={tx.summary}>
+  <div class="wrap" style="padding-top:18px">
+    <div class="crumb"><a href={href(lang, 'blog')}>{t(lang, 'nav.blog')}</a> / {t(lang, `bl.c.${d.category}`)}</div>
+    <div class="two" style="margin-top:12px">
+      <article class="prose">
+        <h1>{tx.title}</h1><p class="lead">{tx.summary}</p>
+        <p class="meta">{date} · {t(lang, 'bl.read', { n: post.minutes })} · {t(lang, d.reviewed ? 'rv.ok' : 'rv.ai')}{d.sources.length > 0 && <> · <a class="u" href="#sources">{t(lang, 'rv.nSources', { n: d.sources.length })}</a></>}</p>
+        {d.youtube && <Video lang={lang} id={d.youtube} title={tx.videoTitle ?? tx.title} fig={d.figure} bilibili={d.bilibili} />}
+        <Fragment set:html={before} />
+        {moves.length > 0 && <div class="card moves">{moves.map((m, i) => (
+          <a href={href(lang, `exercises/${m.ex}`)}><Pic fig={m.ex} /><span><b>{i + 1}. {m.tx.title}</b><span class="muted">{m.tx.summary}</span><span class="sets">{setsText((k) => t(lang, k as any), m.sets)}</span></span></a>
+        ))}</div>}
+        <Fragment set:html={after} />
+        {d.sources.length > 0 && <><h2 id="sources">{t(lang, 'rv.sources')}</h2><ol class="sources">{d.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.title}</a></li>)}</ol></>}
+        <p class="warn">{t(lang, 'footer.disclaimer')}</p>
+      </article>
+      <aside>
+        <div class="card box hide-m"><h3>{t(lang, 'bl.inside')}</h3><ol class="toc">{headings.filter((h) => h.depth === 2).map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></div>
+        {program && <div class="card box"><span class="tag acc">{t(lang, 'nav.programs')}</span><h3>{ptx!.title}</h3><p class="muted small">{ptx!.summary}</p><a class="btn primary" href={href(lang, `programs/${program.id}`)}>{t(lang, 'bl.toProgram')}</a></div>}
+        {products.length > 0 && <div class="card box"><h3>{t(lang, 'bl.gear')}</h3><p class="muted small">{products.join(', ')}</p><a class="btn ghost" href={href(lang, 'shop')}>{t(lang, 'bl.toShop')}</a></div>}
+        <button class="btn ghost share" id="share" type="button" data-done={t(lang, 'bl.copied')}>{t(lang, 'bl.share')}</button>
+      </aside>
+    </div>
+    <section class="sec"><div class="sechead"><h2>{t(lang, 'bl.next')}</h2><a class="muted small" href={href(lang, 'blog')}>{t(lang, 'ui.seeAll')}</a></div>
+      <div class="grid cols3 rows1">{relatedPosts(post, await allPosts(lang)).map((p) => <PostCard post={p} lang={lang} />)}</div></section>
+  </div>
+</Base>
+<script>
+  const b = document.getElementById('share') as HTMLButtonElement, label = b.textContent;
+  b.addEventListener('click', async () => {
+    const url = location.origin + location.pathname;
+    try {
+      if (navigator.share) return await navigator.share({ title: document.title, url });
+      await navigator.clipboard.writeText(url);
+      b.textContent = b.dataset.done!; setTimeout(() => { b.textContent = label; }, 2000);
+    } catch { /* người dùng đóng bảng chia sẻ */ }
+  });
+</script>
+<style>
+  aside{position:sticky;top:84px}.toc{margin:0;padding-inline-start:20px}.toc li{padding:4px 0;font-size:14px}.share{width:100%;justify-content:center}.u{text-decoration:underline;text-underline-offset:3px}
+  .moves{margin:14px 0}.moves a{display:flex;gap:14px;align-items:flex-start;padding:12px 16px;border-bottom:1px solid var(--border)}.moves a:last-child{border:0}.moves :global(.pic){width:120px;height:96px;border-radius:12px;flex:none;padding:8px}
+  .moves a>span>*{display:block}.moves b{font-size:16px;line-height:1.4}.moves .muted{font-size:15px;line-height:1.5}.sets{font-size:13px;font-weight:600;color:var(--accent);margin-top:2px}
+  @media (max-width:900px){aside{position:static}}
+  @media (max-width:760px){.moves a{padding:12px}.moves :global(.pic){width:92px;height:84px}}
+</style>

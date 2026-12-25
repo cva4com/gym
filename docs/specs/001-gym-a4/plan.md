@@ -137,11 +137,17 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 - **Bổ sung so với mockup:** bấm "Bắt đầu" thì thẻ buổi tập có ô đánh dấu từng bài và nút "Hoàn thành buổi".
 - **Trạng thái:** ✅ Hoàn thành
 #### T11. Xu hướng và Đối tượng `[SONNET]`
-- **AC:** AC-17, AC-18 · **Công sức:** 2 · **Phụ thuộc:** T6, T7 · **Trạng thái:** ⬜ Chưa làm
+- **AC:** AC-17, AC-18 · **Công sức:** 2 · **Phụ thuộc:** T6, T7
+- **Đã xong:** trang Xu hướng, chi tiết cách tập, "Tập cho ai" (`/for/`), trang "Thêm" cho điện thoại, theo M9–M11 và M16. Nội dung ở `src/content/trends/`, `src/content/audiences/`; hình 7 tư thế riêng ở `public/illustrations/poses/`.
+- **Trạng thái:** ✅ Hoàn thành
 #### T12. Blog, video, Dinh dưỡng và thực đơn `[SONNET]`
 - **AC:** AC-19 · **Công sức:** 3 · **Phụ thuộc:** T6, T7
 - **Mô tả:** YouTube nhúng dạng "nhấn mới tải" (youtube-nocookie) để nhẹ và không cookie; ở Trung Quốc hiện ảnh + link thay thế.
-- **Trạng thái:** ⬜ Chưa làm
+- **Đã xong:** blog (tìm không cần gõ dấu, lọc), bài viết, Dinh dưỡng, chi tiết thực đơn, danh sách đi chợ, theo M12–M15.
+- **Thêm bài viết:** một mục trong `src/content/posts.yaml` và file `src/content/blog/{bài}/en.md`, `vi.md`; dòng `[[moves]]` là chỗ chèn danh sách bài tập.
+- **Thực đơn:** chỉ khai báo món và mức calo trong `menus.yaml`; lượng món, calo, món thay thế và danh sách đi chợ tự tính (`src/lib/menus.ts`) từ `meals.yaml` và `foods.yaml`.
+- **Quy tắc duyệt:** trang mang thai và thực đơn chỉ hiện trên web khi có người chuyên môn duyệt và đổi `reviewed: true` (`src/lib/review.ts`). Xem bản nháp: `npm run dev`, hoặc build với `SHOW_DRAFTS=1`. Nội dung khác chưa duyệt vẫn hiện, có dòng "AI soạn, chưa có người duyệt".
+- **Trạng thái:** ✅ Hoàn thành
 
 #### T26. Chọn nguồn và quy chuẩn hình minh họa giải phẫu nam/nữ `[OPUS]`
 - **AC:** AC-31 · **Công sức:** 3 · **Phụ thuộc:** T7
@@ -202,7 +208,8 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 #### T21. Nội dung khởi đầu (en + vi): 60 bài tập, 10 chương trình, 20 bài viết, 10 thực đơn, 6 nhóm đối tượng, 12 xu hướng `[SONNET]`
 - **AC:** AC-14 → AC-19 · **Công sức:** 8 · **Phụ thuộc:** T20 · **Trạng thái:** 🔄 Đang làm
 - **Đã xong:** 60/60 bài tập (48 bài tập, 12 bài giãn cơ), 10/10 chương trình, đều có en + vi, chưa có người duyệt (`reviewed: false`)
-- **Còn lại:** 20 bài viết, 10 thực đơn, 6 nhóm đối tượng, 12 xu hướng (chờ trang của T11, T12); hình 3D cho 44 bài mới (đang dùng hình vector)
+- **Đã soạn 2026-12-24 (en + vi, chưa có người duyệt):** 12/12 xu hướng, 6/6 nhóm đối tượng, 10/20 bài viết, 10/10 thực đơn. Trang mang thai và 10 thực đơn đang ẩn chờ duyệt
+- **Còn lại:** 10 bài viết; người duyệt nội dung; hình 3D cho 44 bài mới (đang dùng hình vector)
 #### T22. Dịch sang các ngôn ngữ còn lại và gửi duyệt `[SONNET]`
 - **AC:** AC-9, AC-11 · **Công sức:** 3 · **Phụ thuộc:** T5, T21 · **Trạng thái:** ⬜ Chưa làm
 #### T23. Trang pháp lý: miễn trừ y tế, quyền riêng tư, công bố affiliate, giới thiệu, liên hệ `[SONNET]`
@@ -222,7 +229,9 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 
 - URL tìm kiếm của các sàn chưa được bấm thử từ từng quốc gia, xem FE-28.
 - Từ khóa tìm kiếm ngoài tiếng Anh và tiếng Việt do AI dịch, nên nhờ người bản xứ xem lại cùng T22.
-- Trên điện thoại không có đường dẫn tới Xu hướng, Blog, Dinh dưỡng (menu trên bị ẩn, nút "Thêm" mở trang Giới thiệu). Chương trình, Công cụ và Cửa hàng đã có link ở chân trang.
+- 6 video YouTube trong xu hướng và bài viết tìm được qua tìm kiếm nhưng chưa phát thử được từ máy soạn, xem FE-34.
+- Số liệu thành phần thực phẩm trong `foods.yaml` là gần đúng, cần đối chiếu bảng thành phần thực phẩm khi duyệt thực đơn.
+- `npm run check` đòi cài thêm `@astrojs/check`; chạy thử thì báo 4 lỗi kiểu có sẵn từ trước (ExerciseCard, programs/[slug], shop, tests/programs), không ảnh hưởng build.
 - Thư viện chưa có bộ lọc riêng cho bài giãn cơ; hiện tìm bằng ô tìm kiếm (gõ "giãn" hoặc "stretch"). Thêm bộ lọc cần duyệt mockup.
 
 ## Rủi ro và rollback

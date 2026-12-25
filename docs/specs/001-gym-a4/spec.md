@@ -84,7 +84,7 @@ Web app **Gym A4** tại **cva4.com/gym** hướng dẫn tập thể dục, th�
 
 ## Mockup
 
-- Trạng thái: ✅ M6–M8 đã duyệt 2026-12-22 23:46 · ✅ M1–M5 đã duyệt 2026-12-21 23:47 ( M5 là phương án hình minh họa được chọn)
+- Trạng thái: ✅ M9–M16 đã duyệt 2026-12-24 15:40 · ✅ M6–M8 đã duyệt 2026-12-22 23:46 · ✅ M1–M5 đã duyệt 2026-12-21 23:47 ( M5 là phương án hình minh họa được chọn)
 - Thư mục: `docs/mockups/`
 
 ### M1. Trang chủ (mới)
@@ -139,6 +139,68 @@ File HTML chạy đúng thuật toán thật: đổi lựa chọn là lịch đ�
 | ![M8](../../mockups/001-gym-a4-mockup-08-tao-lich.png) | ![M8 thiếu dụng cụ](../../mockups/001-gym-a4-mockup-08-tao-lich-thieu-dung-cu.png) | ![M8 mobile](../../mockups/001-gym-a4-mockup-08-tao-lich-mobile.png) |
 
 [🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-08-tao-lich.html)
+
+### M9. Xu hướng (mới, AC-17, AC-18)
+| Desktop | Điện thoại |
+|---|---|
+| ![M9 Desktop](../../mockups/001-gym-a4-mockup-09-xu-huong.png) | ![M9 Điện thoại](../../mockups/001-gym-a4-mockup-09-xu-huong-mobile.png) |
+
+[🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-09-xu-huong.html)
+
+### M10. Chi tiết một cách tập (mới, AC-17)
+Bản đã code thay dòng "Đếm bằng camera: chưa hỗ trợ" bằng dòng "Chương trình hợp".
+
+| Tối (desktop) | Điện thoại |
+|---|---|
+| ![M10 Tối (desktop)](../../mockups/001-gym-a4-mockup-10-chi-tiet-xu-huong-toi.png) | ![M10 Điện thoại](../../mockups/001-gym-a4-mockup-10-chi-tiet-xu-huong-mobile.png) |
+
+[🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-10-chi-tiet-xu-huong.html)
+
+### M11. Tập cho ai (mới, AC-18)
+| Desktop | Điện thoại |
+|---|---|
+| ![M11 Desktop](../../mockups/001-gym-a4-mockup-11-doi-tuong.png) | ![M11 Điện thoại](../../mockups/001-gym-a4-mockup-11-doi-tuong-mobile.png) |
+
+[🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-11-doi-tuong.html)
+
+### M12. Blog (mới, AC-19)
+| Desktop | Không có kết quả | Điện thoại |
+|---|---|---|
+| ![M12 Desktop](../../mockups/001-gym-a4-mockup-12-blog.png) | ![M12 Không có kết quả](../../mockups/001-gym-a4-mockup-12-blog-rong.png) | ![M12 Điện thoại](../../mockups/001-gym-a4-mockup-12-blog-mobile.png) |
+
+[🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-12-blog.html)
+
+### M13. Bài viết (mới, AC-19)
+| Desktop | Điện thoại |
+|---|---|
+| ![M13 Desktop](../../mockups/001-gym-a4-mockup-13-bai-viet.png) | ![M13 Điện thoại](../../mockups/001-gym-a4-mockup-13-bai-viet-mobile.png) |
+
+[🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-13-bai-viet.html)
+
+### M14. Dinh dưỡng (mới, AC-19)
+Khi thực đơn chưa được duyệt, trang không hiện thực đơn mà báo "đang chờ duyệt".
+
+| Desktop | Điện thoại |
+|---|---|
+| ![M14 Desktop](../../mockups/001-gym-a4-mockup-14-dinh-duong.png) | ![M14 Điện thoại](../../mockups/001-gym-a4-mockup-14-dinh-duong-mobile.png) |
+
+[🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-14-dinh-duong.html)
+
+### M15. Chi tiết thực đơn (mới, AC-19)
+| Tối (desktop) | Điện thoại |
+|---|---|
+| ![M15 Tối (desktop)](../../mockups/001-gym-a4-mockup-15-chi-tiet-thuc-don-toi.png) | ![M15 Điện thoại](../../mockups/001-gym-a4-mockup-15-chi-tiet-thuc-don-mobile.png) |
+
+[🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-15-chi-tiet-thuc-don.html)
+
+### M16. Thêm (mới)
+Lối vào mọi mục trên điện thoại, thay cho nút "Thêm" mở trang Giới thiệu.
+
+| Điện thoại |
+|---|
+| ![M16 Điện thoại](../../mockups/001-gym-a4-mockup-16-menu-them-mobile.png) |
+
+[🔍 Xem mockup chi tiết (HTML)](../../mockups/001-gym-a4-mockup-16-menu-them.html)
 
 ### M4. Cửa hàng affiliate (mới)
 Bản đã code khác mockup một điểm: không hiện giá, vì Amazon cấm hiện giá tĩnh và giá trên sàn đổi liên tục. Ảnh bản đã code: [app-cua-hang.png](../../screenshots/app-cua-hang.png)

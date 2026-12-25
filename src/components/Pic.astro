@@ -1,0 +1,23 @@
+---
+/**
+ * Hình đại diện cho xu hướng, đối tượng, bài viết và danh sách bài tập.
+ * `fig`: id bài tập, hoặc "pose:tên" = tư thế ở public/illustrations/poses/{tên}-{sex}.webp.
+ * `sex`: luôn dùng hình nam hoặc nữ (trang mang thai); không ghi thì theo lựa chọn của người dùng.
+ */
+import Figure from './Figure.astro';
+import { allExercises, mainView } from '../lib/exercises';
+import { path3d } from '../lib/illustration';
+import { asset } from '../lib/url';
+interface Props { fig: string; sex?: 'm' | 'f'; label?: string }
+const { fig, sex, label = '' } = Astro.props;
+/** Bài đi bộ và đạp xe chưa có hình 3D riêng: dùng tư thế tương ứng. */
+const POSE_FOR: Record<string, string> = { 'brisk-walk': 'walk', cycling: 'cycling' };
+const ex = fig.startsWith('pose:') ? undefined : (await allExercises()).find((e) => e.id === fig);
+const pose = fig.startsWith('pose:') ? fig.slice(5) : ex && !path3d(fig, ex.data.illustration) ? POSE_FOR[fig] : undefined;
+if (!pose && !ex) throw new Error(`Không có hình "${fig}"`);
+---
+<div class:list={['pic', sex && `only-${sex}`]}>
+  {pose ? (['m', 'f'] as const).map((s) => <span class={`sex-${s}`}><img src={asset(`illustrations/poses/${pose}-${s}.webp`)} alt={label} loading="lazy" decoding="async" /></span>)
+    : <Figure view={mainView(ex!)} primary={ex!.data.primary} secondary={ex!.data.secondary} label={label} slug={ex!.id} override={ex!.data.illustration} />}
+  <slot />
+</div>

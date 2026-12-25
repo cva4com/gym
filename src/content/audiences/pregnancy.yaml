@@ -1,0 +1,44 @@
+# Nội dung nhạy cảm: chỉ hiện trên web sau khi có người chuyên môn duyệt và đổi reviewed thành true.
+sensitive: true
+reviewed: false
+figure: pose:yoga
+sex: f
+order: 4
+sources:
+  - { title: "WHO guidelines on physical activity and sedentary behaviour (2020)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/" }
+  - { title: "MotherToBaby: Exercise in pregnancy", url: "https://mothertobaby.org/fact-sheets/exercise-pregnancy/" }
+  - { title: "UCSF Health: Exercise during pregnancy", url: "https://www.ucsfhealth.org/education/exercise-during-pregnancy" }
+stages:
+  - [{ ex: brisk-walk, sets: "10 min" }, { ex: squat, sets: "2 × 8" }, { ex: calf-raise, sets: "2 × 12" }]
+  - [{ ex: wall-push-up, sets: "2 × 8" }, { ex: squat, sets: "2 × 8" }, { ex: brisk-walk, sets: "15 min" }]
+  - [{ ex: brisk-walk, sets: "5 min" }, { ex: wall-push-up, sets: "2 × 6" }, { ex: calf-raise, sets: "2 × 10" }]
+  - [{ ex: brisk-walk, sets: "10 min" }, { ex: glute-bridge, sets: "2 × 8" }, { ex: wall-push-up, sets: "2 × 8" }]
+i18n:
+  en:
+    title: Exercise in pregnancy and after birth
+    short: Pregnancy and after birth
+    lead: "Moderate activity is good for most healthy pregnancies. Talk to your doctor or midwife before you start, because some conditions mean you should rest."
+    facts: ["At least 150 minutes a week, in small pieces", "Moderate: you can talk but not sing"]
+    stop: "Stop and call your doctor right away if you have bleeding, leaking fluid, regular painful contractions, dizziness, headache, chest pain, marked breathlessness, muscle weakness, or the baby moves less."
+    stagesTitle: Which stage are you in?
+    stages:
+      - { name: First trimester, text: "Keep a familiar routine if you were already active. If you are new, begin with 10 minutes of walking. Rest on days when you feel tired or sick." }
+      - { name: Second trimester, text: "Your balance changes as the belly grows. Stand wider, hold a chair, and avoid lying flat on your back." }
+      - { name: Third trimester, text: "Choose gentle movement and split it into several 5–10 minute pieces a day." }
+      - { name: After birth, text: "Start again when your doctor agrees; recovery after a caesarean usually takes longer. Build up slowly and leave running and jumping for later." }
+    do: ["Drink plenty of water and train somewhere cool", "Wear a supportive sports bra", "Have someone nearby or hold a sturdy chair"]
+    avoid: ["Contact sports and anything with a high risk of falling", "Lying flat on your back in the second and third trimesters", "Hot yoga, scuba diving, or training to exhaustion"]
+  vi:
+    title: Tập khi mang thai và sau sinh
+    short: Mang thai và sau sinh
+    lead: "Vận động vừa sức tốt cho phần lớn thai kỳ khỏe mạnh. Hãy hỏi bác sĩ khám thai trước khi bắt đầu, vì có những trường hợp cần nghỉ tập."
+    facts: ["Ít nhất 150 phút mỗi tuần, chia nhỏ", "Mức vừa: nói chuyện được nhưng không hát được"]
+    stop: "Dừng tập và gọi bác sĩ ngay nếu ra máu, rỉ ối, co thắt đau đều đặn, chóng mặt, đau đầu, đau ngực, khó thở nhiều, yếu cơ, hoặc thấy em bé cử động ít hơn."
+    stagesTitle: Bạn đang ở giai đoạn nào?
+    stages:
+      - { name: 3 tháng đầu, text: "Giữ nhịp quen thuộc nếu bạn đã tập từ trước. Mới bắt đầu thì đi bộ 10 phút. Hôm nào mệt hoặc buồn nôn thì nghỉ." }
+      - { name: 3 tháng giữa, text: "Bụng lớn dần làm thăng bằng thay đổi. Đứng rộng chân hơn, vịn ghế và tránh nằm ngửa." }
+      - { name: 3 tháng cuối, text: "Chọn động tác nhẹ, chia thành nhiều lượt 5–10 phút trong ngày." }
+      - { name: Sau sinh, text: "Tập lại khi bác sĩ đồng ý; sinh mổ thường cần nghỉ lâu hơn. Tăng dần từng chút, chạy nhảy để sau." }
+    do: ["Uống đủ nước, tập nơi mát", "Mặc áo ngực thể thao nâng đỡ tốt", "Có người ở gần hoặc vịn ghế chắc"]
+    avoid: ["Môn va chạm hoặc dễ ngã", "Nằm ngửa trong 3 tháng giữa và 3 tháng cuối", "Yoga nóng, lặn biển, tập tới kiệt sức"]

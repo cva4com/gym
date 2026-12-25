@@ -1,0 +1,25 @@
+kind: modern
+figure: pose:cycling
+intensity: moderate
+minutes: 20–60
+equipment: [bike]
+places: [outdoor, home, gym]
+exercises: [cycling, hip-flexor-stretch, glute-bridge]
+order: 12
+i18n:
+  en:
+    title: Cycling
+    summary: Easy on the knees, and it can be your commute.
+    lead: "Cycling trains legs and heart with little impact on the joints. Ride to work, around the lake, or on an indoor bike when it rains."
+    why: "It is the easiest exercise to hide inside daily life: a 20-minute ride each way already adds up to more than 150 minutes over a working week."
+    sessions: ["Ride 15 minutes on flat, quiet roads at an easy pace.", "Ride 20 minutes, with 5 faster 30-second efforts.", "Try the route to work on a weekend morning."]
+    fits: ["Running hurts your knees", "Your workplace is within a few kilometres", "You like being outdoors"]
+    cautions: ["Your knees hurt while riding: check the saddle height first", "You must ride in heavy traffic: wear a helmet and use lights, or train indoors"]
+  vi:
+    title: Đạp xe
+    summary: Nhẹ cho khớp gối, kết hợp đi làm được.
+    lead: "Đạp xe tập chân và tim mà ít va chạm lên khớp. Bạn có thể đạp đi làm, đạp quanh hồ, hoặc dùng xe đạp tập trong nhà khi trời mưa."
+    why: "Đây là cách dễ nhất để đưa việc tập vào sinh hoạt: đạp 20 phút mỗi lượt đi và về là đã hơn 150 phút trong một tuần làm việc."
+    sessions: ["Đạp 15 phút trên đường bằng, vắng, nhịp thoải mái.", "Đạp 20 phút, có 5 lần tăng tốc 30 giây.", "Thử đạp tuyến đường đi làm vào sáng cuối tuần."]
+    fits: ["Chạy bộ làm đau gối", "Chỗ làm cách nhà vài cây số", "Thích ở ngoài trời"]
+    cautions: ["Đau gối khi đạp: kiểm tra độ cao yên trước", "Phải đi đường đông xe: đội mũ bảo hiểm, bật đèn, hoặc đạp trong nhà"]

@@ -1,0 +1,55 @@
+---
+// Hướng dẫn riêng cho từng đối tượng (T11, AC-18, mockup M11).
+import { getEntry } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import MoveCard from '../../../components/MoveCard.astro';
+import Pic from '../../../components/Pic.astro';
+import Sources from '../../../components/Sources.astro';
+import WhoStrip from '../../../components/WhoStrip.astro';
+import { t, ENABLED_LOCALES } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { isDraft } from '../../../lib/review';
+import { programText } from '../../../lib/programView';
+import { setsText } from '../../../lib/session';
+import { allAudiences, audienceText, type Audience } from '../../../lib/trends';
+export async function getStaticPaths() {
+  const list = await allAudiences();
+  return ENABLED_LOCALES.flatMap((l) => list.map((audience) => ({ params: { lang: l.code, slug: audience.id }, props: { audience } })));
+}
+const { lang } = Astro.params as { lang: string };
+const { audience } = Astro.props as { audience: Audience };
+const d = audience.data, tx = audienceText(audience, lang);
+const sets = (s: string) => setsText((k) => t(lang, k as any), s);
+const program = d.program ? await getEntry('programs', d.program) : undefined;
+---
+<Base lang={lang} section="trends" title={tx.title} description={tx.lead} noindex={isDraft(d)}>
+  <div class="wrap" style="padding-top:18px">
+    <div class="crumb"><a href={href(lang, 'trends')}>{t(lang, 'nav.trends')}</a> / {t(lang, 'wh.crumb')}</div>
+    {isDraft(d) && <p class="note"><b>{t(lang, 'rv.draft')}</b></p>}
+    <section class="hero2">
+      <div><h1>{tx.title}</h1><p class="lead">{tx.lead}</p><div class="chips">{tx.facts.map((f) => <span class="tag fact">{f}</span>)}</div></div>
+      <Pic fig={d.figure} sex={d.sex} label={tx.short} />
+    </section>
+    <p class="warn" style="margin:18px 0 26px"><b>{t(lang, 'wh.stop')}</b> {tx.stop}</p>
+    <div class="sechead"><h2>{tx.stagesTitle}</h2>
+      <div class="chips scr" id="stages" role="group" aria-label={tx.stagesTitle}>{tx.stages.map((s, i) => <button class="pill" type="button" data-f={i} aria-pressed={i === 0 ? 'true' : 'false'}>{s.name}</button>)}</div>
+    </div>
+    {tx.stages.map((s, i) => (
+      <section data-stage={i} hidden={i > 0} aria-label={s.name}><p class="stext">{s.text}</p>
+        <div class="grid cols3 rows1">{d.stages[i].map((m) => <MoveCard ex={m.ex} lang={lang} note={sets(m.sets)} sex={d.sex} row />)}</div>
+      </section>
+    ))}
+    {program && <p style="margin:16px 0 0">{t(lang, 'wh.program')} <a class="u" href={href(lang, `programs/${program.id}`)}>{programText(program, lang).title} →</a></p>}
+    <div class="grid cols2 rows1" style="margin:28px 0">
+      <div class="card box" style="margin:0"><h3>{t(lang, 'wh.do')}</h3><ul class="ck">{tx.do.map((x) => <li>{x}</li>)}</ul></div>
+      <div class="card box" style="margin:0"><h3>{t(lang, 'wh.avoid')}</h3><ul class="no">{tx.avoid.map((x) => <li>{x}</li>)}</ul></div>
+    </div>
+    <section class="sec" style="padding-top:4px"><h2 style="margin-bottom:14px">{t(lang, 'wh.other')}</h2><WhoStrip lang={lang} current={audience.id} /></section>
+    <Sources lang={lang} reviewed={d.reviewed} sources={d.sources} />
+  </div>
+</Base>
+<script>
+  import { onPick } from '../../../lib/filter';
+  onPick(document.getElementById('stages')!, (i) => document.querySelectorAll<HTMLElement>('[data-stage]').forEach((s) => { s.hidden = s.dataset.stage !== i; }));
+</script>
+<style>.stext{max-width:68ch;font-size:16px;margin:0 0 14px}.fact{font-size:14px;padding:4px 12px}.u{text-decoration:underline;text-underline-offset:3px}</style>

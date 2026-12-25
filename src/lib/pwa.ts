@@ -15,20 +15,20 @@ if (supported) {
   tell({ type: 'visit', url: location.href });
 }
 
-const box = document.querySelector<HTMLElement>('[data-install]');
+const boxes = document.querySelectorAll<HTMLElement>('[data-install]');
+const showInstall = (on: boolean) => boxes.forEach((b) => { b.hidden = !on; });
 let installEvent: (Event & { prompt(): Promise<unknown> }) | null = null;
 window.addEventListener('beforeinstallprompt', (e) => {
   e.preventDefault();
   installEvent = e as typeof installEvent;
-  if (box) box.hidden = false;
+  showInstall(true);
 });
-box?.querySelector('button')?.addEventListener('click', async () => {
+boxes.forEach((b) => b.querySelector('button')?.addEventListener('click', async () => {
   await installEvent?.prompt();
-  installEvent = null; box.hidden = true;
-});
-window.addEventListener('appinstalled', () => { if (box) box.hidden = true; });
+  installEvent = null; showInstall(false);
+}));
+window.addEventListener('appinstalled', () => showInstall(false));
 
 // iOS không có sự kiện cài đặt, nên chỉ hiện hướng dẫn. iPadOS tự nhận là Mac có cảm ứng.
 const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-const hint = document.querySelector<HTMLElement>('[data-install-ios]');
-if (hint && ios && !matchMedia('(display-mode: standalone)').matches) hint.hidden = false;
+if (ios && !matchMedia('(display-mode: standalone)').matches) document.querySelectorAll<HTMLElement>('[data-install-ios]').forEach((h) => { h.hidden = false; });

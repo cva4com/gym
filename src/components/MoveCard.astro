@@ -1,0 +1,10 @@
+---
+// Thẻ nhỏ của một bài tập: hình, tên và một dòng ghi chú (nhóm cơ hoặc số hiệp).
+import Pic from './Pic.astro';
+import { href } from '../lib/url';
+import { allExercises, exText } from '../lib/exercises';
+const { ex: id, lang, note, sex, row = false } = Astro.props as { ex: string; lang: string; note: string; sex?: 'm' | 'f'; row?: boolean };
+const ex = (await allExercises()).find((e) => e.id === id)!;
+const { title } = exText(ex, lang);
+---
+<a class:list={['card', row && 'row-m']} href={href(lang, `exercises/${id}`)}><Pic fig={id} sex={sex} label={title} /><div class="cbody"><h3>{title}</h3><span class="meta">{note}</span></div></a>

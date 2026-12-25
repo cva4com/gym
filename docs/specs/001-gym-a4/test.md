@@ -10,6 +10,8 @@
 - `tests/planner.test.ts`: 11 test, gồm 3.600 tổ hợp lựa chọn đều đúng nơi tập, dụng cụ, thời lượng, số buổi. Kết quả 2026-12-22: 11/11 đạt (tổng 36/36).
 - `tests/programs.test.ts`: 11 test (dữ liệu 5 chương trình đúng bài, nơi tập, dụng cụ, thời lượng; tiến độ, sang tuần mới, dữ liệu hỏng; dịch số hiệp). Kết quả 2026-12-22: 11/11 đạt (tổng 47/47).
 - **Cập nhật 2026-12-24:** thêm test cho bài giãn cơ, đơn vị số hiệp, bản en/vi khớp nhau của 60 bài. Ba test tạo lịch dựa vào việc thư viện thiếu bài được chuyển sang danh sách bài thu gọn. Tổng 115/115 đạt.
+- `tests/menus.test.ts`: 15 test (thực đơn sát mức calo trong 4%, đủ đạm, món chay không có đồ động vật, danh sách đi chợ). `tests/content.test.ts`: 32 test (hình, bài tập, chương trình, sản phẩm được nhắc đều có thật; en và vi cùng bố cục). Kết quả 2026-12-24: đạt, tổng 162/162.
+- **Đã chạy bằng Chrome tự động (2026-12-24 16:00):** 12 trang mới ở 1280, 390, 360px không tràn, sáng và tối; lọc, tìm, đổi giai đoạn, đổi ngày, nhớ món đã mua, chép danh sách, video chỉ gọi YouTube sau khi bấm, múi giờ Trung Quốc hiện thẻ thay thế.
 - **Đã chạy bằng Chrome tự động (2026-12-22 23:52):** lọc, theo chương trình, tập và hoàn thành buổi, bỏ đánh dấu, tải lại vẫn giữ; tạo lịch, đổi bài, lưu, hỏi trước khi thay lịch; 360px không tràn; mở danh sách và tạo lịch khi tắt máy chủ.
 - **Test sẽ viết:**
   - Đếm rep: cho chuỗi điểm khớp ghi sẵn từ video mẫu → số lần đúng, cho cả 6 bài (AC-22)
@@ -61,7 +63,11 @@ Lần test gần nhất: chưa test
 | FE-31 | Mở "Giãn cơ tại bàn làm việc" và "Chạy bộ 20 phút không dừng" bản tiếng Việt → số hiệp hiện "giây", "phút", "mỗi bên", không còn chữ tiếng Anh; mọi bài đều có hình (AC-16, AC-32) | ⬜ Chưa test | | |
 | FE-16 | Mục Xu hướng có cả nhóm truyền thống và hiện đại (AC-17) | ⬜ Chưa test | | |
 | FE-17 | Mục Đối tượng có đủ 6 nhóm (AC-18) | ⬜ Chưa test | | |
-| FE-18 | Blog có bài, ảnh, video; video chỉ tải khi bấm; mục Dinh dưỡng có thực đơn cho 3 mục tiêu (AC-19) | ⬜ Chưa test | | |
+| FE-18 | Blog có bài, ảnh, video; video chỉ tải khi bấm; mục Dinh dưỡng có thực đơn cho 3 mục tiêu (AC-19) | ⬜ Chưa test | | Thực đơn chỉ hiện khi chạy `npm run dev` cho tới khi được duyệt |
+| FE-32 | Điện thoại: bấm "Thêm" → mở được Xu hướng, Tập cho ai, Blog, Dinh dưỡng; đổi được ngôn ngữ và giao diện tối (AC-17, AC-18, AC-19) | ⬜ Chưa test | | |
+| FE-33 | Trên web thật: không có nhóm "Mang thai và sau sinh", trang Dinh dưỡng báo thực đơn đang chờ duyệt (AC-20) | ⬜ Chưa test | | |
+| FE-34 | Bấm phát 6 video: Yoga, Thái cực quyền, Khí công, Calisthenics, "Ngồi 8 tiếng", "Hít đất sai ở đâu" → phát được và đúng nội dung (AC-19) | ⬜ Chưa test | | |
+| FE-35 | Tính calo ở Công cụ rồi mở Dinh dưỡng → hiện lần tính gần nhất (AC-19, AC-25) | ⬜ Chưa test | | |
 | FE-19 | Tìm "plank" ở bản tiếng Anh và "hít đất" ở bản tiếng Việt → có kết quả đúng ngôn ngữ; tắt mạng sau khi đã mở trang vẫn tìm được (AC-21) | ⬜ Chưa test | | |
 | FE-20 | Hẹn giờ Tabata 20s/10s × 8 vòng chạy đúng, có âm báo; BMI 70kg 175cm = 22,9; TDEE và 1RM ra số hợp lý (AC-25) | ⬜ Chưa test | | |
 | FE-21 | Nhật ký: thêm 3 buổi → xem theo tuần đúng; xuất file, xóa hết, nhập lại → dữ liệu quay về đủ (AC-26) | ⬜ Chưa test | | |

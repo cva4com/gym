@@ -1,0 +1,51 @@
+---
+// Danh sách bài viết, lọc và tìm ngay trên trang (T12, AC-19, mockup M12).
+import Base from '../../../layouts/Base.astro';
+import Pic from '../../../components/Pic.astro';
+import PostCard from '../../../components/PostCard.astro';
+import { t, langPaths, localeInfo } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { allPosts } from '../../../lib/posts';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+const [first, ...rest] = await allPosts(lang);
+const date = first.data.date.toLocaleDateString(localeInfo(lang).hreflang, { timeZone: 'UTC' });
+---
+<Base lang={lang} section="blog" title={t(lang, 'nav.blog')} description={t(lang, 'bl.lead')}>
+  <div class="wrap" style="padding-top:24px">
+    <h1>{t(lang, 'nav.blog')}</h1><p class="lead">{t(lang, 'bl.lead')}</p>
+    <input id="q" class="search" type="search" placeholder={t(lang, 'bl.searchPh')} aria-label={t(lang, 'bl.search')} />
+    <div class="chips scr" id="cats" role="group" aria-label={t(lang, 'nav.blog')}>
+      <button class="pill" type="button" data-f="" aria-pressed="true">{t(lang, 'shop.all')}</button>
+      {(['training', 'office', 'nutrition'] as const).map((c) => <button class="pill" type="button" data-f={c} aria-pressed="false">{t(lang, `bl.c.${c}`)}</button>)}
+      <button class="pill" type="button" data-f="video" aria-pressed="false">{t(lang, 'bl.video')}</button>
+    </div>
+    <a class="card feat" href={href(lang, `blog/${first.id}`)} data-k={`${first.data.category}${first.data.youtube ? ' video' : ''}`} data-search={first.search}>
+      <Pic fig={first.data.figure} />
+      <div class="cbody"><span class="tag brand">{t(lang, 'bl.latest')}</span><span class="tag">{t(lang, `bl.c.${first.data.category}`)}</span><h2>{first.body.data.title}</h2><p class="muted">{first.body.data.summary}</p><span class="meta">{t(lang, 'bl.read', { n: first.minutes })} · {date}</span></div>
+    </a>
+    <div class="grid cols3 rows1">{rest.map((p) => <PostCard post={p} lang={lang} />)}</div>
+    <div class="empty" id="empty" hidden><h2>{t(lang, 'bl.emptyTitle')}</h2><p class="muted">{t(lang, 'bl.empty')}</p><button class="btn ghost" id="clear" type="button">{t(lang, 'lib.reset')}</button></div>
+  </div>
+</Base>
+<script>
+  import { onPick, plain } from '../../../lib/filter';
+  const q = document.getElementById('q') as HTMLInputElement, empty = document.getElementById('empty')!;
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-k]')].map((el) => ({ el, k: el.dataset.k!.split(' '), text: plain(el.dataset.search!) }));
+  let cat = '';
+  const apply = () => {
+    const words = plain(q.value).split(/\s+/).filter(Boolean);
+    cards.forEach((c) => { c.el.hidden = !((!cat || c.k.includes(cat)) && words.every((w) => c.text.includes(w))); });
+    empty.hidden = cards.some((c) => !c.el.hidden);
+  };
+  const chips = onPick(document.getElementById('cats')!, (v) => { cat = v; apply(); });
+  q.addEventListener('input', apply);
+  document.getElementById('clear')!.addEventListener('click', () => { q.value = ''; chips.reset(); });
+  if (q.value) apply();
+</script>
+<style>
+  .search{width:100%;margin:0 0 14px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:12px;padding:11px 14px}
+  a.feat{display:grid;grid-template-columns:1.1fr 1fr;margin:16px 0 26px}.feat :global(.pic){height:300px}.feat .cbody{padding:26px 28px;align-self:center}.feat h2{font-size:26px}
+  .empty{text-align:center;padding:46px 20px;border:1px dashed var(--border);border-radius:16px}
+  @media (max-width:760px){a.feat{grid-template-columns:minmax(0,1fr)}.feat :global(.pic){height:190px}.feat .cbody{padding:16px}.feat h2{font-size:22px}}
+</style>

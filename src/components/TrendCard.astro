@@ -1,0 +1,13 @@
+---
+import Pic from './Pic.astro';
+import { t } from '../i18n/ui';
+import { href } from '../lib/url';
+import { trendText, type Trend } from '../lib/trends';
+const { trend, lang } = Astro.props as { trend: Trend; lang: string };
+const tx = trendText(trend, lang), d = trend.data;
+---
+<a class="card" href={href(lang, `trends/${trend.id}`)} data-kind={d.kind}>
+  <Pic fig={d.figure} />
+  <div class="cbody"><h3>{tx.title}</h3><p class="muted small">{tx.summary}</p>
+    <span class:list={['tag', d.kind === 'traditional' ? 'acc' : 'brand']}>{t(lang, `tr.${d.kind}`)}</span><span class="tag">{t(lang, `tr.i.${d.intensity}`)}</span></div>
+</a>

@@ -1,0 +1,101 @@
+# Bài viết blog (T12, AC-19). Nội dung ở blog/{id}/{ngôn ngữ}.md; dòng [[moves]] trong bài là chỗ chèn danh sách bài tập.
+# category: training | office | nutrition. reviewed: true khi có người đã duyệt nội dung.
+desk-back-pain:
+  category: office
+  figure: superman
+  date: 2026-12-24
+  youtube: xKZKsVdmYKc
+  program: desk-break
+  products: [exercise-mat, resistance-bands]
+  moves:
+    - { ex: hip-flexor-stretch, sets: "2 × 20 s each side" }
+    - { ex: cat-cow, sets: "2 × 8" }
+    - { ex: glute-bridge, sets: "2 × 12" }
+    - { ex: bird-dog, sets: "2 × 8 each side" }
+    - { ex: superman, sets: "2 × 10" }
+    - { ex: desk-push-up, sets: "2 × 10" }
+  sources:
+    - { title: "Mayo Clinic: Back pain, when to see a doctor", url: "https://mayoclinic.org/symptoms/back-pain/basics/when-to-see-doctor/sym-20050878" }
+    - { title: "WHO guidelines on physical activity and sedentary behaviour (2020)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/" }
+couch-to-5k:
+  category: training
+  figure: high-knees
+  date: 2026-12-24
+  program: run-20
+  products: [running-shoes, heart-rate-watch]
+  sources:
+    - { title: "NHS: Couch to 5K running plan", url: "https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan" }
+eat-before-after-training:
+  category: nutrition
+  figure: dumbbell-curl
+  date: 2026-12-24
+  products: [shaker-bottle]
+  sources:
+    - { title: "Mayo Clinic: Eating and exercise", url: "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045506" }
+    - { title: "ISSN position stand: protein and exercise (2017)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/" }
+first-pull-up:
+  category: training
+  figure: pull-up
+  date: 2026-12-24
+  youtube: gbPURTSxQLY
+  program: park-pull-up
+  products: [doorway-pull-up-bar, resistance-bands]
+  moves:
+    - { ex: dead-hang, sets: "3 × 20 s" }
+    - { ex: inverted-row, sets: "3 × 8" }
+    - { ex: band-row, sets: "3 × 12" }
+push-up-mistakes:
+  category: training
+  figure: push-up
+  date: 2026-12-24
+  youtube: k2YnU7UFAaE
+  program: bodyweight-30
+  products: [exercise-mat]
+  moves:
+    - { ex: wall-push-up, sets: "3 × 12" }
+    - { ex: desk-push-up, sets: "3 × 10" }
+    - { ex: push-up, sets: "3 × 8" }
+meeting-break:
+  category: office
+  figure: wall-sit
+  date: 2026-12-24
+  program: desk-stretch
+  products: [under-desk-bike]
+  moves:
+    - { ex: neck-stretch, sets: "1 × 20 s each side" }
+    - { ex: wrist-forearm-stretch, sets: "1 × 20 s each side" }
+    - { ex: desk-push-up, sets: "1 × 10" }
+    - { ex: squat, sets: "1 × 12" }
+    - { ex: wall-sit, sets: "1 × 30 s" }
+  sources:
+    - { title: "WHO guidelines on physical activity and sedentary behaviour (2020)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/" }
+protein-per-day:
+  category: nutrition
+  figure: plank
+  date: 2026-12-24
+  products: [whey-protein, shaker-bottle]
+  sources:
+    - { title: "ISSN position stand: protein and exercise (2017)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/" }
+sore-muscles:
+  category: training
+  figure: reverse-lunge
+  date: 2026-12-24
+  program: evening-stretch
+  products: [foam-roller]
+  sources:
+    - { title: "Cleveland Clinic: Delayed onset muscle soreness", url: "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness" }
+    - { title: "CDC: Signs and symptoms of rhabdomyolysis", url: "https://www.cdc.gov/niosh/topics/rhabdo/symptoms.html" }
+bike-saddle-height:
+  category: training
+  figure: cycling
+  date: 2026-12-24
+  products: [exercise-bike]
+  sources:
+    - { title: "Cycling Weekly: Saddle height, why you need to get it right", url: "https://www.cyclingweekly.com/fitness/bike-fit/saddle-height-why-you-need-to-get-it-right-25379" }
+water-when-training:
+  category: nutrition
+  figure: brisk-walk
+  date: 2026-12-24
+  products: [shaker-bottle]
+  sources:
+    - { title: "Mayo Clinic: Eating and exercise", url: "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045506" }

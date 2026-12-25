@@ -1,0 +1,36 @@
+figure: jumping-jack
+program: bodyweight-30
+order: 5
+sources:
+  - { title: "WHO guidelines on physical activity and sedentary behaviour (2020)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/" }
+stages:
+  - [{ ex: jumping-jack, sets: "3 × 30 s" }, { ex: squat, sets: "3 × 12" }, { ex: high-knees, sets: "3 × 20 s" }]
+  - [{ ex: push-up, sets: "3 × 8" }, { ex: plank, sets: "3 × 20 s" }, { ex: reverse-lunge, sets: "3 × 10 each leg" }]
+  - [{ ex: pull-up, sets: "3 × 3" }, { ex: jump-squat, sets: "3 × 8" }, { ex: mountain-climber, sets: "3 × 20 s" }]
+i18n:
+  en:
+    title: Training for teenagers
+    short: Teenagers
+    lead: "Your body is still growing, so variety and good form matter more than heavy weights. Sport, cycling to school and dancing all count."
+    facts: ["Average 60 minutes of activity a day", "Muscle and bone work 3 days a week"]
+    stop: "Stop and tell an adult if you have chest pain, faint, or a joint swells or hurts after a fall."
+    stagesTitle: What do you want to work on?
+    stages:
+      - { name: Get moving, text: "Short bursts between homework sessions. Music helps." }
+      - { name: Get stronger, text: "Learn bodyweight basics first. Good form earns you harder versions." }
+      - { name: Play better, text: "Jumping, pulling and quick feet help in football, basketball and badminton." }
+    do: ["Sleep 8–10 hours", "Eat enough, including breakfast", "Learn lifts with a coach before adding weight"]
+    avoid: ["Testing your maximum lift alone", "Skipping meals to lose weight", "Using supplements without asking a doctor"]
+  vi:
+    title: Tập cho thanh thiếu niên
+    short: Thanh thiếu niên
+    lead: "Cơ thể còn đang lớn nên tập đa dạng và đúng tư thế quan trọng hơn tạ nặng. Chơi thể thao, đạp xe đi học hay nhảy đều được tính."
+    facts: ["Trung bình 60 phút vận động mỗi ngày", "Tập cho cơ và xương 3 ngày mỗi tuần"]
+    stop: "Dừng tập và báo người lớn nếu đau ngực, ngất, hoặc khớp sưng đau sau khi ngã."
+    stagesTitle: Bạn muốn cải thiện điều gì?
+    stages:
+      - { name: Vận động nhiều hơn, text: "Tập ngắn giữa các giờ học. Bật nhạc lên cho vui." }
+      - { name: Khỏe hơn, text: "Học động tác tay không trước. Đúng tư thế rồi mới lên bản khó." }
+      - { name: Chơi thể thao tốt hơn, text: "Bật nhảy, kéo xà và chân nhanh giúp ích cho bóng đá, bóng rổ, cầu lông." }
+    do: ["Ngủ 8–10 tiếng", "Ăn đủ, có bữa sáng", "Học nâng tạ với huấn luyện viên trước khi tăng tạ"]
+    avoid: ["Thử mức tạ tối đa một mình", "Bỏ bữa để giảm cân", "Tự dùng thực phẩm bổ sung khi chưa hỏi bác sĩ"]

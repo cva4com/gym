@@ -1,0 +1,37 @@
+---
+// Trang "Thêm": lối vào mọi mục trên điện thoại, nơi thanh menu trên cùng bị ẩn (T11, T12, mockup M16).
+import Base from '../../../layouts/Base.astro';
+import { t, langPaths, ENABLED_LOCALES, type UIKey } from '../../../i18n/ui';
+import { href, swapLang } from '../../../lib/url';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+type Row = [icon: string, key: UIKey, url: string, sub?: UIKey];
+const groups: { key: UIKey; rows: Row[] }[] = [
+  { key: 'mo.explore', rows: [
+    ['▦', 'pg.title', href(lang, 'programs'), 'mo.programs'], ['◐', 'nav.trends', href(lang, 'trends'), 'mo.trends'], ['♟', 'wh.crumb', `${href(lang, 'trends')}#who`, 'mo.who'],
+    ['✎', 'nav.blog', href(lang, 'blog'), 'mo.blog'], ['◒', 'nav.nutrition', href(lang, 'nutrition'), 'mo.nutrition'],
+  ] },
+  { key: 'mo.useful', rows: [['◷', 'nav.tools', href(lang, 'tools'), 'mo.tools'], ['◎', 'nav.muscles', href(lang, 'exercises/muscles')], ['▣', 'nav.shop', href(lang, 'shop')]] },
+];
+const info: Row[] = [['i', 'footer.about', href(lang, 'legal/about')], ['⚿', 'footer.privacy', href(lang, 'legal/privacy')], ['✚', 'footer.disclaimerLink', href(lang, 'legal/disclaimer')], ['%', 'footer.affiliate', href(lang, 'legal/affiliate')]];
+---
+<Base lang={lang} section="more" title={t(lang, 'nav.more')} noindex>
+  <div class="wrap" style="padding-top:24px"><div class="narrow">
+    <h1>{t(lang, 'nav.more')}</h1>
+    {groups.map((g) => <><h2 class="gh">{t(lang, g.key)}</h2><div class="card list">{g.rows.map(([icon, key, url, sub]) => <a class="row" href={url}><span class="ic" aria-hidden="true">{icon}</span><span><b>{t(lang, key)}</b>{sub && <span class="meta">{t(lang, sub)}</span>}</span><span class="end" aria-hidden="true">›</span></a>)}</div></>)}
+    <h2 class="gh">{t(lang, 'mo.settings')}</h2>
+    <div class="card list">
+      <label class="row"><span class="ic" aria-hidden="true">🌐</span><b>{t(lang, 'ui.language')}</b><select class="pill end" data-lang-picker>{ENABLED_LOCALES.map((l) => <option value={l.code} data-href={swapLang(Astro.url.pathname, l.code)} selected={l.code === lang}>{l.name}</option>)}</select></label>
+      <div class="row"><span class="ic" aria-hidden="true">☾</span><b id="dark">{t(lang, 'mo.dark')}</b><button class="pill end" type="button" data-theme-toggle aria-describedby="dark">{t(lang, 'mo.toggle')}</button></div>
+      <div class="row" data-install hidden><span class="ic" aria-hidden="true">⤓</span><span><b>{t(lang, 'pwa.install')}</b><span class="meta">{t(lang, 'mo.installSub')}</span></span><button class="pill end" type="button">{t(lang, 'pwa.install')}</button></div>
+      <div class="row" data-install-ios hidden><span class="ic" aria-hidden="true">⤓</span><span class="meta">{t(lang, 'pwa.ios')}</span></div>
+    </div>
+    <h2 class="gh">{t(lang, 'mo.info')}</h2>
+    <div class="card list">{info.map(([icon, key, url]) => <a class="row" href={url}><span class="ic" aria-hidden="true">{icon}</span><b>{t(lang, key)}</b><span class="end" aria-hidden="true">›</span></a>)}</div>
+  </div></div>
+</Base>
+<style>
+  .narrow{max-width:640px;margin:0 auto}.gh{font-size:13px;color:var(--muted);font-weight:600;margin:22px 0 8px;letter-spacing:0}
+  .row{display:flex;align-items:center;gap:14px;padding:13px 16px;border-bottom:1px solid var(--border);min-height:54px}.list>.row:last-child{border:0}.row b{display:block;font-weight:600}.row .meta{display:block}
+  .ic{width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;flex:none;font-size:17px}.end{margin-inline-start:auto;color:var(--muted);font-size:14px;white-space:nowrap}.pill.end{color:var(--text)}
+</style>

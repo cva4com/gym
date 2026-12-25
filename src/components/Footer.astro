@@ -10,8 +10,11 @@ const { lang } = Astro.props as { lang: string };
       <p>{t(lang, 'footer.disclaimer')}</p>
     </div>
     <div>
-      <nav aria-label="Footer">
+      <nav aria-label="Footer" style="max-width:520px">
         <a href={href(lang, 'programs')}>{t(lang, 'nav.programs')}</a>
+        <a href={href(lang, 'trends')}>{t(lang, 'nav.trends')}</a>
+        <a href={href(lang, 'blog')}>{t(lang, 'nav.blog')}</a>
+        <a href={href(lang, 'nutrition')}>{t(lang, 'nav.nutrition')}</a>
         <a href={href(lang, 'tools')}>{t(lang, 'nav.tools')}</a>
         <a href={href(lang, 'shop')}>{t(lang, 'nav.shop')}</a>
         <a href={href(lang, 'legal/about')}>{t(lang, 'footer.about')}</a>

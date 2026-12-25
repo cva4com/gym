@@ -1,0 +1,29 @@
+kind: traditional
+figure: pose:yoga
+intensity: light-moderate
+minutes: 15–45
+equipment: [none]
+places: [home, outdoor, gym]
+exercises: [cat-cow, childs-pose, hip-flexor-stretch]
+program: evening-stretch
+youtube: v7AYKMP6rOE
+order: 1
+i18n:
+  en:
+    title: Yoga
+    summary: Hold poses, breathe slowly, build flexibility and balance.
+    lead: "Yoga comes from India and links poses with slow breathing. It works on flexibility, balance and body control at the same time, and every pose has an easier version."
+    why: "You need very little space, and you can go gently on tired days or hold longer when you want a challenge. Many people keep it up because they feel calmer after a session, not only looser."
+    videoTitle: "Yoga for complete beginners, 20 minutes (Yoga With Adriene, in English)"
+    sessions: ["Cat-cow, child's pose and five slow breaths in each.", "Add a low lunge on both sides. Keep the front knee above the ankle.", "Link the poses together: one breath in to open, one breath out to fold."]
+    fits: ["You sit a lot and feel stiff", "You want something quiet you can do at home", "You want better balance"]
+    cautions: ["You mainly want bigger muscles", "You have a recent joint or back injury: ask a professional which poses to skip"]
+  vi:
+    title: Yoga
+    summary: Giữ tư thế, thở chậm, tăng dẻo dai và thăng bằng.
+    lead: "Yoga bắt nguồn từ Ấn Độ, kết hợp tư thế với nhịp thở chậm. Bạn luyện cùng lúc độ dẻo, thăng bằng và khả năng kiểm soát cơ thể, và tư thế nào cũng có bản dễ hơn."
+    why: "Yoga cần rất ít chỗ. Hôm mệt thì tập nhẹ, hôm khỏe thì giữ lâu hơn. Nhiều người theo được lâu vì tập xong thấy đầu óc nhẹ nhõm, không chỉ vì người dẻo ra."
+    videoTitle: "Yoga cho người mới bắt đầu, 20 phút (Yoga With Adriene, tiếng Anh)"
+    sessions: ["Tập mèo bò và tư thế em bé, mỗi tư thế thở chậm 5 nhịp.", "Thêm tư thế quỳ một chân, đổi hai bên. Gối trước thẳng trên cổ chân.", "Nối các tư thế lại: hít vào để mở người, thở ra để gập."]
+    fits: ["Ngồi nhiều, hay thấy cứng người", "Muốn tập yên tĩnh ở nhà", "Cần cải thiện thăng bằng"]
+    cautions: ["Mục tiêu chính là tăng cơ nhanh", "Mới chấn thương khớp hoặc lưng: hỏi người có chuyên môn nên bỏ tư thế nào"]

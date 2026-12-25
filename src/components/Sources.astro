@@ -1,0 +1,6 @@
+---
+// Trạng thái duyệt và nguồn tham khảo của trang nội dung (AC-20).
+import { t } from '../i18n/ui';
+const { lang, reviewed, sources } = Astro.props as { lang: string; reviewed: boolean; sources: { title: string; url: string }[] };
+---
+<div class="note sources">{t(lang, reviewed ? 'rv.ok' : 'rv.ai')}.{sources.length > 0 && <> {t(lang, 'rv.sources')}: {sources.map((s, i) => <>{i > 0 && '; '}<a href={s.url} target="_blank" rel="noopener">{s.title}</a></>)}.</>}</div>

@@ -1,0 +1,28 @@
+kind: modern
+figure: high-knees
+intensity: moderate-high
+minutes: 20–60
+equipment: [running]
+places: [outdoor, gym]
+exercises: [run-walk, brisk-walk, standing-calf-stretch]
+program: run-20
+order: 11
+sources:
+  - { title: "NHS: Couch to 5K running plan", url: "https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan" }
+i18n:
+  en:
+    title: Running
+    summary: Great cardio with just a pair of shoes.
+    lead: "Running trains your heart and lungs quickly and needs only shoes that fit. The trick is to start slower than you think and mix in walking."
+    why: "Progress is easy to feel: a route that left you breathless becomes comfortable in weeks. Rest days matter as much as runs, because that is when your body adapts."
+    sessions: ["Warm up 5 minutes, then run 1 minute and walk 90 seconds, 8 times.", "Rest a day, then repeat the first session.", "Rest a day, then repeat it at a pace where you can still talk."]
+    fits: ["You like being outdoors", "You want better stamina", "You enjoy clear goals such as 5 km"]
+    cautions: ["You have knee, shin or heel pain: go back to walking and get it checked", "You have not exercised for years: walk for 2–3 weeks first"]
+  vi:
+    title: Chạy bộ
+    summary: Tốt cho tim mạch, chỉ cần một đôi giày.
+    lead: "Chạy bộ giúp tim và phổi khỏe lên nhanh, chỉ cần đôi giày vừa chân. Bí quyết là chạy chậm hơn bạn nghĩ và xen kẽ đi bộ."
+    why: "Bạn thấy tiến bộ rất rõ: quãng đường từng làm bạn hụt hơi sẽ dễ dần sau vài tuần. Ngày nghỉ quan trọng không kém ngày chạy, vì đó là lúc cơ thể thích nghi."
+    sessions: ["Khởi động 5 phút, rồi chạy 1 phút, đi bộ 90 giây, 8 lần.", "Nghỉ một ngày, rồi lặp lại buổi 1.", "Nghỉ một ngày, tập lại ở nhịp vẫn nói chuyện được."]
+    fits: ["Thích ở ngoài trời", "Muốn tăng sức bền", "Thích mục tiêu rõ như 5 km"]
+    cautions: ["Đau gối, ống chân hoặc gót: quay lại đi bộ và đi khám", "Nhiều năm chưa tập: đi bộ 2–3 tuần trước"]

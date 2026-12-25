@@ -7,7 +7,7 @@ const CFG = self.__CONFIG__;
 const PREFIX = 'gym-a4-';
 const APP = `${PREFIX}app-${CFG.version}`;
 const HEAVY = `${PREFIX}heavy-${CFG.heavyVersion}`;
-const CORE = ['', 'exercises/', 'programs/', 'programs/builder/', 'tools/', 'counter/', 'log/', 'offline/'];
+const CORE = ['', 'exercises/', 'programs/', 'programs/builder/', 'tools/', 'counter/', 'log/', 'trends/', 'blog/', 'nutrition/', 'more/', 'offline/'];
 const TIMEOUT = 4000;
 const MAX_REFRESH = 80;
 

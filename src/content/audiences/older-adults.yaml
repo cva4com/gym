@@ -1,0 +1,37 @@
+figure: pose:qigong
+program: gentle-start
+order: 3
+sources:
+  - { title: "WHO guidelines on physical activity and sedentary behaviour (2020)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/" }
+  - { title: "Cochrane review: Exercise for preventing falls in older people (2019)", url: "https://pubmed.ncbi.nlm.nih.gov/30703272/" }
+stages:
+  - [{ ex: seated-knee-extension, sets: "2 × 8 each leg" }, { ex: march-in-place, sets: "2 × 30 s" }, { ex: wall-push-up, sets: "2 × 8" }]
+  - [{ ex: calf-raise, sets: "2 × 10" }, { ex: squat, sets: "2 × 8" }, { ex: brisk-walk, sets: "10 min" }]
+  - [{ ex: step-up, sets: "2 × 8 each leg" }, { ex: glute-bridge, sets: "2 × 10" }, { ex: brisk-walk, sets: "20 min" }]
+i18n:
+  en:
+    title: Training for older adults
+    short: Older adults
+    lead: "Strong legs and good balance keep you independent. Balance and strength exercises reduce falls, and it is never too late to begin."
+    facts: ["Balance and strength on 3 or more days a week", "Walk most days if you can"]
+    stop: "Stop and call for help if you have chest pain, dizziness, sudden weakness or trouble speaking."
+    stagesTitle: How steady do you feel today?
+    stages:
+      - { name: I need support, text: "Use a sturdy chair against the wall. Have someone nearby the first few times." }
+      - { name: Fairly steady, text: "Stand behind a chair and keep one hand on it. Squat only as low as feels comfortable." }
+      - { name: Steady and active, text: "Use a low step next to a rail, and walk a little farther each week." }
+    do: ["Wear shoes that do not slip", "Keep a chair or wall within reach", "Ask your doctor first if you take blood pressure or heart medicine"]
+    avoid: ["Training on wet or cluttered floors", "Holding your breath when you push", "Standing up quickly from the floor"]
+  vi:
+    title: Tập cho người cao tuổi
+    short: Người cao tuổi
+    lead: "Chân khỏe và thăng bằng tốt giúp bạn tự lo cho mình lâu dài. Bài tập thăng bằng và sức mạnh giúp giảm té ngã, và bắt đầu lúc nào cũng không muộn."
+    facts: ["Tập thăng bằng và sức mạnh từ 3 ngày mỗi tuần", "Đi bộ gần như mỗi ngày nếu được"]
+    stop: "Dừng tập và gọi người giúp nếu đau ngực, chóng mặt, đột ngột yếu tay chân hoặc khó nói."
+    stagesTitle: Hôm nay bạn đứng vững đến đâu?
+    stages:
+      - { name: Cần chỗ vịn, text: "Dùng ghế chắc, kê sát tường. Vài buổi đầu nên có người ở gần." }
+      - { name: Khá vững, text: "Đứng sau ghế, một tay vịn. Squat chỉ xuống tới mức thấy thoải mái." }
+      - { name: Vững và năng động, text: "Tập với bậc thấp cạnh tay vịn, mỗi tuần đi bộ xa hơn một chút." }
+    do: ["Mang giày không trơn", "Luôn có ghế hoặc tường trong tầm tay", "Hỏi bác sĩ trước nếu đang uống thuốc huyết áp, tim mạch"]
+    avoid: ["Tập trên sàn ướt hoặc nhiều đồ đạc", "Nín thở khi gắng sức", "Đứng bật dậy từ sàn"]

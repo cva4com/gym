@@ -1,0 +1,32 @@
+kind: traditional
+figure: pose:tai-chi
+intensity: light
+minutes: 10–30
+equipment: [none]
+places: [outdoor, home]
+exercises: [squat, calf-raise, glute-bridge]
+program: gentle-start
+youtube: mnL2AzRcL3Q
+order: 2
+sources:
+  - { title: "UNESCO: Taijiquan, Intangible Cultural Heritage (2020)", url: "https://ich.unesco.org/en/RL/taijiquan-00424" }
+  - { title: "Cochrane review: Exercise for preventing falls in older people (2019)", url: "https://pubmed.ncbi.nlm.nih.gov/30703272/" }
+i18n:
+  en:
+    title: Tai chi
+    summary: Slow, flowing movement that trains balance.
+    lead: "Tai chi is a slow, continuous form that grew out of Chinese martial arts. Your weight keeps shifting from one leg to the other, so it trains balance without any jumping or running."
+    why: "The slow pace gives you time to feel each position, correct it and breathe evenly. Older adults often choose it because it can be done daily in a park or living room. A large 2019 review found that tai chi may help prevent falls."
+    videoTitle: "Tai chi for beginners (in English)"
+    sessions: ["Stand tall with soft knees, breathe into the belly, shift weight left and right.", "Add slow steps forward, heel touching down first.", "Join arms and steps in the opening movement."]
+    fits: ["You want gentle movement every day", "Your knees dislike running and jumping", "You want better balance"]
+    cautions: ["You want to build muscle or lose weight quickly", "You feel dizzy or faint when standing for long"]
+  vi:
+    title: Thái cực quyền
+    summary: Chuyển động chậm, liền mạch, luyện thăng bằng.
+    lead: "Bài quyền chậm, liền mạch, bắt nguồn từ võ thuật Trung Hoa. Trọng tâm luôn dồn từ chân này sang chân kia nên bạn luyện được thăng bằng mà không cần nhảy hay chạy."
+    why: "Động tác chậm giúp bạn kịp cảm nhận tư thế, sửa sai và thở đều. Người cao tuổi hay chọn thái cực quyền vì tập được mỗi ngày, ở công viên hoặc trong phòng khách. Một tổng quan lớn năm 2019 cho thấy thái cực quyền có thể giúp phòng té ngã."
+    videoTitle: "Thái cực quyền cho người mới (tiếng Anh)"
+    sessions: ["Đứng thẳng, gối hơi chùng, thở bụng, dồn trọng tâm trái phải.", "Thêm bước tới chậm, gót chạm đất trước.", "Ghép tay với bước, tập thức Khởi thế."]
+    fits: ["Muốn vận động nhẹ mỗi ngày", "Gối khó chịu khi chạy, nhảy", "Cần cải thiện thăng bằng"]
+    cautions: ["Muốn tăng cơ hoặc giảm cân nhanh", "Hay chóng mặt, choáng khi đứng lâu"]

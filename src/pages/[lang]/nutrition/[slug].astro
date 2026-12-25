@@ -1,0 +1,101 @@
+---
+// Chi tiết thực đơn 3 ngày và danh sách đi chợ (T12, AC-19, mockup M15). Lượng món và calo tính ở lib/menus.ts.
+import Base from '../../../layouts/Base.astro';
+import MacroBar from '../../../components/MacroBar.astro';
+import MenuCard from '../../../components/MenuCard.astro';
+import { t, ENABLED_LOCALES, stringsFor } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { shoppingList, type Foods } from '../../../lib/menus';
+import { amount, kcal, named, nutrition, num } from '../../../lib/nutrition';
+import { isDraft } from '../../../lib/review';
+export async function getStaticPaths() {
+  const { menus } = await nutrition();
+  return ENABLED_LOCALES.flatMap((l) => menus.map((m) => ({ params: { lang: l.code, slug: m.id } })));
+}
+const { lang, slug } = Astro.params as { lang: string; slug: string };
+const { menus, meals, foods } = await nutrition();
+const menu = menus.find((m) => m.id === slug)!;
+const d = menu.data, { days, average } = menu.plan;
+const title = (d.i18n[lang] ?? d.i18n.en).title, goal = t(lang, `nu.g.${d.goal}`);
+const lead = t(lang, 'nu.menuLead', { k: num(d.kcal, lang), p: Math.round(average.p) });
+const dish = (id: string) => named(meals[id].i18n, lang);
+const items = (list: { food: string; grams: number }[]) => list.map((i) => amount(foods[i.food], i.grams, named(foods[i.food].i18n, lang))).join(', ');
+const shopping = shoppingList(days, foods as Foods).map(({ food, grams }) => {
+  const f = foods[food], name = f.buy ? (f.buy[lang] ?? f.buy.en) as string : named(f.i18n, lang);
+  return { food, name, qty: f.unit ? `× ${Math.ceil(grams / f.unit)}` : `${num(grams, lang)} ${f.liquid ? 'ml' : 'g'}` };
+});
+const others = [...menus.filter((m) => m.id !== slug && m.data.goal === d.goal), ...menus.filter((m) => m.data.goal !== d.goal)].slice(0, 3);
+---
+<Base lang={lang} section="nutrition" title={`${title} · ${goal}`} description={lead} noindex={isDraft(d)}>
+  <div class="wrap" style="padding-top:18px">
+    <div class="crumb"><a href={href(lang, 'nutrition')}>{t(lang, 'nav.nutrition')}</a> / {goal}</div>
+    {isDraft(d) && <p class="note"><b>{t(lang, 'rv.draft')}</b></p>}
+    <div style="margin:12px 0 4px"><span class="tag brand">{goal}</span>{d.tags.map((x) => <span class="tag">{t(lang, `nu.t.${x}`)}</span>)}</div>
+    <h1>{title}</h1><p class="lead">{lead}</p>
+    <div class="two" style="margin-top:18px">
+      <div>
+        <div class="sechead"><h2>{t(lang, 'nu.days')}</h2><div class="seg" id="days" role="group" aria-label={t(lang, 'nu.days')}>{days.map((_, i) => <button type="button" data-f={i} aria-pressed={i === 0 ? 'true' : 'false'}>{t(lang, 'nu.day', { n: i + 1 })}</button>)}</div></div>
+        {days.map((day, i) => (
+          <section data-day={i} hidden={i > 0} aria-label={t(lang, 'nu.day', { n: i + 1 })}>
+            <div class="card">{day.meals.map((m) => (
+              <div class="meal"><div class="t">{t(lang, `nu.${m.slot}`)}</div>
+                <div><h3>{dish(m.id)}</h3><span class="muted small">{items(m.items)}</span>
+                  {m.swaps.length > 0 && <details><summary>{t(lang, 'nu.swap')}</summary>{t(lang, 'nu.swapText', { list: m.swaps.map((s) => `${dish(s.id)} (${kcal(s.kcal, lang)} kcal)`).join('; ') })}</details>}</div>
+                <div class="c">{kcal(m.kcal, lang)} kcal<small>{t(lang, 'nu.gProtein', { n: Math.round(m.p) })}</small></div></div>
+            ))}</div>
+            <div class="card box" style="margin-top:14px"><b>{t(lang, 'nu.wholeDay', { k: kcal(day.kcal, lang) })}</b><MacroBar m={day} lang={lang} /></div>
+          </section>
+        ))}
+      </div>
+      <aside>
+        <div class="card box shop" id="shopping" data-menu={slug}><h3>{t(lang, 'nu.shopping')}</h3>
+          {shopping.map((s) => <label><input type="checkbox" value={s.food} /><span>{s.name}</span><span>{s.qty}</span></label>)}
+          <p class="muted small">{t(lang, 'nu.shoppingNote')}</p>
+          <div class="btns"><button class="btn ghost" id="copy" type="button">{t(lang, 'nu.copy')}</button><button class="btn ghost" id="print" type="button">{t(lang, 'nu.print')}</button></div></div>
+        <div class="card box"><h3>{t(lang, 'nu.fitTitle')}</h3><p class="muted small" id="fit" data-goal={d.goal} data-kcal={d.kcal}>{t(lang, 'nu.fitNone')}</p><a class="btn ghost" id="calGo" href={`${href(lang, 'tools')}#tdee`}>{t(lang, 'nu.calGo')}</a></div>
+        <p class="warn">{t(lang, 'nu.warn')}</p>
+      </aside>
+    </div>
+    <section class="sec"><h2 style="margin-bottom:14px">{t(lang, 'nu.other')}</h2><div class="grid cols3 rows1">{others.map((m) => <MenuCard menu={m} meals={meals} lang={lang} />)}</div></section>
+  </div>
+  <script type="application/json" id="nuData" set:html={JSON.stringify(stringsFor(lang, 'nu.fit', ['nu.copied', 'nu.calAgain'])).replace(/</g, '\\u003c')} />
+</Base>
+<script>
+  import { onPick } from '../../../lib/filter';
+  import { fromStrings } from '../../../lib/strings';
+  import { GOAL_DELTA, readTdee } from '../../../lib/tdee';
+  const t = fromStrings(JSON.parse(document.getElementById('nuData')!.textContent!));
+  const $ = (id: string) => document.getElementById(id)!;
+  onPick($('days'), (i) => document.querySelectorAll<HTMLElement>('[data-day]').forEach((s) => { s.hidden = s.dataset.day !== i; }));
+
+  // Món đã mua được nhớ trên máy, để đóng trang giữa chừng không phải đánh dấu lại.
+  const KEY = 'gymA4.shopping', box = $('shopping'), menu = box.dataset.menu!, ticks = [...box.querySelectorAll<HTMLInputElement>('input')];
+  const read = (): Record<string, string[]> => { try { return JSON.parse(localStorage.getItem(KEY) ?? '{}') ?? {}; } catch { return {}; } };
+  const saved = read()[menu] ?? [];
+  ticks.forEach((x) => {
+    x.checked = saved.includes(x.value);
+    x.addEventListener('change', () => { try { localStorage.setItem(KEY, JSON.stringify({ ...read(), [menu]: ticks.filter((y) => y.checked).map((y) => y.value) })); } catch {} });
+  });
+  const copy = $('copy'), label = copy.textContent;
+  copy.addEventListener('click', async () => {
+    const text = ticks.map((x) => [...x.parentElement!.querySelectorAll('span')].map((s) => s.textContent).join(' ')).join('\n');
+    try { await navigator.clipboard.writeText(text); copy.textContent = t('nu.copied'); setTimeout(() => { copy.textContent = label; }, 2000); } catch {}
+  });
+  $('print').addEventListener('click', () => window.print());
+
+  const tdee = readTdee(), fit = $('fit');
+  if (tdee) {
+    const round = (n: number) => Math.round(n / 10) * 10, f = (n: number) => n.toLocaleString(document.documentElement.lang);
+    const mine = round(tdee + GOAL_DELTA[fit.dataset.goal as keyof typeof GOAL_DELTA]), gap = mine - Number(fit.dataset.kcal);
+    fit.textContent = t(Math.abs(gap) <= 100 ? 'nu.fitClose' : gap > 0 ? 'nu.fitMore' : 'nu.fitLess', { k: f(mine), d: f(Math.abs(gap)) });
+    $('calGo').textContent = t('nu.calAgain');
+  }
+</script>
+<style>
+  .meal{display:grid;grid-template-columns:62px 1fr auto;gap:6px 16px;padding:16px 18px;border-bottom:1px solid var(--border)}.meal:last-child{border:0}.t{font-weight:700}.meal h3{margin:0 0 3px}
+  .c{text-align:end;font-weight:700;white-space:nowrap}.c small{display:block;font-weight:400;color:var(--muted)}.meal details{margin-top:6px;font-size:14px}.meal summary{cursor:pointer;color:var(--brand)}
+  .shop label{display:flex;gap:10px;padding:7px 0;font-size:14px;align-items:center;border-bottom:1px solid var(--border)}.shop label:last-of-type{border:0}.shop input{width:18px;height:18px;accent-color:var(--accent);flex:none}.shop label span:first-letter{text-transform:uppercase}
+  .shop label span:last-child{margin-inline-start:auto;color:var(--muted);white-space:nowrap}.shop input:checked+span{text-decoration:line-through;color:var(--muted)}.btns{display:flex;gap:8px;flex-wrap:wrap}
+  @media (max-width:760px){.meal{grid-template-columns:1fr auto;padding:14px}.t{grid-column:1/-1;font-size:13px;color:var(--muted)}}
+  @media print{:global(header.top),:global(footer.foot),:global(.tabbar),.sec,.btns,.crumb,.seg,aside>:not(.shop){display:none!important}.two{display:block}[data-day][hidden]{display:block!important}}
+</style>

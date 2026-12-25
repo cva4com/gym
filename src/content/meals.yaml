@@ -1,0 +1,34 @@
+# Món ăn dùng trong thực đơn. items: thực phẩm (foods.yaml) và số gam cho mức cơ bản; mức calo của thực đơn sẽ tự chỉnh lại.
+beef-pho: { slot: breakfast, items: { rice-noodles: 180, beef: 90, leafy-greens: 80, oil: 4 }, i18n: { en: "Beef pho, extra greens", vi: "Phở bò nạc, nhiều rau" } }
+egg-banh-mi: { slot: breakfast, items: { bread: 80, egg: 100, cucumber: 60, oil: 5 }, i18n: { en: "Fried egg banh mi with cucumber", vi: "Bánh mì trứng ốp, dưa leo" } }
+oats-milk-egg: { slot: breakfast, items: { oats: 50, milk: 200, egg: 50, banana: 100 }, i18n: { en: "Oats with milk and banana, boiled egg", vi: "Yến mạch nấu sữa, chuối, trứng luộc" } }
+mung-sticky-rice: { slot: breakfast, items: { sticky-rice: 160, mung-bean: 25, egg: 50 }, i18n: { en: "Mung bean sticky rice, boiled egg", vi: "Xôi đậu xanh, trứng luộc" } }
+chicken-noodle-soup: { slot: breakfast, items: { rice-noodles: 180, chicken: 100, leafy-greens: 80, oil: 4 }, i18n: { en: "Chicken noodle soup", vi: "Bún gà xé, rau thơm" } }
+sweet-potato-eggs: { slot: breakfast, items: { sweet-potato: 200, egg: 100, soy-milk: 200 }, i18n: { en: "Sweet potato, 2 boiled eggs, soy milk", vi: "Khoai lang, trứng luộc, sữa đậu nành" } }
+oats-soy-banana: { slot: breakfast, vegan: true, items: { oats: 60, soy-milk: 250, banana: 100, peanut: 15 }, i18n: { en: "Oats with soy milk, banana and peanuts", vi: "Yến mạch sữa đậu nành, chuối, đậu phộng" } }
+peanut-butter-toast: { slot: breakfast, vegan: true, items: { bread: 80, peanut-butter: 25, banana: 100, soy-milk: 200 }, i18n: { en: "Peanut butter toast, banana, soy milk", vi: "Bánh mì bơ đậu phộng, chuối, sữa đậu nành" } }
+vegan-bun-rieu: { slot: breakfast, vegan: true, items: { rice-noodles: 180, tofu: 120, tomato: 120, leafy-greens: 60, oil: 5 }, i18n: { en: "Vegan tomato noodle soup with tofu", vi: "Bún riêu chay" } }
+chicken-rice: { slot: lunch, items: { brown-rice: 180, chicken: 140, green-beans: 150, pumpkin: 100, oil: 7 }, i18n: { en: "Pan-seared chicken, brown rice, pumpkin soup", vi: "Cơm gạo lứt, ức gà áp chảo, canh bí đỏ" } }
+beef-broccoli: { slot: lunch, items: { rice: 180, beef: 120, broccoli: 180, oil: 7 }, i18n: { en: "Beef and broccoli stir-fry with rice", vi: "Cơm, bò xào bông cải" } }
+grilled-pork-noodles: { slot: lunch, items: { rice-noodles: 200, pork: 120, leafy-greens: 120, peanut: 10, oil: 5 }, i18n: { en: "Grilled lean pork with noodles and herbs", vi: "Bún thịt nạc nướng, nhiều rau" } }
+braised-pork-egg: { slot: lunch, items: { rice: 180, pork: 110, egg: 50, leafy-greens: 200, oil: 3 }, i18n: { en: "Braised lean pork and egg, greens, rice", vi: "Cơm, thịt nạc kho trứng, rau luộc" } }
+grilled-mackerel-rice: { slot: lunch, items: { rice: 180, mackerel: 110, cabbage: 150, tomato: 80 }, i18n: { en: "Grilled mackerel, cabbage soup, rice", vi: "Cơm, cá thu nướng, canh bắp cải" } }
+pork-fried-noodles: { slot: lunch, items: { pasta: 70, pork: 110, leafy-greens: 150, oil: 8 }, i18n: { en: "Stir-fried noodles with pork and greens", vi: "Mì xào thịt nạc, cải xanh" } }
+chicken-egg-box: { slot: lunch, items: { rice: 190, chicken: 130, egg: 50, green-beans: 120, oil: 5 }, i18n: { en: "Lunch box: chicken, egg, green beans, rice", vi: "Cơm hộp ức gà, trứng, đậu que" } }
+tofu-mushroom-rice: { slot: lunch, vegan: true, items: { brown-rice: 180, tofu: 200, mushroom: 120, leafy-greens: 100, oil: 6 }, i18n: { en: "Tofu in mushroom sauce, brown rice", vi: "Đậu phụ sốt nấm, cơm gạo lứt" } }
+chickpea-rice: { slot: lunch, vegan: true, items: { rice: 150, chickpea: 130, tofu: 110, broccoli: 120, oil: 5 }, i18n: { en: "Chickpeas, tofu and broccoli with rice", vi: "Cơm, đậu gà và đậu phụ, bông cải" } }
+lentil-pasta: { slot: lunch, vegan: true, items: { pasta: 60, lentil: 60, tomato: 200, leafy-greens: 80, oil: 8 }, i18n: { en: "Pasta with lentil and tomato sauce", vi: "Mì Ý sốt đậu lăng cà chua" } }
+yogurt-guava: { slot: snack, items: { yogurt: 150, guava: 120, cashew: 15 }, i18n: { en: "Plain yogurt, guava, cashews", vi: "Sữa chua không đường, ổi, hạt điều" } }
+egg-apple: { slot: snack, items: { egg: 50, apple: 150 }, i18n: { en: "Boiled egg and an apple", vi: "Trứng luộc, táo" } }
+banana-soy: { slot: snack, vegan: true, items: { banana: 100, soy-milk: 250 }, i18n: { en: "Banana and soy milk", vi: "Chuối, sữa đậu nành" } }
+guava-peanut: { slot: snack, vegan: true, items: { guava: 120, peanut: 20 }, i18n: { en: "Guava and boiled peanuts", vi: "Ổi, đậu phộng luộc" } }
+corn-soy: { slot: snack, vegan: true, items: { corn: 120, soy-milk: 200 }, i18n: { en: "Boiled corn and soy milk", vi: "Bắp luộc, sữa đậu nành" } }
+braised-fish: { slot: dinner, items: { rice: 130, white-fish: 150, green-beans: 150, leafy-greens: 100, oil: 8 }, i18n: { en: "Braised fish, green beans, vegetable soup", vi: "Cá kho, đậu que luộc, canh rau" } }
+sour-fish-soup: { slot: dinner, items: { rice: 130, white-fish: 150, tofu: 80, tomato: 120, leafy-greens: 80, oil: 5 }, i18n: { en: "Sour fish soup, steamed tofu, rice", vi: "Canh chua cá, đậu phụ hấp, cơm" } }
+chicken-slaw: { slot: dinner, items: { sweet-potato: 180, chicken: 140, cabbage: 200, peanut: 15, oil: 4 }, i18n: { en: "Chicken cabbage salad, sweet potato", vi: "Gỏi gà bắp cải, khoai lang" } }
+shrimp-broccoli: { slot: dinner, items: { rice: 140, shrimp: 150, broccoli: 150, oil: 9 }, i18n: { en: "Shrimp and broccoli stir-fry, rice", vi: "Cơm, tôm xào bông cải" } }
+tuna-salad-rice: { slot: dinner, items: { rice: 150, tuna: 110, cucumber: 120, tomato: 100, oil: 10 }, i18n: { en: "Tuna salad with rice", vi: "Cơm, cá ngừ hộp trộn rau" } }
+beef-tomato-salad: { slot: dinner, items: { rice: 140, beef: 120, tomato: 120, leafy-greens: 120, oil: 6 }, i18n: { en: "Seared beef over tomato salad, rice", vi: "Cơm, bò áp chảo, salad cà chua" } }
+braised-tofu: { slot: dinner, vegan: true, items: { rice: 140, tofu: 200, leafy-greens: 200, oil: 4 }, i18n: { en: "Braised tofu, greens, rice", vi: "Cơm, đậu phụ kho, rau luộc" } }
+mushroom-porridge: { slot: dinner, vegan: true, items: { rice: 120, mung-bean: 40, mushroom: 150, tofu: 100, peanut: 10 }, i18n: { en: "Mushroom and mung bean porridge, tofu", vi: "Cháo nấm đậu xanh, đậu phụ" } }
+tofu-cabbage-soup: { slot: dinner, vegan: true, items: { rice: 140, tofu: 180, mushroom: 120, cabbage: 150, oil: 6 }, i18n: { en: "Tofu, mushroom and cabbage soup, rice", vi: "Cơm, canh nấm bắp cải đậu phụ" } }

@@ -1,0 +1,26 @@
+kind: traditional
+figure: pose:martial
+intensity: moderate-high
+minutes: 45–90
+equipment: [none]
+places: [gym, outdoor, home]
+exercises: [wall-sit, side-lunge, push-up]
+program: bodyweight-30
+order: 5
+i18n:
+  en:
+    title: Traditional martial arts
+    summary: "Stances, punches and kicks: strong legs and quick feet."
+    lead: "Vietnamese traditional martial arts and Vovinam train stances, punches, kicks and set forms. You get strength, coordination and stamina in one class."
+    why: "There is always a next form or belt to work toward, so it rarely gets boring. Low stances build your legs, and partner drills sharpen reactions."
+    sessions: ["Hold a horse stance for 20 seconds, 4 times, back straight.", "Add slow straight punches from the stance, 10 each side.", "Join a beginner class and learn the first form with a coach."]
+    fits: ["You like learning skills, not only counting reps", "You want to train with a group", "Teenagers with energy to spend"]
+    cautions: ["You have knee pain in deep stances: stand higher", "Avoid sparring when pregnant or recovering from injury"]
+  vi:
+    title: Võ cổ truyền
+    summary: "Tấn, đấm, đá: khỏe chân và nhanh nhẹn."
+    lead: "Võ cổ truyền Việt Nam và Vovinam luyện tấn, đấm, đá và các bài quyền. Một buổi tập có đủ sức mạnh, phối hợp và sức bền."
+    why: "Luôn có bài quyền hoặc cấp đai tiếp theo để hướng tới nên khó chán. Tấn thấp làm khỏe chân, tập đôi giúp phản xạ nhanh hơn."
+    sessions: ["Giữ trung bình tấn 20 giây, 4 lần, lưng thẳng.", "Thêm đấm thẳng chậm khi đứng tấn, mỗi bên 10 lần.", "Tham gia lớp cho người mới, học bài quyền đầu tiên với thầy."]
+    fits: ["Thích học kỹ năng, không chỉ đếm số lần", "Muốn tập cùng nhóm", "Thanh thiếu niên nhiều năng lượng"]
+    cautions: ["Đau gối khi tấn thấp: đứng tấn cao hơn", "Không tập đối kháng khi mang thai hoặc đang hồi phục chấn thương"]

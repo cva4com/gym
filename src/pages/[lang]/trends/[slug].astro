@@ -1,0 +1,66 @@
+---
+// Chi tiết một cách tập (T11, AC-17, mockup M10).
+import { getEntry } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import MoveCard from '../../../components/MoveCard.astro';
+import Pic from '../../../components/Pic.astro';
+import Sources from '../../../components/Sources.astro';
+import TrendCard from '../../../components/TrendCard.astro';
+import Video from '../../../components/Video.astro';
+import { t, ENABLED_LOCALES } from '../../../i18n/ui';
+import { href } from '../../../lib/url';
+import { allExercises } from '../../../lib/exercises';
+import { programText } from '../../../lib/programView';
+import { allTrends, relatedTrends, trendText, type Trend } from '../../../lib/trends';
+export async function getStaticPaths() {
+  const trends = await allTrends();
+  return ENABLED_LOCALES.flatMap((l) => trends.map((trend) => ({ params: { lang: l.code, slug: trend.id }, props: { trend } })));
+}
+const { lang } = Astro.params as { lang: string };
+const { trend } = Astro.props as { trend: Trend };
+const d = trend.data, tx = trendText(trend, lang);
+const exs = await allExercises();
+const muscles = (id: string) => exs.find((e) => e.id === id)!.data.primary.map((m) => t(lang, `m.${m}`)).join(', ');
+const program = d.program ? await getEntry('programs', d.program) : undefined;
+const kind = t(lang, `tr.${d.kind}`);
+---
+<Base lang={lang} section="trends" title={tx.title} description={tx.summary}>
+  <div class="wrap" style="padding-top:18px">
+    <div class="crumb"><a href={href(lang, 'trends')}>{t(lang, 'nav.trends')}</a> / {kind}</div>
+    <section class="hero2">
+      <div><span class="tag acc">{kind}</span><span class="tag">{t(lang, `tr.i.${d.intensity}`)}</span><h1>{tx.title}</h1><p class="lead">{tx.lead}</p><a class="btn primary" href="#start">{t(lang, 'tr.start')}</a></div>
+      <Pic fig={d.figure} label={tx.title} />
+    </section>
+    <div class="two" style="margin-top:24px">
+      <div class="prose">
+        <h2 style="margin-top:0">{t(lang, 'tr.why')}</h2><p>{tx.why}</p>
+        <h2 id="start">{t(lang, 'tr.first')}</h2>
+        <div class="steps3">{tx.sessions.map((s, i) => <div class="card"><b>{t(lang, 'pg.sessionN', { n: i + 1 })}</b><p class="small">{s}</p></div>)}</div>
+        {d.youtube && <Video lang={lang} id={d.youtube} title={tx.videoTitle ?? tx.title} fig={d.figure} bilibili={d.bilibili} />}
+        <h2>{t(lang, 'tr.support')}</h2><p>{t(lang, 'tr.supportText')}</p>
+        <div class="exs">{d.exercises.map((id) => <MoveCard ex={id} lang={lang} note={muscles(id)} />)}</div>
+        <Sources lang={lang} reviewed={d.reviewed} sources={d.sources} />
+      </div>
+      <aside>
+        <div class="card box"><dl class="facts">
+          <div><dt>{t(lang, 'tr.intensity')}</dt><dd>{t(lang, `tr.i.${d.intensity}`)}</dd></div>
+          <div><dt>{t(lang, 'pg.each')}</dt><dd>{t(lang, 'pg.min', { n: d.minutes })}</dd></div>
+          <div><dt>{t(lang, 'ex.equipment')}</dt><dd>{d.equipment.map((x) => t(lang, `eq.${x}`)).join(', ')}</dd></div>
+          <div><dt>{t(lang, 'f.place')}</dt><dd>{d.places.map((x) => t(lang, `place.${x}`)).join(', ')}</dd></div>
+          {program && <div><dt>{t(lang, 'tr.program')}</dt><dd><a class="u" href={href(lang, `programs/${program.id}`)}>{programText(program, lang).title}</a></dd></div>}
+        </dl></div>
+        <div class="card box"><h3>{t(lang, 'tr.fits')}</h3><ul class="ck">{tx.fits.map((x) => <li>{x}</li>)}</ul></div>
+        <div class="card box"><h3>{t(lang, 'tr.cautions')}</h3><ul class="no">{tx.cautions.map((x) => <li>{x}</li>)}</ul></div>
+      </aside>
+    </div>
+    <section class="sec"><div class="sechead"><h2>{t(lang, 'tr.similar')}</h2><a class="muted small" href={href(lang, 'trends')}>{t(lang, 'ui.seeAll')}</a></div>
+      <div class="grid cols4 keep2">{relatedTrends(trend, await allTrends()).map((x) => <TrendCard trend={x} lang={lang} />)}</div></section>
+  </div>
+</Base>
+<style>
+  .steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}.steps3 .card{padding:14px 16px}.steps3 p{margin:6px 0 0;font-size:14px;line-height:1.55}
+  .exs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0 20px}.exs :global(.pic){height:140px}.exs :global(.cbody){padding:10px 12px}.u{text-decoration:underline;text-underline-offset:3px}
+  #start{scroll-margin-top:80px}
+  @media (max-width:900px){aside{order:-1}}
+  @media (max-width:760px){.steps3{grid-template-columns:1fr}.exs{grid-template-columns:1fr 1fr}.exs :global(.pic){height:110px}}
+</style>

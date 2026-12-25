@@ -1,0 +1,29 @@
+kind: modern
+figure: pull-up
+intensity: moderate-high
+minutes: 20–60
+equipment: [none, pullupbar]
+places: [outdoor, home, gym]
+exercises: [push-up, pull-up, squat]
+program: park-pull-up
+youtube: gbPURTSxQLY
+order: 8
+i18n:
+  en:
+    title: Calisthenics
+    summary: Strength training with your own body weight.
+    lead: "Calisthenics builds strength with push-ups, pull-ups, dips and squats, then works toward skills such as the muscle-up. A park with a bar is your gym."
+    why: "Every move has easier and harder versions, so you can progress for years without buying weights. Clear milestones, such as the first pull-up, keep you motivated."
+    videoTitle: "How to do a negative pull-up (in English)"
+    sessions: ["Incline push-ups, squats and a dead hang, 3 rounds.", "Add slow lowers from the bar, 3 × 3.", "Try the first session of the park pull-up program."]
+    fits: ["You want strength without a gym membership", "You have a bar or park nearby", "You like chasing a skill"]
+    cautions: ["Your shoulders or elbows hurt: reduce hanging and pulling", "You mainly want bigger legs: add weights later"]
+  vi:
+    title: Calisthenics
+    summary: Tập sức mạnh bằng chính trọng lượng cơ thể.
+    lead: "Calisthenics tập sức mạnh bằng hít đất, kéo xà, chống đẩy và squat, rồi tiến tới kỹ năng như lên xà muscle-up. Công viên có xà đơn là đủ để tập."
+    why: "Động tác nào cũng có bản dễ và bản khó, nên bạn tiến bộ được nhiều năm mà không cần mua tạ. Những mốc rõ ràng như lần kéo xà đầu tiên giúp giữ động lực."
+    videoTitle: "Cách tập hạ người chậm từ xà (tiếng Anh)"
+    sessions: ["Hít đất kê cao tay, squat và treo người trên xà, 3 vòng.", "Thêm hạ người chậm từ xà, 3 hiệp × 3 lần.", "Thử buổi đầu của chương trình Xà đơn công viên."]
+    fits: ["Muốn khỏe mà không cần thẻ phòng gym", "Gần nhà có xà hoặc công viên", "Thích chinh phục kỹ năng"]
+    cautions: ["Đau vai hoặc khuỷu tay: bớt treo và kéo", "Chủ yếu muốn to chân: sau này nên thêm tạ"]

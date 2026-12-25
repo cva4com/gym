@@ -7,9 +7,11 @@ const items = [
   { s: 'exercises', p: 'exercises', icon: '☰', k: 'nav.exercises' },
   { s: 'counter', p: 'counter', icon: '◉', k: 'nav.counter' },
   { s: 'log', p: 'log', icon: '▤', k: 'nav.log' },
-  { s: 'more', p: 'legal/about', icon: '⋯', k: 'nav.more' },
+  { s: 'more', p: 'more', icon: '⋯', k: 'nav.more' },
 ] as const;
+// Mục không có nút riêng thì nằm trong trang "Thêm".
+const active = ['programs', 'trends', 'blog', 'nutrition', 'tools', 'shop'].includes(section) ? 'more' : section;
 ---
 <nav class="tabbar" aria-label="Menu">
-  {items.map((i) => <a href={href(lang, i.p)} aria-current={section === i.s ? 'page' : undefined}><span aria-hidden="true">{i.icon}</span>{t(lang, i.k)}</a>)}
+  {items.map((i) => <a href={href(lang, i.p)} aria-current={active === i.s ? 'page' : undefined}><span aria-hidden="true">{i.icon}</span>{t(lang, i.k)}</a>)}
 </nav>

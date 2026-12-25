@@ -1,0 +1,36 @@
+figure: squat
+program: morning-10
+order: 1
+sources:
+  - { title: "WHO guidelines on physical activity and sedentary behaviour (2020)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/" }
+stages:
+  - [{ ex: brisk-walk, sets: "10 min" }, { ex: squat, sets: "2 × 8" }, { ex: wall-push-up, sets: "2 × 8" }]
+  - [{ ex: glute-bridge, sets: "2 × 12" }, { ex: desk-push-up, sets: "2 × 8" }, { ex: plank, sets: "2 × 15 s" }]
+  - [{ ex: reverse-lunge, sets: "2 × 8 each leg" }, { ex: push-up, sets: "2 × 5" }, { ex: superman, sets: "2 × 10" }]
+i18n:
+  en:
+    title: Training for beginners
+    short: Beginners
+    lead: "Start smaller than you think you should. Two or three short sessions a week that you actually do beat a perfect plan that you quit."
+    facts: ["Long-term goal: 150 minutes a week", "Plus strength work 2 days a week"]
+    stop: "Stop and get medical help if you have chest pain, faint, or feel breathless in a way that does not settle with rest."
+    stagesTitle: Which week are you in?
+    stages:
+      - { name: Weeks 1–2, text: "Learn the movements. Finish each session feeling you could have done more." }
+      - { name: Weeks 3–4, text: "Add a second set and shorten the rests a little. Mild soreness for a day or two is normal." }
+      - { name: Weeks 5–8, text: "Move to harder versions. When you can do all sets with good form twice in a row, add 2 reps." }
+    do: ["Warm up for 5 minutes", "Leave a rest day between strength sessions", "Write down what you did, so progress is visible"]
+    avoid: ["Copying an advanced workout from day one", "Training through sharp or joint pain", "Changing the plan every week"]
+  vi:
+    title: Tập cho người mới bắt đầu
+    short: Người mới tập
+    lead: "Hãy bắt đầu nhẹ hơn mức bạn nghĩ. Hai đến ba buổi ngắn mỗi tuần mà bạn làm được thật vẫn tốt hơn một kế hoạch hoàn hảo rồi bỏ dở."
+    facts: ["Mục tiêu lâu dài: 150 phút mỗi tuần", "Thêm tập sức mạnh 2 ngày mỗi tuần"]
+    stop: "Dừng tập và đi khám ngay nếu đau ngực, ngất, hoặc khó thở mà nghỉ vẫn không đỡ."
+    stagesTitle: Bạn đang ở tuần thứ mấy?
+    stages:
+      - { name: Tuần 1–2, text: "Học động tác. Tập xong vẫn thấy còn sức là vừa." }
+      - { name: Tuần 3–4, text: "Thêm hiệp thứ hai, nghỉ ngắn lại một chút. Mỏi nhẹ một hai ngày là bình thường." }
+      - { name: Tuần 5–8, text: "Chuyển sang bản khó hơn. Khi hai buổi liền làm đủ hiệp với tư thế đúng thì tăng thêm 2 lần." }
+    do: ["Khởi động 5 phút", "Nghỉ một ngày giữa hai buổi tập sức mạnh", "Ghi lại đã tập gì để thấy mình tiến bộ"]
+    avoid: ["Tập theo bài nâng cao ngay ngày đầu", "Cố tập khi đau nhói hoặc đau khớp", "Đổi kế hoạch mỗi tuần"]

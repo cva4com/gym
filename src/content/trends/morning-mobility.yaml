@@ -1,0 +1,26 @@
+kind: traditional
+figure: pose:stretch
+intensity: light
+minutes: 10–20
+equipment: [none]
+places: [home, outdoor]
+exercises: [march-in-place, neck-stretch, cross-body-shoulder-stretch]
+program: morning-10
+order: 4
+i18n:
+  en:
+    title: Dưỡng sinh (morning mobility)
+    summary: Reaching and joint circles each morning, popular with older adults.
+    lead: "Dưỡng sinh is the gentle morning routine you see in Vietnamese parks: joint circles, reaching, light self-massage and easy breathing, often in a group."
+    why: "It wakes up stiff joints without tiring you out, and the group makes it easier to show up every day. That daily habit is its biggest strength."
+    sessions: ["Circle neck, shoulders, hips and ankles, 8 times each way.", "Add side reaches and slow marching in place.", "Do the whole routine, then finish with 2 minutes of easy walking."]
+    fits: ["You are an older adult or feel stiff in the morning", "You enjoy training with others", "You want something you can do every day"]
+    cautions: ["You need strength work too: add two short strength sessions a week", "Your neck or back hurts when you turn: make smaller circles or skip them"]
+  vi:
+    title: Dưỡng sinh
+    summary: Vươn, xoay khớp mỗi sáng, hợp người lớn tuổi.
+    lead: "Dưỡng sinh là bài tập nhẹ buổi sáng quen thuộc ở công viên: xoay khớp, vươn người, tự xoa bóp và thở đều, thường tập theo nhóm."
+    why: "Bài tập đánh thức các khớp đang cứng mà không làm bạn mệt. Tập theo nhóm cũng dễ duy trì hơn. Thói quen đều đặn mỗi ngày là điểm mạnh nhất của dưỡng sinh."
+    sessions: ["Xoay cổ, vai, hông, cổ chân, mỗi chiều 8 lần.", "Thêm vươn nghiêng người và đi bộ chậm tại chỗ.", "Tập cả bài, kết thúc bằng 2 phút đi bộ thả lỏng."]
+    fits: ["Lớn tuổi hoặc hay cứng người buổi sáng", "Thích tập cùng nhóm", "Muốn bài tập làm được mỗi ngày"]
+    cautions: ["Bạn vẫn cần tập sức mạnh: thêm hai buổi ngắn mỗi tuần", "Đau cổ hoặc lưng khi xoay: xoay nhỏ lại hoặc bỏ động tác đó"]

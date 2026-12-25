@@ -1,0 +1,42 @@
+---
+// Video YouTube chỉ tải khi bấm (AC-19). Máy ở Trung Quốc không mở được YouTube nên hiện thẻ thay thế.
+import Pic from './Pic.astro';
+import { t } from '../i18n/ui';
+interface Props { lang: string; id: string; title: string; fig: string; bilibili?: string }
+const { lang, id, title, fig, bilibili } = Astro.props;
+---
+<div class="vbox" data-video={id}>
+  <button class="video" type="button" aria-label={`${t(lang, 'ex.playVideo')}: ${title}`}>
+    <Pic fig={fig} /><span class="pl" aria-hidden="true">▶</span><span class="vt">{title}<small>{t(lang, 'vd.load')}</small></span>
+  </button>
+  <div class="card vcn" hidden>
+    <Pic fig={fig} />
+    <div><b>{title}</b><div class="muted small">{t(lang, 'vd.blocked')}</div>{bilibili && <a class="pill" href={bilibili} target="_blank" rel="noopener">{t(lang, 'vd.bilibili')}</a>}</div>
+  </div>
+</div>
+<script>
+  import { guessCountry } from '../lib/shop';
+  const lang = document.documentElement.lang.toLowerCase();
+  const inChina = guessCountry({ timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone, lang }) === 'CN';
+  document.querySelectorAll<HTMLElement>('[data-video]').forEach((box) => {
+    const b = box.querySelector<HTMLButtonElement>('.video')!;
+    if (inChina) { b.hidden = true; box.querySelector<HTMLElement>('.vcn')!.hidden = false; return; }
+    b.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(box.dataset.video!)}?autoplay=1`;
+      f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; f.title = b.querySelector('.vt')!.firstChild!.textContent!;
+      b.replaceWith(f);
+    });
+  });
+</script>
+<style>
+  .vbox{margin:14px 0}
+  .video,.vbox :global(iframe){position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:16px;overflow:hidden;background:#000}
+  .video{background:linear-gradient(140deg,#2A2F3A,#0F1115);color:#fff;padding:0;cursor:pointer;text-align:start}
+  .video :global(.pic){position:absolute;inset-block:6% auto;inset-inline-end:8%;height:88%;width:48%;padding:0;background:none}
+  .video:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(10,12,16,.8))}
+  .pl{position:absolute;z-index:1;inset-inline-start:24px;top:50%;translate:0 -50%;width:64px;height:64px;border-radius:50%;background:#C2410C;display:grid;place-items:center;font-size:24px}
+  .vt{position:absolute;z-index:1;inset-inline-start:24px;bottom:18px;max-width:62%;font-weight:600;font-size:15px}.vt small{display:block;font-weight:400;opacity:.85;font-size:13px}
+  .vcn{display:grid;grid-template-columns:130px 1fr;gap:16px;align-items:center;padding:14px 16px}.vcn :global(.pic){height:110px;border-radius:12px}.vcn .small{margin:4px 0 10px}
+  @media (max-width:760px){.pl{width:52px;height:52px;inset-inline-start:16px;top:42%}.vt{inset-inline-start:16px;bottom:12px;max-width:66%;font-size:14px}.vcn{grid-template-columns:90px 1fr}}
+</style>

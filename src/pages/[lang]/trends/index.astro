@@ -1,0 +1,31 @@
+---
+// Xu hướng tập luyện và lối vào theo đối tượng (T11, AC-17, AC-18, mockup M9).
+import Base from '../../../layouts/Base.astro';
+import SexToggle from '../../../components/SexToggle.astro';
+import TrendCard from '../../../components/TrendCard.astro';
+import WhoStrip from '../../../components/WhoStrip.astro';
+import { t, langPaths } from '../../../i18n/ui';
+import { allTrends } from '../../../lib/trends';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+const trends = await allTrends();
+const count = (k: string) => trends.filter((x) => x.data.kind === k).length;
+---
+<Base lang={lang} section="trends" title={t(lang, 'tr.title')} description={t(lang, 'tr.lead')}>
+  <div class="wrap" style="padding-top:24px">
+    <div class="sechead" style="margin-bottom:8px"><h1>{t(lang, 'tr.title')}</h1><SexToggle lang={lang} /></div>
+    <p class="lead">{t(lang, 'tr.lead')}</p>
+    <section id="who" style="margin:20px 0 30px;scroll-margin-top:80px"><h2 style="margin-bottom:14px">{t(lang, 'wh.title')}</h2><WhoStrip lang={lang} /></section>
+    <div class="sechead"><h2>{t(lang, 'tr.styles')}</h2>
+      <div class="chips scr" id="kinds" role="group" aria-label={t(lang, 'tr.styles')}>
+        <button class="pill" type="button" data-f="" aria-pressed="true">{t(lang, 'shop.all')} · {trends.length}</button>
+        {(['traditional', 'modern'] as const).map((k) => <button class="pill" type="button" data-f={k} aria-pressed="false">{t(lang, `tr.${k}`)} · {count(k)}</button>)}
+      </div>
+    </div>
+    <div class="grid cols4 keep2">{trends.map((x) => <TrendCard trend={x} lang={lang} />)}</div>
+  </div>
+</Base>
+<script>
+  import { onPick } from '../../../lib/filter';
+  onPick(document.getElementById('kinds')!, (k) => document.querySelectorAll<HTMLElement>('[data-kind]').forEach((c) => { c.hidden = !!k && c.dataset.kind !== k; }));
+</script>

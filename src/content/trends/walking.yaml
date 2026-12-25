@@ -1,0 +1,28 @@
+kind: traditional
+figure: pose:walk
+intensity: light-moderate
+minutes: 10–60
+equipment: [none]
+places: [outdoor, gym]
+exercises: [brisk-walk, calf-raise, standing-calf-stretch]
+program: gentle-start
+order: 6
+sources:
+  - { title: "WHO guidelines on physical activity and sedentary behaviour (2020)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/" }
+i18n:
+  en:
+    title: Walking
+    summary: The easiest way to start, every single day.
+    lead: "Walking needs no lesson, no kit and no warm-up. Walk fast enough that you can talk but not sing, and it counts as moderate exercise."
+    why: "The World Health Organization recommends at least 150 minutes of moderate activity a week for adults. Thirty minutes of brisk walking on five days gets you there."
+    sessions: ["Walk 10 minutes at an easy pace.", "Walk 15 minutes, with 5 of them brisk.", "Walk 20 minutes, with 10 of them brisk."]
+    fits: ["You have not exercised for a long time", "You are carrying extra weight and want to protect your joints", "You want to fit exercise into your commute"]
+    cautions: ["You already train regularly: add hills, speed or strength work", "You get chest pain or unusual breathlessness: stop and see a doctor"]
+  vi:
+    title: Đi bộ
+    summary: Dễ bắt đầu nhất, làm được mỗi ngày.
+    lead: "Đi bộ không cần học, không cần dụng cụ. Đi nhanh tới mức vẫn nói chuyện được nhưng không hát được là đã tính là vận động vừa."
+    why: "Tổ chức Y tế Thế giới khuyên người lớn vận động vừa ít nhất 150 phút mỗi tuần. Đi bộ nhanh 30 phút trong 5 ngày là đủ mức đó."
+    sessions: ["Đi 10 phút, nhịp thoải mái.", "Đi 15 phút, trong đó 5 phút đi nhanh.", "Đi 20 phút, trong đó 10 phút đi nhanh."]
+    fits: ["Lâu rồi chưa tập", "Thừa cân và muốn nhẹ cho khớp", "Muốn kết hợp tập khi đi làm"]
+    cautions: ["Đã tập đều: thêm dốc, tốc độ hoặc tập sức mạnh", "Đau ngực hoặc khó thở bất thường: dừng lại và đi khám"]

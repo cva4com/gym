@@ -1,0 +1,12 @@
+---
+import { t } from '../i18n/ui';
+import type { Macros } from '../lib/menus';
+const { m, lang } = Astro.props as { m: Macros; lang: string };
+const parts = [{ k: 'nu.protein', g: m.p, kcal: 4 * m.p, c: 'var(--brand)' }, { k: 'nu.carbs', g: m.c, kcal: 4 * m.c, c: '#E0A100' }, { k: 'nu.fat', g: m.f, kcal: 9 * m.f, c: '#7B61C4' }] as const;
+---
+<div class="mbar" aria-hidden="true">{parts.map((x) => <i style={`flex:${Math.round(x.kcal)};background:${x.c}`} />)}</div>
+<div class="lg">{parts.map((x) => <span><i style={`background:${x.c}`} />{t(lang, x.k)} {Math.round(x.g)} g</span>)}</div>
+<style>
+  .mbar{display:flex;gap:2px;height:10px;border-radius:9px;overflow:hidden;margin:10px 0 7px}
+  .lg{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}.lg i{width:10px;height:10px;border-radius:3px;display:inline-block;margin-inline-end:5px}
+</style>

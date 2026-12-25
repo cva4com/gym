@@ -1,0 +1,16 @@
+---
+// Dải "Bạn tập cho ai?" (T11, AC-18).
+import Pic from './Pic.astro';
+import { href } from '../lib/url';
+import { allAudiences, audienceText } from '../lib/trends';
+const { lang, current } = Astro.props as { lang: string; current?: string };
+const list = await allAudiences();
+---
+<div class="who">
+  {list.map((a) => <a class="card" href={href(lang, `for/${a.id}`)} aria-current={a.id === current ? 'page' : undefined}><Pic fig={a.data.figure} sex={a.data.sex} /><b>{audienceText(a, lang).short}</b></a>)}
+</div>
+<style>
+  .who{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:12px}.who a{display:flex;flex-direction:column;text-align:center}.who :global(.pic){height:112px;padding:10px 6px 4px}
+  .who b{font-size:14px;padding:9px 6px 11px;line-height:1.3}.who a[aria-current]{outline:2px solid var(--brand);outline-offset:-1px}
+  @media (max-width:760px){.who{display:flex;overflow-x:auto;margin:0 -16px;padding:2px 16px 6px;scroll-snap-type:x proximity;scroll-padding:0 16px}.who a{flex:0 0 118px;scroll-snap-align:start}.who :global(.pic){height:96px}}
+</style>

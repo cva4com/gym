@@ -1,0 +1,26 @@
+kind: modern
+figure: jumping-jack
+intensity: high
+minutes: 10–25
+equipment: [none]
+places: [home, outdoor, gym]
+exercises: [jumping-jack, high-knees, mountain-climber]
+program: hiit-20
+order: 7
+i18n:
+  en:
+    title: HIIT
+    summary: Hard efforts, short rests, done in 15 minutes.
+    lead: "High-intensity interval training alternates short, hard efforts with rest. Sessions are short because the work is hard."
+    why: "It fits a busy day and needs no equipment. Because it is demanding, two or three sessions a week is plenty, with easier days in between."
+    sessions: ["20 seconds of jumping jacks, 40 seconds of rest, 6 rounds.", "30 seconds on, 30 seconds off, 8 rounds, alternating two moves.", "Try the first session of the 20-minute HIIT program."]
+    fits: ["You are short on time", "You already exercise a little", "You like to sweat"]
+    cautions: ["You are just starting: walk or do easier circuits for a few weeks first", "You have heart disease or high blood pressure: ask your doctor first"]
+  vi:
+    title: HIIT
+    summary: Tập mạnh xen nghỉ ngắn, xong trong 15 phút.
+    lead: "HIIT là tập cường độ cao ngắt quãng: gắng sức thật mạnh trong thời gian ngắn rồi nghỉ. Buổi tập ngắn vì mỗi hiệp đều nặng."
+    why: "Hợp với ngày bận và không cần dụng cụ. Vì nặng nên mỗi tuần chỉ cần hai đến ba buổi, xen giữa là ngày tập nhẹ."
+    sessions: ["Nhảy dang tay chân 20 giây, nghỉ 40 giây, 6 vòng.", "Tập 30 giây, nghỉ 30 giây, 8 vòng, xen kẽ hai động tác.", "Thử buổi đầu của chương trình HIIT 20 phút."]
+    fits: ["Ít thời gian", "Đã có tập nhẹ trước đó", "Thích ra mồ hôi"]
+    cautions: ["Mới bắt đầu: đi bộ hoặc tập nhẹ vài tuần trước đã", "Có bệnh tim hoặc huyết áp cao: hỏi bác sĩ trước"]

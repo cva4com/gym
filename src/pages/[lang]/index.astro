@@ -2,10 +2,14 @@
 import Base from '../../layouts/Base.astro';
 import ExerciseCard from '../../components/ExerciseCard.astro';
 import Figure from '../../components/Figure.astro';
+import PostCard from '../../components/PostCard.astro';
 import SexToggle from '../../components/SexToggle.astro';
+import TrendCard from '../../components/TrendCard.astro';
 import { t, langPaths } from '../../i18n/ui';
 import { href } from '../../lib/url';
 import { allExercises, MUSCLE_GROUPS } from '../../lib/exercises';
+import { allPosts } from '../../lib/posts';
+import { allTrends } from '../../lib/trends';
 export const getStaticPaths = langPaths;
 const { lang } = Astro.params as { lang: string };
 const exs = await allExercises();
@@ -14,6 +18,8 @@ const count = (p: string) => exs.filter((e) => e.data.places.includes(p as any))
 const places = [
   { id: 'home', icon: '⌂' }, { id: 'office', icon: '▣' }, { id: 'outdoor', icon: '♣' }, { id: 'gym', icon: '◆' },
 ];
+const trends = (await allTrends()).filter((x) => ['yoga', 'running', 'cycling', 'morning-mobility'].includes(x.id));
+const posts = (await allPosts(lang)).slice(0, 3);
 const groups = MUSCLE_GROUPS.slice(0, 6);
 ---
 <Base lang={lang} section="home">
@@ -61,6 +67,16 @@ const groups = MUSCLE_GROUPS.slice(0, 6);
           </a>
         ))}
       </div>
+    </section>
+
+    <section class="sec">
+      <div class="sechead"><h2>{t(lang, 'tr.title')}</h2><a class="muted small" href={href(lang, 'trends')}>{t(lang, 'ui.seeAll')}</a></div>
+      <div class="grid cols4 keep2">{trends.map((x) => <TrendCard trend={x} lang={lang} />)}</div>
+    </section>
+
+    <section class="sec">
+      <div class="sechead"><h2>{t(lang, 'bl.home')}</h2><a class="muted small" href={href(lang, 'blog')}>{t(lang, 'ui.seeAll')}</a></div>
+      <div class="grid cols3 rows1">{posts.map((p) => <PostCard post={p} lang={lang} />)}</div>
     </section>
   </div>
 </Base>

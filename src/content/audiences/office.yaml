@@ -1,0 +1,36 @@
+figure: desk-push-up
+program: desk-stretch
+order: 2
+sources:
+  - { title: "WHO guidelines on physical activity and sedentary behaviour (2020)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/" }
+stages:
+  - [{ ex: neck-stretch, sets: "2 × 20 s each side" }, { ex: seated-figure-four-stretch, sets: "2 × 20 s each side" }, { ex: wrist-forearm-stretch, sets: "2 × 20 s each side" }]
+  - [{ ex: desk-push-up, sets: "2 × 10" }, { ex: squat, sets: "2 × 10" }, { ex: calf-raise, sets: "2 × 15" }]
+  - [{ ex: glute-bridge, sets: "3 × 12" }, { ex: bird-dog, sets: "2 × 8 each side" }, { ex: superman, sets: "2 × 10" }]
+i18n:
+  en:
+    title: Training for office workers
+    short: Office workers
+    lead: "Long sitting makes hips stiff and leaves glutes and back with little to do. Break it up through the day, then do two short strength sessions a week."
+    facts: ["Any movement beats staying seated", "2–10 minutes is enough for a break"]
+    stop: "See a doctor if pain spreads down an arm or leg, or you notice numbness or weakness."
+    stagesTitle: How much time do you have?
+    stages:
+      - { name: 2 minutes, text: "Stay at your chair. Good between two calls." }
+      - { name: 5 minutes, text: "Stand up next to the desk. No change of clothes, no sweat." }
+      - { name: 10 minutes at home, text: "Wake up the muscles that rest while you sit." }
+    do: ["Stand up whenever you finish a call", "Keep the screen at eye level", "Take the stairs for one or two floors"]
+    avoid: ["Sitting through lunch as well", "Forcing a stretch until it hurts", "Leaning on a desk or chair with wheels"]
+  vi:
+    title: Tập cho dân văn phòng
+    short: Dân văn phòng
+    lead: "Ngồi lâu làm hông cứng, còn cơ mông và lưng gần như không làm việc. Hãy đứng dậy nhiều lần trong ngày, rồi thêm hai buổi tập sức mạnh ngắn mỗi tuần."
+    facts: ["Vận động nhẹ vẫn tốt hơn ngồi yên", "Mỗi lần nghỉ chỉ cần 2–10 phút"]
+    stop: "Đi khám nếu đau lan xuống tay hoặc chân, thấy tê hoặc yếu."
+    stagesTitle: Bạn có bao nhiêu thời gian?
+    stages:
+      - { name: 2 phút, text: "Tập ngay tại ghế, hợp lúc nghỉ giữa hai cuộc gọi." }
+      - { name: 5 phút, text: "Đứng dậy cạnh bàn. Không cần thay đồ, không ra mồ hôi." }
+      - { name: 10 phút ở nhà, text: "Đánh thức những nhóm cơ ít làm việc khi bạn ngồi." }
+    do: ["Đứng dậy mỗi khi xong một cuộc gọi", "Để màn hình ngang tầm mắt", "Đi thang bộ một hai tầng"]
+    avoid: ["Ngồi luôn cả giờ trưa", "Cố kéo giãn tới mức đau", "Tựa vào bàn hoặc ghế có bánh xe"]

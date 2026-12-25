@@ -1,0 +1,29 @@
+kind: traditional
+figure: pose:qigong
+intensity: light
+minutes: 10–20
+equipment: [none]
+places: [home, outdoor, office]
+exercises: [march-in-place, wall-angel, calf-raise]
+program: gentle-start
+youtube: MGGHJF5kbfU
+order: 3
+i18n:
+  en:
+    title: Qigong
+    summary: Standing still, deep breathing, letting the body relax.
+    lead: "Qigong combines simple standing postures, slow arm movements and deep breathing. The best-known set, the Eight Brocades, has only eight movements to learn."
+    why: "The movements are easy to remember and need no fitness base. It suits the start of a day, a break at work, or a day when you have little energy."
+    videoTitle: "Eight Brocades follow-along for beginners (in English)"
+    sessions: ["Stand with soft knees and arms rounded in front of the chest for 1 minute, rest, repeat 3 times.", "Raise both arms overhead as you breathe in, lower as you breathe out, 8 times.", "Learn the first two movements of the Eight Brocades."]
+    fits: ["You are new to exercise or coming back to it", "You want to slow down and breathe", "You only have 10 minutes"]
+    cautions: ["You want a hard workout", "You use it instead of treatment: qigong does not replace medicine or a doctor's visit"]
+  vi:
+    title: Khí công
+    summary: Đứng tấn, thở sâu, thả lỏng cả người.
+    lead: "Khí công kết hợp tư thế đứng đơn giản, tay chuyển động chậm và thở sâu. Bài quen thuộc nhất là Bát đoạn cẩm, chỉ có tám động tác."
+    why: "Động tác dễ nhớ và không đòi hỏi nền thể lực. Bạn có thể tập đầu ngày, lúc nghỉ giữa giờ, hoặc hôm nào người ít năng lượng."
+    videoTitle: "Bát đoạn cẩm tập theo cho người mới (tiếng Anh)"
+    sessions: ["Đứng chùng gối, hai tay vòng trước ngực 1 phút, nghỉ, lặp lại 3 lần.", "Hít vào đưa hai tay lên cao, thở ra hạ xuống, 8 lần.", "Học hai động tác đầu của Bát đoạn cẩm."]
+    fits: ["Mới tập hoặc tập lại sau thời gian nghỉ", "Muốn chậm lại và thở sâu", "Chỉ có 10 phút"]
+    cautions: ["Muốn buổi tập nặng, ra nhiều mồ hôi", "Định tập thay cho chữa bệnh: khí công không thay được thuốc và bác sĩ"]

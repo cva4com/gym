@@ -1,0 +1,13 @@
+---
+import Pic from './Pic.astro';
+import { t } from '../i18n/ui';
+import { href } from '../lib/url';
+import type { Post } from '../lib/posts';
+const { post, lang } = Astro.props as { post: Post; lang: string };
+const d = post.data, tx = post.body.data;
+---
+<a class="card row-m" href={href(lang, `blog/${post.id}`)} data-k={`${d.category}${d.youtube ? ' video' : ''}`} data-search={post.search}>
+  <Pic fig={d.figure}>{d.youtube && <span class="dur" aria-hidden="true">▶</span>}</Pic>
+  <div class="cbody"><span class="tag">{t(lang, `bl.c.${d.category}`)}</span><h3>{tx.title}</h3><span class="meta">{t(lang, 'bl.read', { n: post.minutes })}{d.youtube && ` · ${t(lang, 'bl.hasVideo')}`}</span></div>
+</a>
+<style>.dur{position:absolute;inset-inline-end:10px;bottom:10px;background:rgba(15,17,21,.82);color:#fff;border-radius:6px;padding:2px 8px;font-size:12px}</style>
