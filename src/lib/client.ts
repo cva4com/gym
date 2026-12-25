@@ -1,4 +1,4 @@
-// Script dùng chung trên mọi trang: đổi theme, đổi ngôn ngữ, đổi hình nam/nữ.
+// Script dùng chung trên mọi trang: đổi theme, đổi ngôn ngữ, đổi hình nam/nữ, đổi mẫu 3D.
 const d = document.documentElement;
 document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]').forEach((b) => {
   b.addEventListener('click', () => {
@@ -21,4 +21,13 @@ function setSex(sex: string) {
 }
 document.querySelectorAll<HTMLButtonElement>('[data-sex-btn]').forEach((b) => b.addEventListener('click', () => setSex(b.dataset.sexBtn!)));
 setSex(d.dataset.sex || 'm');
+function setModel(model: string) {
+  d.dataset.model = model;
+  document.querySelectorAll<HTMLButtonElement>('[data-model-btn]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.modelBtn === model)));
+}
+document.querySelectorAll<HTMLButtonElement>('[data-model-btn]').forEach((b) => b.addEventListener('click', () => {
+  setModel(b.dataset.modelBtn!);
+  try { localStorage.setItem('gymA4.model', b.dataset.modelBtn!); } catch {}
+}));
+setModel(d.dataset.model || 'classic');
 import './pwa';

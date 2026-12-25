@@ -12,6 +12,12 @@ export const SITE_CONFIG = {
   illustrations: '3d' as 'vector' | '3d',
   defaultSex: 'm' as 'm' | 'f',
   /**
+   * Mẫu người 3D ở trang chi tiết bài tập: 'classic' (xám) hoặc 'energy' (vàng). Người dùng đổi được bằng nút.
+   * Ảnh mẫu 'energy' đặt trong `energyDir`, tên file giống bộ 3d. Bài thiếu ảnh thì không hiện nút và dùng 'classic'.
+   */
+  defaultModel: 'classic' as 'classic' | 'energy',
+  energyDir: 'illustrations/3d-energy',
+  /**
    * Tài khoản affiliate (T17). Để trống = link mua là link tìm kiếm thường, không có hoa hồng và không gắn nhãn affiliate.
    *   amazonTags: { US: 'ma-20', GB: 'ma-21' }  mỗi quốc gia một mã Amazon Associates riêng
    *   wrap: { 'shopee:VN': 'https://.../deeplink?url={url}' }  mẫu deep link của mạng affiliate, {url} = link gốc
