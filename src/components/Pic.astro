@@ -10,7 +10,7 @@ import { path3d } from '../lib/illustration';
 import { asset } from '../lib/url';
 interface Props { fig: string; sex?: 'm' | 'f'; label?: string }
 const { fig, sex, label = '' } = Astro.props;
-/** Bài đi bộ và đạp xe chưa có hình 3D riêng: dùng tư thế tương ứng. */
+/** Bài đi bộ và đạp xe: nếu thiếu hình 3D riêng thì dùng tư thế tương ứng. */
 const POSE_FOR: Record<string, string> = { 'brisk-walk': 'walk', cycling: 'cycling' };
 const ex = fig.startsWith('pose:') ? undefined : (await allExercises()).find((e) => e.id === fig);
 const pose = fig.startsWith('pose:') ? fig.slice(5) : ex && !path3d(fig, ex.data.illustration) ? POSE_FOR[fig] : undefined;

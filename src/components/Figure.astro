@@ -10,7 +10,7 @@ import { path3d } from '../lib/illustration';
 import { asset } from '../lib/url';
 interface Props { view?: View; views?: View[]; primary?: string[]; secondary?: string[]; label?: string; slug?: string; animated?: boolean; override?: { style: 'vector' | '3d'; src?: string } }
 const { view = 'front', views, primary = [], secondary = [], label = '', slug, animated = false, override } = Astro.props;
-const src3d = slug ? path3d(slug, override) : null;
+const src3d = slug ? path3d(slug, override, !animated) : null;
 const vs = views ?? [view];
 ---
 {src3d ? (

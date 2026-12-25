@@ -20,12 +20,12 @@ const all = ['chest', 'shoulders', 'biceps', 'forearms', 'abs', 'quads', 'calves
     <div class="grid cols6" style="margin-bottom:32px">
       {MUSCLE_GROUPS.map((g) => (
         <a class="card mcard" href={href(lang, 'exercises') + `?muscle=${g.id}`}>
-          <div class="fig"><Figure view={g.view} primary={[g.id]} label={t(lang, `m.${g.id}` as any)} /></div>
+          <div class="fig"><Figure view={g.view} primary={[g.id]} slug={`muscle-${g.id}`} label={t(lang, `m.${g.id}` as any)} /></div>
           <b>{t(lang, `m.${g.id}` as any)}</b><span class="muted small">{t(lang, 'muscles.count', { n: n(g.id) })}</span>
         </a>
       ))}
       <a class="card mcard" href={href(lang, 'exercises')}>
-        <div class="fig"><Figure view="front" primary={all} label={t(lang, 'm.fullbody')} /></div>
+        <div class="fig"><Figure view="front" primary={all} slug="muscle-fullbody" label={t(lang, 'm.fullbody')} /></div>
         <b>{t(lang, 'm.fullbody')}</b><span class="muted small">{t(lang, 'muscles.count', { n: exs.length })}</span>
       </a>
     </div>

@@ -3,7 +3,8 @@ import type { AffiliateConfig } from '../lib/shop';
  * Cấu hình chung của Gym A4.
  * `illustrations` chọn bộ hình minh họa giải phẫu (AC-32):
  *   - 'vector': hình vector tự vẽ (0 đồng)
- *   - '3d'    : bộ hình 3D dựng bằng Blender, đặt tại public/illustrations/3d/{slug}-{sex}.webp (động) và {slug}-{sex}-poster.webp (tĩnh)
+ *   - '3d'    : bộ hình 3D dựng bằng Blender, đặt tại public/illustrations/3d/{slug}-{sex}.webp (động) và {slug}-{sex}-poster.webp (tĩnh);
+ *              hình nhóm cơ: public/illustrations/3d/muscle-{nhóm}-{sex}-poster.webp
  * Mỗi bài tập có thể ghi đè bằng trường `illustration` trong file nội dung.
  * Bài chưa có hình 3D sẽ tự dùng hình vector.
  */
