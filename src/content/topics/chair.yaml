@@ -1,0 +1,20 @@
+figure: chair-squat
+order: 7
+groups:
+  - [chair-squat, chair-thoracic-extension, seated-cat-cow, chair-hip-abduction, bench-dip, step-up, single-leg-chair-squat]
+  - [desk-push-up, desk-lat-stretch, inverted-row]
+i18n:
+  en:
+    title: Exercises with a table or chair
+    short: Table and chair
+    lead: Furniture you already have is enough for a full session. Choose a sturdy chair without wheels and push it against a wall.
+    facts: [Home or office]
+    stop: you feel sharp pain in a joint, or the furniture slides, wobbles or creaks.
+    groups: [With a chair, With a table]
+  vi:
+    title: Bài tập với bàn và ghế
+    short: Bàn và ghế
+    lead: Bàn ghế sẵn có là đủ cho một buổi tập. Hãy chọn ghế chắc chắn, không có bánh xe và đặt sát tường.
+    facts: [Ở nhà hoặc văn phòng]
+    stop: đau nhói ở khớp. Dừng ngay nếu bàn ghế bị trượt, lung lay hoặc kêu cọt kẹt.
+    groups: [Với ghế, Với bàn]

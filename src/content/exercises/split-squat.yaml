@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [hamstrings, calves]
+level: beginner
+minutes: 4
+sets: { beginner: "2 × 8 each leg", intermediate: "3 × 12 each leg" }
+order: 109
+i18n:
+  en:
+    title: "Split squat"
+    summary: "Like a lunge, but your feet stay in place, so it is easier to balance."
+    steps:
+      - "Take a long step forward and keep both feet where they are."
+      - "Lift your back heel and stand tall."
+      - "Bend both knees and lower straight down until the back knee is just above the floor."
+      - "Press through the front foot to rise. Finish all reps, then switch legs."
+    mistakes:
+      - "Front knee caving inward"
+      - "Feet on one line, which makes you wobble"
+    easier: "Hold the back of a chair"
+    harder: "Hold dumbbells, or slow down the lowering"
+  vi:
+    title: "Chùng chân tại chỗ"
+    summary: "Giống lunge nhưng hai chân giữ nguyên vị trí nên dễ giữ thăng bằng hơn."
+    steps:
+      - "Bước một chân dài ra trước rồi giữ nguyên vị trí hai chân."
+      - "Nhấc gót chân sau, đứng thẳng lưng."
+      - "Gập cả hai gối và hạ thẳng người xuống đến khi gối sau gần chạm sàn."
+      - "Ấn bàn chân trước để đứng lên. Làm đủ số lần rồi đổi chân."
+    mistakes:
+      - "Gối trước đổ vào trong"
+      - "Hai bàn chân nằm trên một đường thẳng nên dễ mất thăng bằng"
+    easier: "Vịn lưng ghế khi tập"
+    harder: "Cầm tạ đơn hoặc hạ người chậm hơn"

@@ -1,0 +1,66 @@
+---
+// Vòng thở đếm nhịp ở trang bài thở (kế hoạch 003, AC-7). `beats`: giây hít vào, giữ, thở ra, nghỉ.
+import { t } from '../i18n/ui';
+const { lang, beats } = Astro.props as { lang: string; beats: number[] };
+const [i, hold, o, rest] = beats;
+const names = ['br.in', 'br.hold', 'br.out', 'br.rest'] as const;
+const text = { beats, names: names.map((k) => t(lang, k)), ready: t(lang, 'br.ready'), done: t(lang, 'br.done'), start: t(lang, 'br.start'), stop: t(lang, 'br.stop'), left: t(lang, 'br.left') };
+---
+<div class="card br" id="breath" data-text={JSON.stringify(text)}>
+  <h3>{t(lang, 'br.title')}</h3>
+  <div class="ring"><div class="c"></div><div class="tx"><b data-phase>{text.ready}</b><span data-sec>{beats.filter(Boolean).join(' · ')}</span></div></div>
+  <div class="chips mid" data-minutes role="group" aria-label={t(lang, 'br.title')}>
+    {[1, 3, 5].map((n) => <button class="pill" type="button" data-f={n} aria-pressed={n === 1 ? 'true' : 'false'}>{t(lang, 'br.min', { n })}</button>)}
+  </div>
+  {hold + rest > 0 && <label class="chk"><input type="checkbox" data-nohold /> {t(lang, 'br.noHold', { a: i, b: o })}</label>}
+  <label class="chk"><input type="checkbox" data-sound checked /> {t(lang, 'br.sound')}</label>
+  <button class="btn primary" type="button" data-go>{text.start}</button>
+  <p class="muted small" data-left></p>
+</div>
+<script>
+  import { onPick } from '../lib/filter';
+  const box = document.getElementById('breath')!;
+  const text = JSON.parse(box.dataset.text!) as { beats: number[]; names: string[]; ready: string; done: string; start: string; stop: string; left: string };
+  const el = <T extends HTMLElement = HTMLElement>(k: string) => box.querySelector<T>(`[data-${k}]`)!;
+  const phase = el('phase'), sec = el('sec'), left = el('left'), go = el('go'), circle = box.querySelector<HTMLElement>('.c')!;
+  const noHold = box.querySelector<HTMLInputElement>('[data-nohold]'), sound = el<HTMLInputElement>('sound');
+  let actx: AudioContext | undefined, timer = 0, minutes = 1;
+  const beats = () => text.beats.map((s, i) => ({ s: noHold?.checked && i % 2 ? 0 : s, i })).filter((b) => b.s > 0);
+  function beep() { try { const o = actx!.createOscillator(), g = actx!.createGain(); o.frequency.value = 660; g.gain.value = .15; o.connect(g); g.connect(actx!.destination); o.start(); o.stop(actx!.currentTime + .5); } catch {} }
+  function size(big: boolean, s: number) { circle.style.transitionDuration = `${s}s`; circle.style.transform = `scale(${big ? 1 : .55})`; }
+  function stop(label = text.ready) {
+    clearInterval(timer); timer = 0;
+    go.textContent = text.start; phase.textContent = label; sec.textContent = beats().map((b) => b.s).join(' · '); left.textContent = ''; size(false, .4);
+  }
+  function start() {
+    // Tính theo đồng hồ thật để không lệch nhịp khi trình duyệt làm chậm bộ đếm.
+    const list = beats(), cycle = list.reduce((n, b) => n + b.s, 0), total = minutes * 60, t0 = performance.now();
+    let shown = -1;
+    if (sound.checked) try { actx ??= new AudioContext(); actx.resume(); } catch {}
+    go.textContent = text.stop;
+    const tick = () => {
+      const now = Math.floor((performance.now() - t0) / 1000);
+      if (now === shown) return;
+      if (now >= total) { stop(text.done); if (sound.checked) beep(); return; }
+      let at = now % cycle, k = 0;
+      while (at >= list[k].s) at -= list[k++].s;
+      const b = list[k], rest = total - now;
+      if (at === 0 || shown < 0) { phase.textContent = text.names[b.i]; size(b.i < 2, b.s); }
+      sec.textContent = String(b.s - at);
+      left.textContent = text.left.replace('{t}', `${Math.floor(rest / 60)}:${String(rest % 60).padStart(2, '0')}`);
+      shown = now;
+    };
+    tick(); timer = window.setInterval(tick, 100);
+  }
+  go.addEventListener('click', () => (timer ? stop() : start()));
+  noHold?.addEventListener('change', () => stop());
+  onPick(el('minutes'), (n) => { minutes = Number(n); stop(); });
+</script>
+<style>
+  .br{padding:18px;margin:16px 0}.ring{position:relative;height:230px;display:grid;place-items:center}
+  .c{width:200px;height:200px;border-radius:50%;background:var(--accent-soft);border:3px solid var(--accent);transform:scale(.55);transition:transform .4s linear}
+  .tx{position:absolute;text-align:center;display:grid}.tx b{font-size:19px}.tx span{color:var(--muted)}
+  .mid{justify-content:center;margin-bottom:12px}.chk{display:flex;gap:8px;align-items:center;justify-content:center;font-size:14px;padding:3px 0;cursor:pointer}.chk input{accent-color:var(--brand);width:16px;height:16px}
+  .br .btn{width:100%;justify-content:center;margin-top:12px}.br p{text-align:center;margin:8px 0 0;min-height:1.55em}
+  @media (prefers-reduced-motion:reduce){.c{transform:scale(.8)!important}}
+</style>

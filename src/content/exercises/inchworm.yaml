@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [abs, hamstrings]
+secondary: [shoulders, chest]
+level: beginner
+minutes: 3
+sets: { beginner: "2 × 5", intermediate: "3 × 8" }
+order: 145
+i18n:
+  en:
+    title: "Inchworm"
+    summary: "Fold down and walk your hands out to a plank. A warm-up that stretches and strengthens at once."
+    steps:
+      - "Stand tall, then bend forward and place your hands on the floor."
+      - "Walk your hands forward in small steps until you reach a plank."
+      - "Hold for one second with your body straight."
+      - "Walk your hands back to your feet and stand up."
+    mistakes:
+      - "Letting your hips sag in the plank"
+      - "Taking steps that are too big"
+    easier: "Bend your knees as much as you need"
+    harder: "Add a push-up in the plank"
+  vi:
+    title: "Sâu đo"
+    summary: "Cúi người rồi bò tay ra thành plank, vừa giãn cơ vừa tập sức mạnh khi khởi động."
+    steps:
+      - "Đứng thẳng rồi cúi người, đặt hai tay xuống sàn."
+      - "Bò tay ra trước từng bước nhỏ đến khi thành tư thế plank."
+      - "Giữ một giây, thân người thẳng."
+      - "Bò tay về gần chân rồi đứng lên."
+    mistakes:
+      - "Võng hông khi ở tư thế plank"
+      - "Bước tay quá dài"
+    easier: "Gập gối bao nhiêu tùy ý"
+    harder: "Thêm một lần hít đất ở tư thế plank"

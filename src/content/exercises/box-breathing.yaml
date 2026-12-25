@@ -1,0 +1,37 @@
+kind: breath
+places: [home, office]
+equipment: [none]
+primary: []
+secondary: []
+level: beginner
+minutes: 3
+sets: { beginner: "1 × 1 min", intermediate: "1 × 5 min" }
+breath: [4, 4, 4, 4]
+order: 127
+i18n:
+  en:
+    title: "Box breathing"
+    summary: "Four equal counts that slow your breathing, handy for a short break."
+    steps:
+      - "Sit tall with both feet on the floor and relaxed shoulders."
+      - "Breathe in through your nose for 4 seconds and let your belly rise."
+      - "Hold for 4 seconds without tensing your neck or shoulders."
+      - "Breathe out slowly for 4 seconds, then rest for 4 seconds before the next breath."
+    mistakes:
+      - "Tensing while you hold"
+      - "Carrying on when you feel dizzy"
+    easier: "Skip the holds: 4 seconds in, 4 seconds out"
+    harder: "Practise for 5 minutes"
+  vi:
+    title: "Thở hộp"
+    summary: "Bốn nhịp đều nhau giúp bạn thở chậm lại, hợp lúc nghỉ giữa giờ."
+    steps:
+      - "Ngồi thẳng lưng, hai chân chạm sàn, vai thả lỏng."
+      - "Hít vào bằng mũi trong 4 giây, để bụng phồng ra."
+      - "Giữ hơi 4 giây, không gồng cổ và vai."
+      - "Thở ra chậm 4 giây, rồi nghỉ 4 giây trước nhịp tiếp theo."
+    mistakes:
+      - "Gồng người khi giữ hơi"
+      - "Vẫn cố tập khi thấy chóng mặt"
+    easier: "Bỏ nhịp giữ: 4 giây vào, 4 giây ra"
+    harder: "Tập trong 5 phút"

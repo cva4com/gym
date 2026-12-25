@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [back]
+secondary: [abs, glutes]
+level: beginner
+minutes: 1
+sets: { beginner: "2 × 6", intermediate: "3 × 10" }
+order: 121
+i18n:
+  en:
+    title: "Standing back extension"
+    summary: "A quick backward bend after sitting for a long time."
+    steps:
+      - "Stand with your feet hip-width apart and hands on the back of your hips."
+      - "Squeeze your glutes lightly."
+      - "Push your hips forward a little and lean back slowly."
+      - "Pause for one breath, then stand up straight."
+    mistakes:
+      - "Going back too far or too fast"
+      - "Letting your head drop back"
+    easier: "Lean back only a few centimetres, next to a wall"
+    harder: "Pause for three breaths"
+  vi:
+    title: "Đứng ngửa lưng"
+    summary: "Ngửa lưng nhanh gọn sau khi ngồi lâu."
+    steps:
+      - "Đứng hai chân rộng bằng hông, hai tay chống sau hông."
+      - "Siết nhẹ mông."
+      - "Đẩy hông ra trước một chút và từ từ ngửa người ra sau."
+      - "Dừng một nhịp thở rồi đứng thẳng lại."
+    mistakes:
+      - "Ngửa quá xa hoặc quá nhanh"
+      - "Thả đầu ra sau"
+    easier: "Chỉ ngửa vài centimet, đứng cạnh tường"
+    harder: "Dừng ba nhịp thở"

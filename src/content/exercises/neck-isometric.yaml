@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [traps]
+secondary: [back]
+level: beginner
+minutes: 1
+sets: { beginner: "2 × 5 s", intermediate: "3 × 10 s" }
+order: 115
+i18n:
+  en:
+    title: "Neck press into hand"
+    summary: "Your head and hand push against each other without moving. It strengthens the neck gently."
+    steps:
+      - "Sit tall and place one palm on your forehead."
+      - "Press your head lightly into your hand while your hand resists, so nothing moves."
+      - "Hold and keep breathing."
+      - "Repeat with your hand on each side, then behind your head."
+    mistakes:
+      - "Pressing with full strength"
+      - "Holding your breath"
+    easier: "Press with about a quarter of your strength"
+    harder: "Add one more round in each direction"
+  vi:
+    title: "Ép đầu vào tay"
+    summary: "Đầu và tay đẩy vào nhau nhưng không di chuyển, giúp cổ khỏe lên nhẹ nhàng."
+    steps:
+      - "Ngồi thẳng lưng, đặt một lòng bàn tay lên trán."
+      - "Ép nhẹ đầu vào tay, tay giữ lại để đầu không di chuyển."
+      - "Giữ và vẫn thở đều."
+      - "Làm tương tự với tay đặt ở từng bên đầu, rồi sau đầu."
+    mistakes:
+      - "Ép hết sức"
+      - "Nín thở"
+    easier: "Chỉ ép khoảng một phần tư sức"
+    harder: "Thêm một lượt cho mỗi hướng"

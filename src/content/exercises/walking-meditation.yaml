@@ -1,0 +1,36 @@
+kind: breath
+places: [home, office, outdoor]
+equipment: [none]
+primary: []
+secondary: []
+level: beginner
+minutes: 5
+sets: { beginner: "1 × 3 min", intermediate: "1 × 10 min" }
+order: 131
+i18n:
+  en:
+    title: "Walking meditation"
+    summary: "Walk slowly and feel every step. Good if sitting still is hard for you."
+    steps:
+      - "Choose a safe, flat path of about ten steps, away from traffic."
+      - "Fold your hands in front of your belly and look a few metres ahead."
+      - "Step slowly: feel your heel land, then the whole foot, then the toes lift."
+      - "At the end, stop for one breath, turn around and walk back."
+    mistakes:
+      - "Looking at your phone"
+      - "Walking so slowly that you lose balance"
+    easier: "Walk at your normal pace"
+    harder: "Match each step to one breath"
+  vi:
+    title: "Thiền đi bộ"
+    summary: "Đi thật chậm và cảm nhận từng bước, hợp với người khó ngồi yên."
+    steps:
+      - "Chọn một đoạn đường phẳng, an toàn, dài khoảng mười bước, xa xe cộ."
+      - "Hai tay đặt trước bụng, mắt nhìn về trước vài mét."
+      - "Bước chậm: cảm nhận gót chạm đất, rồi cả bàn chân, rồi mũi chân nhấc lên."
+      - "Hết đoạn thì dừng một nhịp thở, quay lại và đi tiếp."
+    mistakes:
+      - "Nhìn điện thoại"
+      - "Đi chậm đến mức mất thăng bằng"
+    easier: "Đi với tốc độ bình thường"
+    harder: "Mỗi bước đi cùng một nhịp thở"

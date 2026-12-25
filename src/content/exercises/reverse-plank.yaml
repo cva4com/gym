@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [glutes, back]
+secondary: [hamstrings, triceps, shoulders]
+level: intermediate
+minutes: 2
+sets: { beginner: "3 × 15 s", intermediate: "3 × 40 s" }
+order: 105
+i18n:
+  en:
+    title: "Reverse plank"
+    summary: "A face-up plank that opens your chest and works the whole back of your body."
+    steps:
+      - "Sit with your legs straight and your hands on the floor behind you, under your shoulders."
+      - "Press through your hands and heels and lift your hips."
+      - "Make a straight line from shoulders to heels, chest open."
+      - "Hold while breathing slowly, then lower your hips with control."
+    mistakes:
+      - "Hips dropping toward the floor"
+      - "Shrugging your shoulders toward your ears"
+    easier: "Bend your knees and keep your feet flat"
+    harder: "Lift one leg at a time"
+  vi:
+    title: "Plank ngửa"
+    summary: "Plank mặt hướng lên trần, giúp mở ngực và tập toàn bộ mặt sau cơ thể."
+    steps:
+      - "Ngồi duỗi thẳng chân, hai tay chống xuống sàn phía sau, ngay dưới vai."
+      - "Ấn bàn tay và gót chân xuống sàn để nâng hông lên."
+      - "Giữ người thẳng từ vai đến gót, ngực mở."
+      - "Thở chậm khi giữ, rồi hạ hông xuống có kiểm soát."
+    mistakes:
+      - "Hông chùng xuống sàn"
+      - "Rụt vai lên sát tai"
+    easier: "Gập gối, đặt cả bàn chân xuống sàn"
+    harder: "Nâng từng chân một"

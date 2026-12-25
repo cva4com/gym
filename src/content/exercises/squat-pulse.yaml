@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [hamstrings, abs]
+level: intermediate
+minutes: 3
+sets: { beginner: "3 × 15 s", intermediate: "3 × 30 s" }
+order: 110
+i18n:
+  en:
+    title: "Squat pulse"
+    summary: "Small bounces at the bottom of a squat keep your legs working without a break."
+    steps:
+      - "Lower into a squat until your thighs are close to parallel with the floor."
+      - "Rise only a few centimetres, then sink back down."
+      - "Keep your chest up, heels down and the movement small."
+      - "Stand up when the time is over."
+    mistakes:
+      - "Heels lifting off the floor"
+      - "Standing up too far between pulses"
+    easier: "Stay a little higher in the squat"
+    harder: "Hold a weight at your chest"
+  vi:
+    title: "Squat nhún"
+    summary: "Nhún nhẹ ở vị trí thấp của squat để cơ chân làm việc liên tục."
+    steps:
+      - "Hạ xuống tư thế squat đến khi đùi gần song song với sàn."
+      - "Nâng người lên chỉ vài centimet rồi hạ xuống lại."
+      - "Giữ ngực thẳng, gót chạm sàn, biên độ nhỏ."
+      - "Hết giờ thì đứng thẳng lên."
+    mistakes:
+      - "Gót chân nhấc khỏi sàn"
+      - "Đứng lên quá cao giữa các lần nhún"
+    easier: "Giữ người cao hơn một chút"
+    harder: "Ôm thêm vật nặng trước ngực"

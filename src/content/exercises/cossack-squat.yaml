@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [hamstrings, abs]
+level: intermediate
+minutes: 4
+sets: { beginner: "2 × 5 each side", intermediate: "3 × 10 each side" }
+order: 111
+i18n:
+  en:
+    title: "Cossack squat"
+    summary: "A deep side-to-side squat that builds leg strength and hip mobility together."
+    steps:
+      - "Stand with your feet very wide."
+      - "Shift your weight to one side and bend that knee, keeping its heel down."
+      - "Let the other leg straighten and its toes point up."
+      - "Push back to the middle and repeat on the same side, then switch."
+    mistakes:
+      - "Heel of the bent leg lifting"
+      - "Forcing the depth when your hips feel stiff"
+    easier: "Hold a door frame or go less deep"
+    harder: "Hold a weight in front of your chest"
+  vi:
+    title: "Squat một bên"
+    summary: "Squat sâu sang từng bên, vừa khỏe chân vừa giúp hông linh hoạt."
+    steps:
+      - "Đứng hai chân mở thật rộng."
+      - "Dồn trọng lượng sang một bên và gập gối bên đó, gót vẫn chạm sàn."
+      - "Chân còn lại duỗi thẳng, mũi chân hướng lên."
+      - "Đẩy người về giữa, làm đủ số lần một bên rồi đổi bên."
+    mistakes:
+      - "Gót chân bên gập bị nhấc lên"
+      - "Cố xuống sâu khi hông còn cứng"
+    easier: "Vịn khung cửa hoặc xuống nông hơn"
+    harder: "Ôm thêm vật nặng trước ngực"

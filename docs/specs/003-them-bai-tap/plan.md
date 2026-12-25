@@ -1,6 +1,6 @@
 # Plan: 003 — Thêm bài tập mới
 
-- Model lập Plan: Opus 5.6 · Trạng thái: Đang lập (chờ duyệt)
+- Model lập Plan: Opus 5.6 · Trạng thái: Đang triển khai
 - Đồng bộ với spec: CR-1
 
 ## Thiết kế
@@ -23,6 +23,16 @@ Mỗi đợt dùng được ngay. Trong một đợt, việc render chia thành 
 | | **Tổng** | **83** | **5,8 giờ** | **100 MB** |
 
 Cách tính: 16 hoặc 25 khung cho bài động, 1 khung cho bài tĩnh, nhân 2 người mẫu, theo tốc độ đã đo ở kế hoạch 002 (3,3 giây/khung mẫu Cổ điển, 4,1 giây/khung mẫu Năng lượng). Chỉ làm mẫu Cổ điển thì còn khoảng 2,6 giờ.
+
+### Tiến độ theo đợt
+| Đợt | Công việc | Dự kiến | Bắt đầu | Kết thúc | Trạng thái |
+|---|---|---|---|---|---|
+| 1a | T2–T5: giao diện; 6 bài Plank | 25 phút | 2026-12-25 15:51 | 2026-12-25 16:12 | ✅ Hoàn thành |
+| 1b | 7 bài Squat | 25 phút | 2026-12-25 16:12 | 2026-12-25 16:39 | ✅ Hoàn thành |
+| 2 | Văn phòng, thở và thiền (18 bài), chia 3 lượt | 75 phút | 2026-12-25 16:39 | 2026-12-25 17:21 | ✅ Hoàn thành |
+| 3 | Yoga, trẻ em, tuổi đang lớn (20 bài), chia 3 lượt | 75 phút | 2026-12-25 17:21 | 2026-12-25 18:00 | ✅ Hoàn thành |
+| 4 | Dây kháng lực, bàn ghế, đồ trong nhà (21 bài), chia 5 lượt | 130 phút | 2026-12-25 18:00 | | 🔄 Đang làm |
+| 5 | Vận động sàn, chùy, ngoài trời, HYROX (11 bài), 15 cách tập, chia 3 lượt | 75 phút | | | ⬜ Chưa làm |
 
 ### Trang chủ đề
 | Chủ đề | Bài mới | Bài đã có, dùng lại | Tổng | Hiện trên web |
@@ -198,27 +208,27 @@ Gyrotonic, Animal Flow, HYROX và Kangoo Jumps là tên thương hiệu: chỉ d
 - **AC:** AC-4, AC-5, AC-6, AC-7, AC-9 · **Công sức:** 2 · **Phụ thuộc:** —
 - **Mô tả:** M1–M4 ở mục Mockup trong spec.
 - **Tiêu chí hoàn thành:** bạn duyệt mockup.
-- **Trạng thái:** ⏸ Chờ duyệt
+- **Trạng thái:** ✅ Hoàn thành
 #### T2. Mở rộng dữ liệu bài tập và tạo lịch tập `[SONNET]`
 - **AC:** AC-6, AC-8, AC-14 · **Công sức:** 3 · **Phụ thuộc:** T1
 - **Mô tả:** thêm `kind: 'breath'`, trường `breath` (danh sách nhịp giây), 5 dụng cụ mới và nhãn en/vi; bài thở được để trống `primary`. Sửa `planner.ts` để chỉ nhận bài `workout` (hiện chỉ loại `stretch` nên bài thở sẽ lọt vào lịch). Thêm dụng cụ mới vào danh sách `gear` của trang tạo lịch.
 - **Tiêu chí hoàn thành:** 60 bài cũ qua kiểm tra dữ liệu, test tạo lịch cũ không đổi kết quả.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T3. Trang chủ đề và khu chủ đề trong Thư viện `[SONNET]`
 - **AC:** AC-4, AC-5, AC-11 · **Công sức:** 5 · **Phụ thuộc:** T2
 - **Mô tả:** collection `topics` (mỗi chủ đề một file YAML gồm nhóm con, danh sách bài, giới thiệu, dấu hiệu dừng tập, nguồn, `sensitive`, `reviewed`); trang `exercises/topics/[slug]`; khu chủ đề ở trang Thư viện. Ẩn bản nháp bằng `lib/review.ts` đang có. Chủ đề chỉ liệt kê bài đã có file, nên mỗi đợt tự dài thêm.
 - **Tiêu chí hoàn thành:** khớp M1, M2; chủ đề chưa duyệt không có trong bản build.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T4. Vòng thở đếm nhịp `[SONNET]`
 - **AC:** AC-7 · **Công sức:** 3 · **Phụ thuộc:** T2
 - **Mô tả:** component `BreathGuide.astro` ở trang chi tiết, chỉ hiện khi bài có `breath`. Tắt chuyển động khi máy bật giảm chuyển động, vẫn hiện chữ và số. Bài thở ẩn dòng Cơ chính và chú thích màu cơ.
 - **Tiêu chí hoàn thành:** khớp M3; chạy đúng nhịp và tự dừng.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T5. Thêm nhóm và nhãn cho Xu hướng `[SONNET]`
 - **AC:** AC-9, AC-10 · **Công sức:** 2 · **Phụ thuộc:** T1
 - **Mô tả:** thêm 3 giá trị `kind`, trường `coach` và nhãn; sửa test đang bắt buộc mỗi nhóm đúng 6 cách tập.
 - **Tiêu chí hoàn thành:** khớp M4; 12 cách tập cũ giữ nguyên.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 
 ### Phần Nội dung và hình, theo đợt
 #### T6. Đợt 1: tư thế 3D cho 13 bài Plank và Squat `[OPUS]`
@@ -226,57 +236,57 @@ Gyrotonic, Animal Flow, HYROX và Kangoo Jumps là tên thương hiệu: chỉ d
 - **Lý do cần Opus:** dựng tư thế cần suy luận không gian, sai thì phải render lại
 - **Mô tả:** dùng `@ex(...)` trong `exercises2.py`; xem ảnh tĩnh của từng bài trước khi render cả bộ.
 - **Tiêu chí hoàn thành:** không bài nào sai khớp, lơ lửng hay lệch dụng cụ.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T7. Đợt 1: nội dung, render, chép `[SONNET]`
 - **AC:** AC-1, AC-2, AC-3 · **Công sức:** 3 · **Phụ thuộc:** T2, T3, T6
 - **Mô tả:** viết en + vi, đổi tên bài `plank`, render hai mẫu (khoảng 0,9 giờ máy), đóng gói, chép.
 - **Tiêu chí hoàn thành:** test dữ liệu và test ảnh đạt.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T8. Đợt 2: tư thế 3D cho 18 bài Văn phòng, thở và thiền `[OPUS]`
 - **AC:** AC-2 · **Công sức:** 5 · **Phụ thuộc:** T6
 - **Lý do cần Opus:** như T6
 - **Mô tả:** bài thở cần chuyển động nhỏ ở ngực và bụng.
 - **Tiêu chí hoàn thành:** như T6.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T9. Đợt 2: nội dung, render, chép `[SONNET]`
 - **AC:** AC-1, AC-2 · **Công sức:** 3 · **Phụ thuộc:** T4, T8
 - **Mô tả:** viết en + vi, render (khoảng 1,1 giờ máy), chép.
 - **Tiêu chí hoàn thành:** như T7.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T10. Đợt 2: trang Văn phòng và Thở, có nguồn y khoa `[OPUS]`
 - **AC:** AC-5, AC-12, AC-13 · **Công sức:** 3 · **Phụ thuộc:** T3, T9
 - **Lý do cần Opus:** nội dung sức khỏe, sai sót gây hậu quả
 - **Mô tả:** viết lời giới thiệu, dấu hiệu cần đi khám, tìm thêm nguồn cho đầu gối; chương trình Cổ vai lưng 5 phút.
 - **Tiêu chí hoàn thành:** mỗi khẳng định về sức khỏe có nguồn.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T11. Đợt 3: tư thế 3D cho 20 bài Yoga, trẻ em, tuổi đang lớn `[OPUS]`
 - **AC:** AC-2 · **Công sức:** 8 · **Phụ thuộc:** T8
 - **Lý do cần Opus:** như T6
 - **Mô tả:** nhiều tư thế yoga có xoay và gập sâu.
 - **Tiêu chí hoàn thành:** như T6.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T12. Đợt 3: nội dung, render, chép `[SONNET]`
 - **AC:** AC-1, AC-2, AC-13 · **Công sức:** 3 · **Phụ thuộc:** T11
 - **Mô tả:** viết en + vi, render (khoảng 1,0 giờ máy), chương trình Yoga 15 phút, chép.
 - **Tiêu chí hoàn thành:** như T7.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T13. Đợt 3: trang Trẻ em, Tuổi đang lớn `[OPUS]`
 - **AC:** AC-5, AC-11, AC-12 · **Công sức:** 3 · **Phụ thuộc:** T3, T12
 - **Lý do cần Opus:** nội dung cho trẻ em và sức khỏe
 - **Mô tả:** 2 trang chủ đề và trang đối tượng Trẻ em; thêm bài mới vào trang Thanh thiếu niên đang có; đặt `sensitive: true`; sửa test đang bắt buộc đúng 6 đối tượng; soạn danh sách câu cần người chuyên môn duyệt.
 - **Tiêu chí hoàn thành:** không hiện trên bản build khi chưa duyệt.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T14. Đợt 4: tư thế 3D cho 21 bài Dây kháng lực, bàn ghế, đồ trong nhà `[OPUS]`
 - **AC:** AC-2 · **Công sức:** 8 · **Phụ thuộc:** T11
 - **Lý do cần Opus:** như T6, thêm dụng cụ mới
 - **Mô tả:** dựng thêm mini band, xô nước, thớt, balo; dây phải bám tay chân trong cả động tác.
 - **Tiêu chí hoàn thành:** như T6.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** 🔄 Đang làm
 #### T15. Đợt 4: nội dung, render, chép `[SONNET]`
 - **AC:** AC-1, AC-2, AC-13 · **Công sức:** 5 · **Phụ thuộc:** T14
 - **Mô tả:** viết en + vi, render (khoảng 2,0 giờ máy), 2 chương trình Mini band và Đồ trong nhà, chép. Ghi rõ: đổ ít nước trước, xô phải có quai chắc, bàn ghế không có bánh xe.
 - **Tiêu chí hoàn thành:** như T7.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** 🔄 Đang làm
 #### T16. Đợt 5: tư thế 3D cho 11 bài và 8 tư thế Xu hướng `[OPUS]`
 - **AC:** AC-2, AC-9 · **Công sức:** 5 · **Phụ thuộc:** T14
 - **Lý do cần Opus:** như T6, thêm dụng cụ mới
@@ -295,7 +305,18 @@ Gyrotonic, Animal Flow, HYROX và Kangoo Jumps là tên thương hiệu: chỉ d
 - **AC:** AC-1 → AC-14 · **Công sức:** 3 · **Phụ thuộc:** T7, T9, T10, T12, T13, T15, T17
 - **Mô tả:** build, chạy test, xem ở 1280, 390 và 360px; so mã băm sau khi chép.
 - **Tiêu chí hoàn thành:** test đạt, không tràn chữ.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** 🔄 Đang làm
+
+## Câu cần người chuyên môn duyệt (đợt 3)
+Ba trang dưới đây đang ẩn trên web. Xem bằng `npm run dev`. Duyệt xong trang nào thì thêm dòng `reviewed: true` vào file của trang đó.
+
+| Trang | File | Câu cần đọc kỹ |
+|---|---|---|
+| Bài tập cho trẻ em | `src/content/topics/kids.yaml` | "Từ 6 đến 12 tuổi"; "Vận động ít nhất 60 phút mỗi ngày"; "Chọn ba động tác, chơi mười phút"; "Dừng tập và đi khám nếu trẻ đau ngực, ngất, khó thở kéo dài, hoặc khớp sưng đau sau khi ngã" |
+| Bài tập cho tuổi đang lớn | `src/content/topics/growth.yaml` | "Bật nhảy, treo xà và vươn người giúp xương và cơ khỏe, giữ dáng thẳng"; "Chiều cao khi trưởng thành chủ yếu do di truyền, dinh dưỡng, giấc ngủ và sức khỏe"; "Các nghiên cứu chúng tôi đã đọc không cho thấy bài tập nào làm người cao hơn"; "đau gối, gót chân hoặc lưng kéo dài hơn một tuần" |
+| Vận động cùng trẻ 6 đến 12 tuổi | `src/content/audiences/children.yaml` | "Tập cho cơ và xương 3 ngày mỗi tuần"; số hiệp và thời gian của 9 động tác; mục Nên và Không nên |
+
+Trang Thanh thiếu niên đang hiện trên web có thêm nhóm "Bật nhảy tốt hơn" (nhảy dây 3 × 30 giây, bật xa tại chỗ 3 × 4, nhảy qua vạch 3 × 20 giây), cũng nên nhờ đọc lại.
 
 ## Phát hiện thêm (chưa sửa, cần xác nhận)
 Không có.

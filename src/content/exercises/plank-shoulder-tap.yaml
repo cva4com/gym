@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [abs]
+secondary: [shoulders, triceps]
+level: intermediate
+minutes: 3
+sets: { beginner: "3 × 8 each side", intermediate: "3 × 15 each side" }
+order: 102
+i18n:
+  en:
+    title: "Plank shoulder tap"
+    summary: "Lift one hand at a time while your hips stay still. It trains your core to resist twisting."
+    steps:
+      - "Start in a high plank with your feet wider than your hips."
+      - "Shift a little weight to one hand without tilting your hips."
+      - "Lift the other hand, touch the opposite shoulder, then put it back down softly."
+      - "Switch hands and keep a slow, even rhythm."
+    mistakes:
+      - "Hips rocking from side to side"
+      - "Rushing so the hands slap the floor"
+    easier: "Tap with your knees on the floor"
+    harder: "Bring your feet closer together"
+  vi:
+    title: "Plank chạm vai"
+    summary: "Nhấc từng tay trong khi hông giữ yên, giúp cơ trung tâm chống lại lực xoay."
+    steps:
+      - "Vào tư thế plank thẳng tay, hai chân mở rộng hơn hông."
+      - "Dồn nhẹ trọng lượng sang một tay nhưng không nghiêng hông."
+      - "Nhấc tay còn lại chạm vai đối diện rồi đặt xuống nhẹ nhàng."
+      - "Đổi tay, giữ nhịp chậm và đều."
+    mistakes:
+      - "Hông lắc qua lắc lại"
+      - "Làm quá nhanh, tay đập xuống sàn"
+    easier: "Chống hai gối xuống sàn khi chạm vai"
+    harder: "Khép hai chân gần nhau hơn"

@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office]
+equipment: [bench]
+primary: [back]
+secondary: [shoulders, abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 8", intermediate: "3 × 10" }
+order: 119
+i18n:
+  en:
+    title: "Upper back extension on a chair"
+    summary: "Lean your upper back over the chair to undo hours of rounding forward."
+    steps:
+      - "Sit on a sturdy chair without wheels, with your back touching the backrest."
+      - "Place your hands behind your head to support your neck."
+      - "Lean your upper back slowly over the top of the backrest and lift your chest."
+      - "Pause for one breath, then come back up."
+    mistakes:
+      - "Bending only at your neck"
+      - "Using a chair that can tip over"
+    easier: "Cross your arms on your chest and lean back less"
+    harder: "Pause for three breaths at the end"
+  vi:
+    title: "Ngửa lưng trên với ghế"
+    summary: "Ngửa lưng trên qua lưng ghế để bù lại nhiều giờ ngồi khom."
+    steps:
+      - "Ngồi trên ghế chắc chắn, không có bánh xe, lưng chạm lưng ghế."
+      - "Đặt hai tay sau đầu để đỡ cổ."
+      - "Từ từ ngửa lưng trên qua mép trên lưng ghế và mở ngực."
+      - "Dừng một nhịp thở rồi ngồi thẳng lại."
+    mistakes:
+      - "Chỉ ngửa cổ"
+      - "Dùng ghế dễ bị lật"
+    easier: "Khoanh tay trước ngực và ngửa ít hơn"
+    harder: "Dừng ba nhịp thở ở cuối động tác"

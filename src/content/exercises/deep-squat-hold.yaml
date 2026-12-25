@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [glutes, quads]
+secondary: [calves, back]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 15 s", intermediate: "3 × 45 s" }
+order: 112
+i18n:
+  en:
+    title: "Deep squat hold"
+    summary: "Rest in a full squat to loosen stiff hips and ankles."
+    steps:
+      - "Stand with your feet a little wider than your shoulders, toes turned out."
+      - "Lower all the way down with your heels on the floor."
+      - "Put your elbows inside your knees and press your palms together."
+      - "Keep your back long, breathe slowly and hold."
+    mistakes:
+      - "Heels lifting off the floor"
+      - "Staying when your knees hurt"
+    easier: "Put a folded towel under your heels or hold a table leg"
+    harder: "Shift gently from side to side"
+  vi:
+    title: "Giữ ngồi xổm"
+    summary: "Ngồi xổm hết tầm để hông và cổ chân bớt cứng."
+    steps:
+      - "Đứng hai chân rộng hơn vai một chút, mũi chân xoay ra ngoài."
+      - "Hạ người xuống hết tầm, gót chân vẫn chạm sàn."
+      - "Đặt khuỷu tay phía trong hai gối, chắp hai lòng bàn tay."
+      - "Giữ lưng dài, thở chậm và giữ yên."
+    mistakes:
+      - "Gót chân nhấc khỏi sàn"
+      - "Vẫn cố giữ khi đau gối"
+    easier: "Kê khăn gấp dưới gót hoặc vịn chân bàn"
+    harder: "Dồn trọng lượng nhẹ nhàng sang hai bên"

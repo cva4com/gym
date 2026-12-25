@@ -1,0 +1,36 @@
+kind: breath
+places: [home]
+equipment: [none]
+primary: []
+secondary: []
+level: beginner
+minutes: 8
+sets: { beginner: "1 × 5 min", intermediate: "1 × 15 min" }
+order: 130
+i18n:
+  en:
+    title: "Lying body scan"
+    summary: "Lie down and relax your body part by part, from your feet to your head."
+    steps:
+      - "Lie on your back with your arms and legs slightly apart, palms up."
+      - "Bring your attention to your feet and let them go heavy."
+      - "Move slowly up: legs, hips, belly, chest, arms, face."
+      - "At the end, wiggle your fingers and toes, roll to one side and sit up slowly."
+    mistakes:
+      - "Rushing through each part"
+      - "Standing up too quickly"
+    easier: "Put a pillow under your knees"
+    harder: "Spend three breaths on each part"
+  vi:
+    title: "Nằm thư giãn quét cơ thể"
+    summary: "Nằm xuống và thả lỏng từng phần cơ thể, từ bàn chân lên đầu."
+    steps:
+      - "Nằm ngửa, tay chân hơi mở, lòng bàn tay hướng lên."
+      - "Chú ý vào bàn chân và để chúng nặng dần."
+      - "Chuyển chậm lên trên: chân, hông, bụng, ngực, tay, mặt."
+      - "Cuối cùng cử động ngón tay ngón chân, nghiêng người sang một bên rồi ngồi dậy từ từ."
+    mistakes:
+      - "Lướt nhanh qua từng phần"
+      - "Đứng dậy quá nhanh"
+    easier: "Kê gối dưới hai đầu gối"
+    harder: "Dành ba nhịp thở cho mỗi phần"

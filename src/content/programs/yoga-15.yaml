@@ -1,0 +1,21 @@
+places: [home]
+equipment: [none]
+level: beginner
+minutes: 15
+rest: 10
+figure: warrior-2
+order: 12
+sessions:
+  a: [cat-cow, downward-dog, warrior-1, warrior-2, seated-forward-fold, childs-pose]
+  b: [cobra-pose, downward-dog, chair-pose, triangle-pose, tree-pose, childs-pose]
+weeks:
+  - days: [0, 2, 4]
+    plan: [a, b, a]
+    sets: { cat-cow: "2 × 6", downward-dog: "2 × 20 s", warrior-1: "2 × 20 s each side", warrior-2: "2 × 20 s each side", seated-forward-fold: "2 × 20 s", childs-pose: "2 × 30 s", cobra-pose: "2 × 5", chair-pose: "3 × 15 s", triangle-pose: "2 × 20 s each side", tree-pose: "2 × 15 s each leg" }
+  - plan: [b, a, b]
+  - plan: [a, b, a]
+    sets: { downward-dog: "2 × 30 s", warrior-1: "2 × 30 s each side", warrior-2: "2 × 30 s each side", seated-forward-fold: "2 × 30 s", cobra-pose: "2 × 6", chair-pose: "3 × 20 s", triangle-pose: "2 × 30 s each side", tree-pose: "2 × 25 s each leg" }
+  - plan: [b, a, b]
+i18n:
+  en: { title: 15-minute yoga, summary: "Two short sequences for beginners, three days a week. All you need is a mat or carpet." }
+  vi: { title: Yoga 15 phút, summary: "Hai chuỗi tư thế ngắn cho người mới, 3 ngày mỗi tuần. Chỉ cần thảm hoặc sàn êm." }

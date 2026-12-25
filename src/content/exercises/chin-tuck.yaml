@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [traps]
+secondary: [back]
+level: beginner
+minutes: 1
+sets: { beginner: "2 × 10", intermediate: "3 × 12" }
+order: 114
+i18n:
+  en:
+    title: "Chin tuck"
+    summary: "Slide your chin straight back to train the deep neck muscles that get lazy at a screen."
+    steps:
+      - "Sit or stand tall and look straight ahead."
+      - "Slide your chin straight back, as if making a double chin."
+      - "Hold for two to three seconds without tilting your head."
+      - "Relax forward slowly and repeat."
+    mistakes:
+      - "Looking up or down instead of sliding back"
+      - "Pushing so hard that your neck hurts"
+    easier: "Do it lying on your back with your head on the floor"
+    harder: "Hold each one for five seconds"
+  vi:
+    title: "Thu cằm"
+    summary: "Kéo cằm thẳng ra sau để tập các cơ cổ sâu, vốn ít làm việc khi nhìn màn hình."
+    steps:
+      - "Ngồi hoặc đứng thẳng, mắt nhìn về phía trước."
+      - "Kéo cằm thẳng ra sau như muốn tạo hai cằm."
+      - "Giữ hai đến ba giây, không ngửa hay cúi đầu."
+      - "Thả lỏng về chỗ cũ từ từ rồi lặp lại."
+    mistakes:
+      - "Ngửa hoặc cúi đầu thay vì kéo thẳng ra sau"
+      - "Đẩy mạnh đến mức đau cổ"
+    easier: "Tập khi nằm ngửa, đầu đặt trên sàn"
+    harder: "Giữ mỗi lần năm giây"

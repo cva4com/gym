@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [traps]
+secondary: [shoulders]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 20 s each side", intermediate: "3 × 30 s each side" }
+order: 116
+i18n:
+  en:
+    title: "Diagonal neck stretch"
+    summary: "Stretches the muscle that runs from the neck to the shoulder blade, a common tight spot at a desk."
+    steps:
+      - "Sit tall and turn your head halfway to one side."
+      - "Lower your chin toward that armpit."
+      - "Rest the hand of the same side on the back of your head. Let its weight do the work."
+      - "Breathe slowly, then come back up and switch sides."
+    mistakes:
+      - "Pulling hard on your head"
+      - "Lifting the opposite shoulder"
+    easier: "Skip the hand and only lower your chin"
+    harder: "Hold the chair seat with your other hand"
+  vi:
+    title: "Giãn cơ gáy chéo"
+    summary: "Giãn cơ nối cổ với bả vai, chỗ hay căng khi ngồi bàn giấy."
+    steps:
+      - "Ngồi thẳng, xoay đầu nửa chừng sang một bên."
+      - "Cúi cằm về phía nách bên đó."
+      - "Đặt tay cùng bên lên sau đầu, chỉ để sức nặng của tay làm việc."
+      - "Thở chậm, rồi ngẩng đầu lên và đổi bên."
+    mistakes:
+      - "Dùng tay kéo mạnh đầu xuống"
+      - "Nhấc vai bên kia lên"
+    easier: "Không dùng tay, chỉ cúi cằm"
+    harder: "Tay còn lại giữ mép ghế"

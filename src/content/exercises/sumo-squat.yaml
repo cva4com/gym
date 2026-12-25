@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [hamstrings]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 10", intermediate: "3 × 20" }
+order: 107
+i18n:
+  en:
+    title: "Sumo squat"
+    summary: "A wide-stance squat that puts more work on your glutes and inner thighs."
+    steps:
+      - "Stand with your feet much wider than your shoulders, toes turned out."
+      - "Keep your chest up and bring your hands together in front of it."
+      - "Bend your knees and lower your hips straight down, knees following your toes."
+      - "Press through your heels to stand and squeeze your glutes."
+    mistakes:
+      - "Knees falling inward"
+      - "Leaning far forward"
+    easier: "Go down only halfway"
+    harder: "Hold a dumbbell or a water bottle in front of you"
+  vi:
+    title: "Squat chân rộng"
+    summary: "Squat với hai chân mở rộng, tập nhiều hơn vào mông và đùi trong."
+    steps:
+      - "Đứng hai chân rộng hơn vai nhiều, mũi chân xoay ra ngoài."
+      - "Giữ ngực thẳng, hai tay chụm trước ngực."
+      - "Gập gối và hạ hông thẳng xuống, đầu gối hướng theo mũi chân."
+      - "Ấn gót chân để đứng lên và siết mông."
+    mistakes:
+      - "Đầu gối chụm vào trong"
+      - "Đổ người nhiều về trước"
+    easier: "Chỉ hạ xuống một nửa"
+    harder: "Cầm tạ đơn hoặc chai nước trước người"

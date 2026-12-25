@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [calves, cardio]
+secondary: [quads]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 15 s", intermediate: "3 × 30 s" }
+order: 147
+i18n:
+  en:
+    title: "Line hop"
+    summary: "Hop from side to side over a line on the floor."
+    steps:
+      - "Put a strip of tape on the floor and stand next to it."
+      - "Bend your knees a little and hop over the line with both feet."
+      - "Land softly and hop straight back."
+      - "Keep the hops low and quick."
+    mistakes:
+      - "Landing flat-footed"
+      - "Looking down the whole time"
+    easier: "Step over the line instead of hopping"
+    harder: "Hop on one leg"
+  vi:
+    title: "Nhảy qua vạch"
+    summary: "Nhảy qua lại hai bên một vạch trên sàn."
+    steps:
+      - "Dán một đoạn băng dính xuống sàn và đứng cạnh vạch."
+      - "Hơi gập gối rồi nhảy bằng cả hai chân qua vạch."
+      - "Tiếp đất nhẹ và nhảy về ngay."
+      - "Nhảy thấp và nhanh."
+    mistakes:
+      - "Tiếp đất bằng cả bàn chân"
+      - "Cúi nhìn xuống suốt"
+    easier: "Bước qua vạch thay vì nhảy"
+    harder: "Nhảy bằng một chân"

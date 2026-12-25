@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [cardio, abs]
+secondary: [shoulders, glutes]
+level: intermediate
+minutes: 3
+sets: { beginner: "3 × 15 s", intermediate: "3 × 30 s" }
+order: 104
+i18n:
+  en:
+    title: "Plank jack"
+    summary: "Jump your feet out and in from a forearm plank. A short, tough mix of core and cardio."
+    steps:
+      - "Hold a forearm plank with your feet together."
+      - "Jump both feet out wider than your hips, landing on the balls of your feet."
+      - "Jump them back together straight away."
+      - "Keep your hips level and your breathing steady."
+    mistakes:
+      - "Hips bouncing up and down"
+      - "Landing heavily on stiff knees"
+    easier: "Step one foot out at a time"
+    harder: "Do it from a high plank and go faster"
+  vi:
+    title: "Plank bật mở chân"
+    summary: "Bật hai chân ra rồi khép vào khi đang plank, vừa tập bụng vừa tăng nhịp tim."
+    steps:
+      - "Giữ tư thế plank chống cẳng tay, hai chân khép."
+      - "Bật hai chân mở rộng hơn hông, tiếp đất bằng nửa trước bàn chân."
+      - "Bật khép chân lại ngay."
+      - "Giữ hông ngang và thở đều."
+    mistakes:
+      - "Hông nảy lên xuống"
+      - "Tiếp đất nặng, gối cứng"
+    easier: "Bước từng chân sang ngang thay vì bật"
+    harder: "Tập ở tư thế thẳng tay và nhanh hơn"

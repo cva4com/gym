@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office]
+equipment: [bench]
+primary: [back]
+secondary: [shoulders, hamstrings]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 20 s", intermediate: "3 × 40 s" }
+order: 122
+i18n:
+  en:
+    title: "Desk back stretch"
+    summary: "Hold your desk and hinge back to lengthen your back, shoulders and legs."
+    steps:
+      - "Place your hands on a sturdy desk, shoulder-width apart."
+      - "Walk your feet back and push your hips away from the desk."
+      - "Lower your chest until your arms and back make one long line."
+      - "Breathe slowly, then walk back in to stand up."
+    mistakes:
+      - "Rounding your lower back"
+      - "Leaning on a desk that can slide"
+    easier: "Bend your knees and lower less"
+    harder: "Bring your hands closer together"
+  vi:
+    title: "Chống bàn gập hông"
+    summary: "Vịn bàn và đẩy hông ra sau để giãn lưng, vai và chân."
+    steps:
+      - "Đặt hai tay lên bàn chắc chắn, rộng bằng vai."
+      - "Bước chân lùi ra sau và đẩy hông ra xa bàn."
+      - "Hạ ngực đến khi tay và lưng thành một đường dài."
+      - "Thở chậm, rồi bước lại gần bàn để đứng lên."
+    mistakes:
+      - "Cong lưng dưới"
+      - "Tì lên bàn dễ bị trượt"
+    easier: "Gập gối và hạ người ít hơn"
+    harder: "Đặt hai tay gần nhau hơn"

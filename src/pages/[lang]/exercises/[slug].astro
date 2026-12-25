@@ -3,6 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import Figure from '../../../components/Figure.astro';
 import SexToggle from '../../../components/SexToggle.astro';
 import ModelToggle from '../../../components/ModelToggle.astro';
+import BreathGuide from '../../../components/BreathGuide.astro';
 import ExerciseCard from '../../../components/ExerciseCard.astro';
 import { t, ENABLED_LOCALES } from '../../../i18n/ui';
 import { href } from '../../../lib/url';
@@ -20,7 +21,8 @@ const d = ex.data;
 const tx = exText(ex, lang);
 const mname = (m: string) => t(lang, `m.${m}` as any);
 const sets = (s: string) => setsText((k) => t(lang, k as any), s);
-const related = (await allExercises()).filter((e) => e.id !== ex.id && e.data.primary.some((p) => d.primary.includes(p))).slice(0, 3);
+const breath = d.kind === 'breath';
+const related = (await allExercises()).filter((e) => e.id !== ex.id && (breath ? e.data.kind === 'breath' : e.data.primary.some((p) => d.primary.includes(p)))).slice(0, 3);
 // Mẫu 3D 'energy': chỉ có khi đủ ảnh, nếu không thì trang chỉ dùng mẫu 'classic'.
 const energy = { style: '3d' as const, src: `${SITE_CONFIG.energyDir}/${ex.id}` };
 const hasEnergy = path3d(ex.id, energy) !== null;
@@ -39,7 +41,7 @@ const showMt = tx.fallback || tx.translation === 'machine';
           </div>
           <div class="ctl">{hasEnergy && <ModelToggle lang={lang} />}<SexToggle lang={lang} /></div>
         </div>
-        <div class="legend"><span><i style="background:var(--mus1)"></i>{t(lang, 'ex.legendPrimary')}</span><span><i style="background:var(--mus2)"></i>{t(lang, 'ex.legendSecondary')}</span></div>
+        {!breath && <div class="legend"><span><i style="background:var(--mus1)"></i>{t(lang, 'ex.legendPrimary')}</span><span><i style="background:var(--mus2)"></i>{t(lang, 'ex.legendSecondary')}</span></div>}
 
         {d.youtube ? (
           <button class="video" type="button" data-yt={d.youtube} aria-label={t(lang, 'ex.playVideo')}><span class="play">▶</span><small>{t(lang, 'ex.video')}</small></button>
@@ -50,6 +52,7 @@ const showMt = tx.fallback || tx.translation === 'machine';
         {tx.mistakes.length > 0 && (<><h2>{t(lang, 'ex.mistakes')}</h2><ul>{tx.mistakes.map((m) => <li>{m}</li>)}</ul></>)}
       </div>
       <div>
+        {breath && <span class="tag">{t(lang, d.breath ? 'br.tag' : 'br.calm')}</span>}
         {d.primary.map((m) => <span class="tag">{mname(m)}</span>)}
         <span class="tag acc">{t(lang, `lvl.${d.level}` as any)}</span>
         <span class="tag">{d.places.map((p) => t(lang, `place.${p}` as any)).join(' · ')}</span>
@@ -57,6 +60,7 @@ const showMt = tx.fallback || tx.translation === 'machine';
         {showMt && <p><span class="mt">{t(lang, 'mt.notice')}</span></p>}
         <p class="muted">{tx.summary}</p>
 
+        {d.breath && <BreathGuide lang={lang} beats={d.breath} />}
         {d.camera && (
           <div class="card box">
             <div class="cam">
@@ -67,7 +71,7 @@ const showMt = tx.fallback || tx.translation === 'machine';
         )}
 
         <dl class="facts">
-          <div><dt>{t(lang, 'ex.primary')}</dt><dd>{d.primary.map(mname).join(', ')}</dd></div>
+          {d.primary.length > 0 && <div><dt>{t(lang, 'ex.primary')}</dt><dd>{d.primary.map(mname).join(', ')}</dd></div>}
           {d.secondary.length > 0 && <div><dt>{t(lang, 'ex.secondary')}</dt><dd>{d.secondary.map(mname).join(', ')}</dd></div>}
           <div><dt>{t(lang, 'ex.equipment')}</dt><dd>{d.equipment.map((e) => t(lang, `eq.${e}` as any)).join(', ')}</dd></div>
           <div><dt>{t(lang, 'ex.sets')}</dt><dd>{t(lang, 'lvl.beginner')}: {sets(d.sets.beginner)} · {t(lang, 'lvl.intermediate')}: {sets(d.sets.intermediate)}</dd></div>
@@ -77,7 +81,7 @@ const showMt = tx.fallback || tx.translation === 'machine';
           <><h3 style="margin-top:16px">{t(lang, 'ex.variations')}</h3>
           <div class="chips">{tx.easier && <span class="pill">{t(lang, 'ex.easier')}: {tx.easier}</span>}{tx.harder && <span class="pill">{t(lang, 'ex.harder')}: {tx.harder}</span>}</div></>
         )}
-        <p class="warn" style="margin-top:18px">⚠ {t(lang, 'ex.safety')}</p>
+        <p class="warn" style="margin-top:18px">⚠ {t(lang, breath ? 'br.safety' : 'ex.safety')}</p>
       </div>
     </div>
 

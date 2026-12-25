@@ -1,0 +1,37 @@
+kind: breath
+places: [home, office]
+equipment: [none]
+primary: []
+secondary: []
+level: beginner
+minutes: 3
+sets: { beginner: "1 × 3 min", intermediate: "1 × 5 min" }
+breath: [4, 0, 6, 0]
+order: 126
+i18n:
+  en:
+    title: "Long exhale breathing"
+    summary: "Breathe out longer than you breathe in to slow things down."
+    steps:
+      - "Sit comfortably with your back long and your hands on your belly."
+      - "Breathe in through your nose for 4 seconds."
+      - "Breathe out gently for 6 seconds, as if blowing on hot soup."
+      - "Start the next breath without rushing."
+    mistakes:
+      - "Pushing the last bit of air out"
+      - "Tensing your shoulders"
+    easier: "Breathe in for 3 seconds and out for 4"
+    harder: "Practise for 5 minutes"
+  vi:
+    title: "Thở ra dài"
+    summary: "Thở ra dài hơn hít vào để nhịp thở chậm lại."
+    steps:
+      - "Ngồi thoải mái, lưng thẳng, hai tay đặt trên bụng."
+      - "Hít vào bằng mũi trong 4 giây."
+      - "Thở ra nhẹ trong 6 giây, như đang thổi bát canh nóng."
+      - "Bắt đầu nhịp tiếp theo, không vội."
+    mistakes:
+      - "Cố ép hết hơi ra"
+      - "Gồng vai"
+    easier: "Hít vào 3 giây, thở ra 4 giây"
+    harder: "Tập trong 5 phút"

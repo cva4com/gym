@@ -1,0 +1,35 @@
+places: [home, office]
+equipment: [bench]
+primary: [quads, glutes]
+secondary: [hamstrings, abs]
+level: beginner
+minutes: 3
+sets: { beginner: "2 × 8", intermediate: "3 × 15" }
+order: 108
+i18n:
+  en:
+    title: "Sit to stand"
+    summary: "Sit down and stand up from a chair. It builds the leg strength you use every day."
+    steps:
+      - "Put a sturdy chair without wheels against a wall and stand in front of it."
+      - "Set your feet hip-width apart and reach your arms forward."
+      - "Push your hips back and sit down slowly until you touch the seat."
+      - "Lean forward a little, press through your feet and stand up tall."
+    mistakes:
+      - "Dropping onto the chair"
+      - "Using a chair with wheels"
+    easier: "Push off the seat with your hands"
+    harder: "Only touch the seat lightly before standing up"
+  vi:
+    title: "Ngồi xuống đứng lên với ghế"
+    summary: "Ngồi xuống rồi đứng lên từ ghế, giúp chân khỏe cho sinh hoạt hằng ngày."
+    steps:
+      - "Đặt ghế chắc chắn, không có bánh xe, sát tường rồi đứng trước ghế."
+      - "Hai chân rộng bằng hông, đưa hai tay ra trước."
+      - "Đẩy hông ra sau và ngồi xuống từ từ đến khi chạm ghế."
+      - "Hơi nghiêng người ra trước, ấn hai bàn chân xuống sàn và đứng thẳng lên."
+    mistakes:
+      - "Thả rơi người xuống ghế"
+      - "Dùng ghế có bánh xe"
+    easier: "Chống tay lên mặt ghế để đẩy người lên"
+    harder: "Chỉ chạm nhẹ mặt ghế rồi đứng lên ngay"

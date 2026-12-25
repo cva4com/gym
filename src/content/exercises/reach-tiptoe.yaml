@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [calves]
+secondary: [shoulders, back]
+level: beginner
+minutes: 1
+sets: { beginner: "2 × 10", intermediate: "3 × 15" }
+order: 150
+i18n:
+  en:
+    title: "Tiptoe reach"
+    summary: "Rise onto your toes and reach for the ceiling. Quick and refreshing."
+    steps:
+      - "Stand tall with your arms at your sides."
+      - "Breathe in, rise onto your toes and reach both arms up."
+      - "Pause for one or two seconds at the top."
+      - "Breathe out and lower slowly."
+    mistakes:
+      - "Leaning forward"
+      - "Dropping your heels"
+    easier: "Hold a chair with one hand"
+    harder: "Stay at the top for five seconds"
+  vi:
+    title: "Kiễng chân vươn cao"
+    summary: "Kiễng chân và với tay lên trần, nhanh gọn và tỉnh người."
+    steps:
+      - "Đứng thẳng, hai tay xuôi theo người."
+      - "Hít vào, kiễng chân và vươn hai tay lên cao."
+      - "Dừng một hoặc hai giây ở vị trí cao nhất."
+      - "Thở ra và hạ xuống từ từ."
+    mistakes:
+      - "Đổ người ra trước"
+      - "Thả rơi gót chân"
+    easier: "Một tay vịn ghế"
+    harder: "Giữ ở trên năm giây"

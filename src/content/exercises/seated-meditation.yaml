@@ -1,0 +1,36 @@
+kind: breath
+places: [home, office]
+equipment: [none]
+primary: []
+secondary: []
+level: beginner
+minutes: 5
+sets: { beginner: "1 × 3 min", intermediate: "1 × 10 min" }
+order: 129
+i18n:
+  en:
+    title: "Seated meditation"
+    summary: "Sit still and notice your breath. When your mind wanders, come back."
+    steps:
+      - "Sit cross-legged on a cushion, or on a chair with both feet on the floor."
+      - "Rest your hands on your knees and lower your eyes or close them."
+      - "Notice the air moving in and out, without changing it."
+      - "When you catch yourself thinking, gently return to the breath."
+    mistakes:
+      - "Trying to stop every thought"
+      - "Sitting on when your legs go numb"
+    easier: "Sit on a chair for one minute"
+    harder: "Add one minute each week"
+  vi:
+    title: "Ngồi thiền"
+    summary: "Ngồi yên và chú ý vào hơi thở. Khi tâm trí đi lạc thì quay lại."
+    steps:
+      - "Ngồi khoanh chân trên gối, hoặc ngồi ghế với hai chân chạm sàn."
+      - "Đặt tay lên gối, hạ mắt nhìn xuống hoặc nhắm mắt."
+      - "Cảm nhận hơi thở vào và ra, không cần điều khiển."
+      - "Khi thấy mình đang suy nghĩ, nhẹ nhàng quay lại với hơi thở."
+    mistakes:
+      - "Cố dừng mọi suy nghĩ"
+      - "Ngồi tiếp khi chân đã tê"
+    easier: "Ngồi ghế trong một phút"
+    harder: "Mỗi tuần thêm một phút"

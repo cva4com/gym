@@ -28,7 +28,7 @@ const kind = t(lang, `tr.${d.kind}`);
   <div class="wrap" style="padding-top:18px">
     <div class="crumb"><a href={href(lang, 'trends')}>{t(lang, 'nav.trends')}</a> / {kind}</div>
     <section class="hero2">
-      <div><span class="tag acc">{kind}</span><span class="tag">{t(lang, `tr.i.${d.intensity}`)}</span><h1>{tx.title}</h1><p class="lead">{tx.lead}</p><a class="btn primary" href="#start">{t(lang, 'tr.start')}</a></div>
+      <div><span class="tag acc">{kind}</span><span class="tag">{t(lang, `tr.i.${d.intensity}`)}</span>{d.coach && <span class="tag">{t(lang, 'tr.coach')}</span>}<h1>{tx.title}</h1><p class="lead">{tx.lead}</p><a class="btn primary" href="#start">{t(lang, 'tr.start')}</a></div>
       <Pic fig={d.figure} label={tx.title} />
     </section>
     <div class="two" style="margin-top:24px">

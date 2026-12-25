@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [glutes]
+secondary: [quads, back]
+level: intermediate
+minutes: 2
+sets: { beginner: "2 × 20 s each side", intermediate: "2 × 60 s each side" }
+order: 140
+i18n:
+  en:
+    title: "Pigeon pose"
+    summary: "A deep stretch for the outside of your hip."
+    steps:
+      - "From your hands and knees, bring one knee forward and lay the shin across the mat."
+      - "Slide the other leg straight back."
+      - "Keep your hips level and your hands on the floor."
+      - "Breathe slowly and let your hips sink, then switch sides."
+    mistakes:
+      - "Rolling onto one hip"
+      - "Staying when your front knee hurts"
+    easier: "Lie on your back and cross one ankle over the other knee"
+    harder: "Fold your chest forward over the front leg"
+  vi:
+    title: "Bồ câu"
+    summary: "Giãn sâu phía ngoài hông."
+    steps:
+      - "Từ tư thế bò, đưa một gối ra trước và đặt cẳng chân nằm ngang trên thảm."
+      - "Trượt chân kia thẳng ra sau."
+      - "Giữ hông cân bằng, hai tay chống xuống sàn."
+      - "Thở chậm để hông hạ dần, rồi đổi bên."
+    mistakes:
+      - "Đổ người sang một bên hông"
+      - "Vẫn giữ khi đau gối chân trước"
+    easier: "Nằm ngửa, gác cổ chân lên gối bên kia"
+    harder: "Gập ngực về trước trên chân trước"

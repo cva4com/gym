@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [hamstrings, shoulders]
+secondary: [back, calves]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 20 s", intermediate: "3 × 45 s" }
+order: 132
+i18n:
+  en:
+    title: "Downward dog"
+    summary: "An upside-down V that stretches the back of your legs and opens your shoulders."
+    steps:
+      - "Start on your hands and knees, hands shoulder-width apart."
+      - "Tuck your toes and lift your hips up and back."
+      - "Press the floor away so your arms and back make one long line."
+      - "Let your heels sink toward the floor and breathe slowly."
+    mistakes:
+      - "Rounding your back to force your heels down"
+      - "Hanging into your shoulders"
+    easier: "Keep your knees bent"
+    harder: "Lift one leg at a time"
+  vi:
+    title: "Chó úp mặt"
+    summary: "Tư thế chữ V ngược giúp giãn mặt sau chân và mở vai."
+    steps:
+      - "Bắt đầu ở tư thế bò, hai tay rộng bằng vai."
+      - "Bấm mũi chân xuống sàn, đẩy hông lên cao và ra sau."
+      - "Đẩy sàn ra xa để tay và lưng thành một đường dài."
+      - "Để gót chân hạ dần về phía sàn và thở chậm."
+    mistakes:
+      - "Cong lưng để cố ép gót xuống sàn"
+      - "Thả lỏng vai, dồn hết sức nặng vào khớp vai"
+    easier: "Giữ gối hơi gập"
+    harder: "Nâng từng chân một"

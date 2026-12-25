@@ -1,0 +1,26 @@
+figure: seated-cat-cow
+program: neck-back-5
+order: 5
+sources:
+  - { title: "Systematic review: workplace exercise for office workers with neck pain", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6093121/" }
+  - { title: "Cochrane review: exercise therapy for chronic low back pain (2021)", url: "https://research.vu.nl/en/publications/exercise-therapy-for-chronic-low-back-pain/" }
+groups:
+  - [neck-stretch, chin-tuck, neck-isometric, levator-scapulae-stretch]
+  - [cross-body-shoulder-stretch, wall-angel, shoulder-blade-squeeze, shoulder-rolls, doorway-chest-stretch, chair-thoracic-extension, wrist-forearm-stretch]
+  - [seated-spinal-twist, seated-cat-cow, desk-lat-stretch, standing-back-extension, bird-dog]
+  - [seated-knee-extension, straight-leg-raise, chair-squat, chair-hip-abduction, wall-sit]
+i18n:
+  en:
+    title: Exercises for office workers
+    short: Office
+    lead: Pick the area that feels stiff and train it for 2–5 minutes right where you sit. These moves ease stiffness and build strength. They do not replace a check-up or treatment.
+    facts: [No sweat]
+    stop: pain spreads down an arm or leg, you notice numbness or weakness, the pain started after a fall, or it is much worse at night.
+    groups: [Neck, Shoulders and upper back, Lower back, Knees]
+  vi:
+    title: Bài tập cho dân văn phòng
+    short: Văn phòng
+    lead: Chọn vùng đang mỏi rồi tập 2–5 phút ngay tại chỗ ngồi. Các bài này giúp giảm cứng mỏi và tập cho cơ khỏe hơn, không thay cho khám và điều trị.
+    facts: [Không ra mồ hôi]
+    stop: đau lan xuống tay hoặc chân, thấy tê hoặc yếu, đau sau khi ngã, hoặc đau nhiều về đêm.
+    groups: [Cổ, "Vai, gáy", Thắt lưng, Đầu gối]

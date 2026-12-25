@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [glutes]
+secondary: [calves, abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 15 s each leg", intermediate: "3 × 40 s each leg" }
+order: 138
+i18n:
+  en:
+    title: "Tree pose"
+    summary: "Stand on one leg and grow tall. Good balance practice for all ages."
+    steps:
+      - "Stand tall and shift your weight to one foot."
+      - "Place the other foot on the inside of your calf or thigh, never on the knee."
+      - "Bring your palms together at your chest or above your head."
+      - "Look at one still point, breathe, then switch legs."
+    mistakes:
+      - "Pressing the foot against the knee"
+      - "Pushing your hip out to the side"
+    easier: "Keep your toes on the floor, or touch a wall"
+    harder: "Close your eyes"
+  vi:
+    title: "Cái cây"
+    summary: "Đứng trên một chân và vươn cao, bài tập thăng bằng cho mọi lứa tuổi."
+    steps:
+      - "Đứng thẳng, dồn trọng lượng vào một chân."
+      - "Đặt bàn chân kia vào phía trong bắp chân hoặc đùi, không đặt lên gối."
+      - "Chắp hai tay trước ngực hoặc trên đầu."
+      - "Nhìn vào một điểm cố định, thở đều, rồi đổi chân."
+    mistakes:
+      - "Tì bàn chân vào đầu gối"
+      - "Đẩy hông sang một bên"
+    easier: "Để mũi chân chạm sàn hoặc vịn tường"
+    harder: "Nhắm mắt"

@@ -1,6 +1,6 @@
 # Spec: 003 — Thêm bài tập mới
 
-- Trạng thái: Đang lập (chờ duyệt)
+- Trạng thái: Đang triển khai
 - Cập nhật gần nhất: CR-1 · 2026-12-25 14:50 · Model: Opus 5.6
 - Liên quan: 001-gym-a4 (AC-15, AC-16, AC-17, AC-18), 002-chuyen-doi-mau-3d (ảnh Năng lượng)
 
@@ -71,7 +71,7 @@ Nguyên tắc: **động tác tập được ở nhà hoặc văn phòng thành 
 7. Dự án đang ở giai đoạn phát triển, chỉ sửa phía web.
 
 ## Mockup
-- Trạng thái: ⏸ Chờ duyệt · Thư mục: `docs/mockups/` · Khung tím nét đứt là phần mới hoặc sửa. Ô "Hình 3D sẽ dựng" là bài chưa có hình.
+- Trạng thái: ✅ Đã duyệt 2026-12-25 15:50 · Thư mục: `docs/mockups/` · Khung tím nét đứt là phần mới hoặc sửa. Ô "Hình 3D sẽ dựng" là bài chưa có hình.
 
 ### M1. Thư viện bài tập (sửa)
 - Dựa trên giao diện đang chạy (commit 1f6ef82). Thêm khu chủ đề và 5 loại dụng cụ.

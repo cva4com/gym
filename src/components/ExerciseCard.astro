@@ -14,7 +14,7 @@ const d = ex.data;
   <div class="fig"><Figure view={mainView(ex)} primary={d.primary} secondary={d.secondary} label={tx.title} slug={ex.id} override={d.illustration} /></div>
   <div class="cbody">
     <h3>{tx.title}</h3>
-    <span class="tag">{d.primary.filter((m) => m !== 'cardio').concat(d.primary.includes('cardio') ? ['cardio'] : []).map((m) => t(lang, `m.${m}` as any)).join(' · ')}</span>
+    <span class="tag">{d.kind === 'breath' ? t(lang, d.breath ? 'br.tag' : 'br.calm') : d.primary.filter((m) => m !== 'cardio').concat(d.primary.includes('cardio') ? ['cardio'] : []).map((m) => t(lang, `m.${m}` as any)).join(' · ')}</span>
     <span class="tag acc">{t(lang, `lvl.${d.level}` as any)}</span>
     {d.camera && <span class="tag brand">{t(lang, 'ex.camera')}</span>}
   </div>

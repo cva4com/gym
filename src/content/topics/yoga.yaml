@@ -1,0 +1,22 @@
+figure: downward-dog
+program: yoga-15
+order: 3
+groups:
+  - [downward-dog, childs-pose, cat-cow, cobra-pose, body-scan]
+  - [warrior-1, warrior-2, triangle-pose, tree-pose, chair-pose]
+  - [pigeon-pose, seated-forward-fold, hip-flexor-stretch, three-legged-dog-knee-drive]
+i18n:
+  en:
+    title: Yoga poses
+    short: Yoga
+    lead: Move slowly and let your breath set the pace. Start with the easy poses, hold each one for three to five breaths, and rest whenever you want.
+    facts: [A mat or carpet is enough]
+    stop: you feel sharp or pinching pain in a joint or your back, or numbness in an arm or leg.
+    groups: [Easy start, Standing poses, Deeper poses]
+  vi:
+    title: Các tư thế Yoga
+    short: Yoga
+    lead: Di chuyển chậm và để hơi thở dẫn nhịp. Bắt đầu với các tư thế dễ, giữ mỗi tư thế ba đến năm nhịp thở và nghỉ khi nào bạn muốn.
+    facts: [Chỉ cần thảm hoặc sàn êm]
+    stop: đau nhói ở khớp hoặc lưng, hoặc thấy tê ở tay hay chân.
+    groups: [Dễ bắt đầu, Tư thế đứng, Tư thế sâu hơn]

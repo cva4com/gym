@@ -1,0 +1,36 @@
+figure: crab-walk
+sensitive: true
+order: 7
+sources:
+  - { title: "CDC: Physical activity guidelines for school-aged children", url: "https://www.cdc.gov/physical-activity-education/guidelines/" }
+stages:
+  - [{ ex: bear-crawl, sets: "3 × 15 s" }, { ex: frog-jump, sets: "3 × 5" }, { ex: crab-walk, sets: "3 × 15 s" }]
+  - [{ ex: line-hop, sets: "3 × 15 s" }, { ex: jumping-jack, sets: "3 × 15 s" }, { ex: jump-rope, sets: "3 × 20 s" }]
+  - [{ ex: single-leg-balance, sets: "2 × 15 s each leg" }, { ex: tree-pose, sets: "2 × 15 s each leg" }, { ex: inchworm, sets: "2 × 5" }]
+i18n:
+  en:
+    title: Moving with children aged 6 to 12
+    short: Children
+    lead: "Children do not need a workout plan. They need time to run, jump, climb and play. Use these moves as games, and join in."
+    facts: ["At least 60 minutes of activity a day", "Muscle and bone work 3 days a week"]
+    stop: "Stop and see a doctor if a child has chest pain, faints, stays short of breath, or a joint is swollen or hurts after a fall."
+    stagesTitle: What shall we play today?
+    stages:
+      - { name: Animal walks, text: "Pick an animal and cross the room. Take turns choosing the next one." }
+      - { name: Hops, text: "Short rounds with plenty of rest. Use a floor that is not slippery." }
+      - { name: Balance, text: "A calm game for the end. Who can stand still the longest?" }
+    do: ["Play together and praise the effort", "Keep each round short and change games often", "Clear the floor and stay close by"]
+    avoid: ["Comparing one child with another", "Using exercise as a punishment", "Heavy weights without a trained coach"]
+  vi:
+    title: Vận động cùng trẻ 6 đến 12 tuổi
+    short: Trẻ em
+    lead: "Trẻ không cần giáo án tập luyện. Trẻ cần thời gian chạy, nhảy, leo trèo và chơi. Hãy dùng các động tác này như trò chơi và chơi cùng con."
+    facts: ["Vận động ít nhất 60 phút mỗi ngày", "Tập cho cơ và xương 3 ngày mỗi tuần"]
+    stop: "Dừng lại và đi khám nếu trẻ đau ngực, ngất, khó thở kéo dài, hoặc khớp sưng đau sau khi ngã."
+    stagesTitle: Hôm nay mình chơi gì?
+    stages:
+      - { name: Đi như con vật, text: "Chọn một con vật rồi đi hết căn phòng. Thay nhau chọn con tiếp theo." }
+      - { name: Bật nhảy, text: "Chơi từng lượt ngắn, nghỉ nhiều. Chọn mặt sàn không trơn." }
+      - { name: Thăng bằng, text: "Trò chơi nhẹ để kết thúc. Ai đứng yên được lâu nhất?" }
+    do: ["Chơi cùng và khen sự cố gắng", "Mỗi lượt ngắn, đổi trò thường xuyên", "Dọn trống sàn và ở gần trẻ"]
+    avoid: ["So sánh trẻ này với trẻ khác", "Dùng bài tập để phạt", "Nâng tạ nặng khi không có huấn luyện viên"]

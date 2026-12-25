@@ -1,0 +1,35 @@
+places: [home, gym]
+equipment: [bench]
+primary: [quads, glutes]
+secondary: [hamstrings, abs]
+level: advanced
+minutes: 4
+sets: { beginner: "2 × 3 each leg", intermediate: "3 × 8 each leg" }
+order: 113
+i18n:
+  en:
+    title: "Single-leg chair squat"
+    summary: "Sit down and stand up on one leg. A clear test of leg strength and balance."
+    steps:
+      - "Stand in front of a sturdy chair without wheels and lift one foot forward."
+      - "Reach your arms forward for balance."
+      - "Push your hips back and lower slowly until you touch the seat."
+      - "Press through your standing foot to rise. Finish the reps, then switch legs."
+    mistakes:
+      - "Knee caving inward"
+      - "Falling back the last few centimetres"
+    easier: "Use a higher seat or touch the floor with the other heel"
+    harder: "Use a lower seat"
+  vi:
+    title: "Squat một chân với ghế"
+    summary: "Ngồi xuống và đứng lên bằng một chân, thử thách sức chân và thăng bằng."
+    steps:
+      - "Đứng trước ghế chắc chắn, không có bánh xe, nhấc một chân ra trước."
+      - "Đưa hai tay ra trước để giữ thăng bằng."
+      - "Đẩy hông ra sau, hạ người từ từ đến khi chạm ghế."
+      - "Ấn bàn chân trụ xuống sàn để đứng lên. Làm đủ số lần rồi đổi chân."
+    mistakes:
+      - "Gối đổ vào trong"
+      - "Thả rơi người ở đoạn cuối"
+    easier: "Dùng ghế cao hơn hoặc chạm nhẹ gót chân kia xuống sàn"
+    harder: "Dùng ghế thấp hơn"

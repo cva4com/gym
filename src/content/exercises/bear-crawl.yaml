@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [abs, shoulders]
+secondary: [quads, triceps]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 15 s", intermediate: "3 × 40 s" }
+order: 142
+i18n:
+  en:
+    title: "Bear crawl"
+    summary: "Crawl on hands and feet with your knees off the floor. A full-body move that is fun for all ages."
+    steps:
+      - "Start on your hands and knees, then lift your knees a few centimetres."
+      - "Move your right hand and left foot forward together."
+      - "Then move your left hand and right foot."
+      - "Keep your back flat and take small steps."
+    mistakes:
+      - "Hips lifting too high"
+      - "Steps that are too long"
+    easier: "Crawl with your knees on the floor"
+    harder: "Crawl backwards"
+  vi:
+    title: "Gấu bò"
+    summary: "Bò bằng tay và chân, gối không chạm sàn. Bài tập toàn thân vui cho mọi lứa tuổi."
+    steps:
+      - "Vào tư thế bò rồi nhấc gối khỏi sàn vài centimet."
+      - "Đưa tay phải và chân trái lên trước cùng lúc."
+      - "Sau đó đưa tay trái và chân phải."
+      - "Giữ lưng phẳng và bước ngắn."
+    mistakes:
+      - "Đẩy hông lên quá cao"
+      - "Bước quá dài"
+    easier: "Bò với gối chạm sàn"
+    harder: "Bò lùi"

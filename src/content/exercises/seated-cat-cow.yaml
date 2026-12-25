@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office]
+equipment: [bench]
+primary: [back]
+secondary: [abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 8", intermediate: "3 × 12" }
+order: 120
+i18n:
+  en:
+    title: "Seated cat-cow"
+    summary: "Round and lift your back while seated, moving gently with your breath."
+    steps:
+      - "Sit near the front of a chair, feet flat, hands on your thighs."
+      - "Breathe out and round your back, chin toward your chest."
+      - "Breathe in, tilt your hips forward and lift your chest."
+      - "Keep moving slowly between the two."
+    mistakes:
+      - "Throwing your head back"
+      - "Moving faster than your breath"
+    easier: "Make the movement smaller"
+    harder: "Hold each end for one more breath"
+  vi:
+    title: "Mèo bò trên ghế"
+    summary: "Cong lưng rồi mở ngực khi ngồi trên ghế, di chuyển nhẹ theo hơi thở."
+    steps:
+      - "Ngồi gần mép trước ghế, bàn chân chạm sàn, hai tay đặt trên đùi."
+      - "Thở ra và cong tròn lưng, cằm hướng về ngực."
+      - "Hít vào, nghiêng hông ra trước và nâng ngực lên."
+      - "Chuyển chậm qua lại giữa hai tư thế."
+    mistakes:
+      - "Ngửa mạnh đầu ra sau"
+      - "Di chuyển nhanh hơn nhịp thở"
+    easier: "Làm với biên độ nhỏ hơn"
+    harder: "Giữ thêm một nhịp thở ở mỗi đầu"

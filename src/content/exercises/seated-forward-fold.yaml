@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [hamstrings]
+secondary: [back, calves]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 20 s", intermediate: "3 × 45 s" }
+order: 141
+i18n:
+  en:
+    title: "Seated forward fold"
+    summary: "Fold over straight legs to stretch the back of your body."
+    steps:
+      - "Sit with your legs straight in front of you."
+      - "Breathe in and sit taller."
+      - "Breathe out and fold from your hips, sliding your hands toward your feet."
+      - "Stop where you feel a gentle stretch and breathe."
+    mistakes:
+      - "Bouncing to reach further"
+      - "Pulling hard on your feet"
+    easier: "Bend your knees or sit on a folded towel"
+    harder: "Hold for one minute"
+  vi:
+    title: "Ngồi gập người"
+    summary: "Gập người trên hai chân duỗi thẳng để giãn mặt sau cơ thể."
+    steps:
+      - "Ngồi duỗi thẳng hai chân ra trước."
+      - "Hít vào và vươn lưng cao hơn."
+      - "Thở ra, gập người từ hông, trượt tay về phía bàn chân."
+      - "Dừng ở chỗ thấy căng nhẹ và thở đều."
+    mistakes:
+      - "Nhún người để với xa hơn"
+      - "Dùng tay kéo mạnh bàn chân"
+    easier: "Gập gối hoặc ngồi lên khăn gấp"
+    harder: "Giữ trong một phút"

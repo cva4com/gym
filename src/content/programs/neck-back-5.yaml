@@ -1,0 +1,20 @@
+places: [office, home]
+equipment: [none]
+level: beginner
+minutes: 5
+rest: 10
+figure: chin-tuck
+order: 11
+sessions:
+  a: [chin-tuck, shoulder-blade-squeeze]
+  b: [shoulder-rolls, standing-back-extension]
+  c: [neck-isometric, shoulder-blade-squeeze]
+weeks:
+  - days: [0, 1, 2, 3, 4]
+    plan: [a, b, c, b, a]
+    sets: { chin-tuck: "2 × 8", shoulder-blade-squeeze: "2 × 10", neck-isometric: "2 × 5 s", shoulder-rolls: "2 × 8", standing-back-extension: "2 × 5" }
+  - plan: [c, b, a, b, c]
+    sets: { chin-tuck: "2 × 10", shoulder-blade-squeeze: "2 × 12", neck-isometric: "2 × 8 s", shoulder-rolls: "2 × 10", standing-back-extension: "2 × 8" }
+i18n:
+  en: { title: 5-minute neck and back, summary: "Two short moves a day for your neck, shoulders and back, right at your desk. Stay in your work clothes." }
+  vi: { title: Cổ vai lưng 5 phút, summary: "Mỗi ngày hai động tác ngắn cho cổ, vai và lưng ngay tại chỗ làm. Không cần thay đồ." }

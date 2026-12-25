@@ -2,6 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import ExerciseCard from '../../../components/ExerciseCard.astro';
 import SexToggle from '../../../components/SexToggle.astro';
+import TopicStrip from '../../../components/TopicStrip.astro';
 import { t, langPaths } from '../../../i18n/ui';
 import { href } from '../../../lib/url';
 import { allExercises } from '../../../lib/exercises';
@@ -10,7 +11,7 @@ const { lang } = Astro.params as { lang: string };
 const exs = await allExercises();
 const groups = [
   { key: 'place', label: 'f.place', items: ['home', 'office', 'outdoor', 'gym'].map((v) => [v, `place.${v}`]) },
-  { key: 'equipment', label: 'f.equipment', items: ['none', 'dumbbell', 'kettlebell', 'pullupbar', 'band', 'bench', 'bike', 'running'].map((v) => [v, `eq.${v}`]) },
+  { key: 'equipment', label: 'f.equipment', items: ['none', 'dumbbell', 'kettlebell', 'pullupbar', 'band', 'miniband', 'bench', 'household', 'rope', 'mace', 'ball', 'bike', 'running'].filter((v) => exs.some((e) => e.data.equipment.includes(v as any))).map((v) => [v, `eq.${v}`]) },
   { key: 'muscle', label: 'f.muscle', items: ['chest', 'back', 'shoulders', 'triceps', 'biceps', 'forearms', 'abs', 'glutes', 'quads', 'hamstrings', 'calves', 'cardio'].map((v) => [v, `m.${v}`]) },
   { key: 'level', label: 'f.level', items: ['beginner', 'intermediate', 'advanced'].map((v) => [v, `lvl.${v}`]) },
   { key: 'duration', label: 'f.duration', items: ['short', 'medium', 'long'].map((v) => [v, `dur.${v}`]) },
@@ -32,6 +33,7 @@ const countTpl = t(lang, 'lib.count');
         <h1>{t(lang, 'lib.title')}</h1>
         <div style="display:flex;gap:8px;align-items:center"><a class="pill" href={href(lang, 'exercises/muscles')}>{t(lang, 'nav.muscles')}</a><SexToggle lang={lang} /></div>
       </div>
+      <TopicStrip lang={lang} />
       <div class="toolbar">
         <input id="q" class="search" type="search" placeholder={t(lang, 'lib.searchPh')} aria-label={t(lang, 'ui.search')} />
         <button class="pill" type="button" id="toggleFilters" aria-expanded="false">⚙ {t(lang, 'f.place')} / {t(lang, 'f.equipment')}…</button>
@@ -86,5 +88,5 @@ const countTpl = t(lang, 'lib.count');
   .search{flex:1;min-width:200px;border:1px solid var(--border);background:var(--surface);border-radius:12px;padding:10px 14px;color:var(--text)}
   #toggleFilters{display:none}
   .ex-card[hidden]{display:none}
-  @media (max-width:760px){.layout{grid-template-columns:1fr}.filters{display:none}:global(body.show-filters) .filters{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}#toggleFilters{display:inline-flex}}
+  @media (max-width:760px){.layout{grid-template-columns:minmax(0,1fr)}.filters{display:none}:global(body.show-filters) .filters{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}#toggleFilters{display:inline-flex}}
 </style>

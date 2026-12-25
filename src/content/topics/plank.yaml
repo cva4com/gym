@@ -1,0 +1,20 @@
+figure: plank
+order: 1
+groups:
+  - [plank, high-plank, side-plank, reverse-plank]
+  - [plank-shoulder-tap, plank-leg-lift, side-plank-hip-dip, plank-jack, mountain-climber]
+i18n:
+  en:
+    title: Plank exercises
+    short: Plank
+    lead: Start with the still holds. When you can hold a forearm plank for 30 seconds with a straight body, try the moving versions.
+    facts: [No equipment]
+    stop: you feel sharp pain in your lower back, shoulder or wrist, or numbness in your arm.
+    groups: [Still holds, With movement]
+  vi:
+    title: Các bài tập Plank
+    short: Plank
+    lead: Bắt đầu với các bài giữ yên. Khi giữ được plank chống cẳng tay 30 giây mà người vẫn thẳng, hãy thử các bài có chuyển động.
+    facts: [Không cần dụng cụ]
+    stop: đau nhói ở lưng dưới, vai hoặc cổ tay, hoặc thấy tê cánh tay.
+    groups: [Giữ yên, Có chuyển động]

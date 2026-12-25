@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [back]
+secondary: [abs, chest]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 6", intermediate: "3 × 10" }
+order: 134
+i18n:
+  en:
+    title: "Cobra pose"
+    summary: "A gentle backbend from the floor that opens your chest."
+    steps:
+      - "Lie on your belly with your hands under your shoulders and legs together."
+      - "Press the tops of your feet into the floor."
+      - "Breathe in and lift your chest, using your back more than your arms."
+      - "Pause for one breath, then lower slowly."
+    mistakes:
+      - "Pushing up so high that your lower back pinches"
+      - "Shrugging your shoulders"
+    easier: "Stay on your forearms"
+    harder: "Lift your hands off the floor for a moment"
+  vi:
+    title: "Rắn hổ mang"
+    summary: "Ngửa lưng nhẹ từ sàn, giúp mở ngực."
+    steps:
+      - "Nằm sấp, hai tay đặt dưới vai, hai chân khép."
+      - "Ấn mu bàn chân xuống sàn."
+      - "Hít vào và nâng ngực lên, dùng lưng nhiều hơn dùng tay."
+      - "Dừng một nhịp thở rồi hạ xuống từ từ."
+    mistakes:
+      - "Đẩy lên quá cao làm nhói lưng dưới"
+      - "Rụt vai lên"
+    easier: "Chống trên cẳng tay"
+    harder: "Nhấc hai tay khỏi sàn trong chốc lát"

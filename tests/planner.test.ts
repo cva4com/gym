@@ -9,7 +9,7 @@ const EX: PlanExercise[] = readdirSync(dir).map((f) => {
   const line = (k: string) => s.match(new RegExp(`^${k}: *(.*?)\\r?$`, 'm'))![1];
   const list = (k: string) => line(k).replace(/[[\]]/g, '').split(',').map((x) => x.trim());
   const sets = [...line('sets').matchAll(/"([^"]+)"/g)].map((m) => m[1]);
-  return { id: f.replace('.yaml', ''), kind: /^kind: *stretch/m.test(s) ? 'stretch' : 'workout', places: list('places'), equipment: list('equipment'), primary: list('primary'), level: line('level') as Level, minutes: Number(line('minutes')), sets: { beginner: sets[0], intermediate: sets[1] } };
+  return { id: f.replace('.yaml', ''), kind: (s.match(/^kind: *(\w+)/m)?.[1] ?? 'workout') as PlanExercise['kind'], places: list('places'), equipment: list('equipment'), primary: list('primary'), level: line('level') as Level, minutes: Number(line('minutes')), sets: { beginner: sets[0], intermediate: sets[1] } };
 });
 const byId = new Map(EX.map((e) => [e.id, e]));
 const base: PlanInput = { goal: 'health', place: 'home', equipment: [], level: 'beginner', days: 3, minutes: 20 };
@@ -53,6 +53,10 @@ describe('trình tạo lịch (AC-16)', () => {
     const stretches = EX.filter((e) => e.kind === 'stretch');
     expect(stretches.length).toBeGreaterThan(0);
     expect(sessions(plan({}, stretches))).toHaveLength(0);
+  });
+  it('không xếp bài thở vào lịch', () => {
+    const breaths = EX.map((e) => ({ ...e, kind: 'breath' as const }));
+    expect(sessions(plan({}, breaths))).toHaveLength(0);
   });
 
   it('có ngày nghỉ xen kẽ: 3 buổi là thứ Hai, Tư, Sáu', () => { expect(plan().week.map((s) => !!s)).toEqual([true, false, true, false, true, false, false]); });

@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [abs, glutes]
+secondary: [hamstrings, shoulders]
+level: intermediate
+minutes: 3
+sets: { beginner: "3 × 6 each leg", intermediate: "3 × 12 each leg" }
+order: 103
+i18n:
+  en:
+    title: "Plank leg lift"
+    summary: "A forearm plank that also wakes up your glutes, one leg at a time."
+    steps:
+      - "Hold a forearm plank with your elbows under your shoulders."
+      - "Squeeze one glute and lift that leg a little, keeping the knee straight."
+      - "Pause for one second without arching your lower back."
+      - "Lower the foot with control and switch legs."
+    mistakes:
+      - "Lifting so high that the lower back arches"
+      - "Turning the hips open to the side"
+    easier: "Lift one leg from a high plank with hands on a bench"
+    harder: "Hold each lift for three seconds"
+  vi:
+    title: "Plank nâng chân"
+    summary: "Plank chống cẳng tay kết hợp nâng từng chân để tập thêm cơ mông."
+    steps:
+      - "Giữ tư thế plank chống cẳng tay, khuỷu tay ngay dưới vai."
+      - "Siết mông một bên rồi nâng chân đó lên một chút, gối thẳng."
+      - "Dừng một giây, không ưỡn lưng dưới."
+      - "Hạ chân xuống có kiểm soát rồi đổi chân."
+    mistakes:
+      - "Nâng quá cao làm ưỡn lưng dưới"
+      - "Xoay mở hông sang một bên"
+    easier: "Chống tay lên ghế rồi nâng từng chân"
+    harder: "Giữ ba giây mỗi lần nâng"

@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [abs]
+secondary: [back, shoulders]
+level: beginner
+minutes: 1
+sets: { beginner: "2 × 6 each side", intermediate: "3 × 10 each side" }
+order: 149
+i18n:
+  en:
+    title: "Standing side bend"
+    summary: "Reach up and lean to each side to stretch your waist and ribs."
+    steps:
+      - "Stand with your feet hip-width apart and join your hands above your head."
+      - "Reach up and make yourself tall."
+      - "Lean slowly to one side while your hips stay in place."
+      - "Come back to the middle and lean to the other side."
+    mistakes:
+      - "Leaning forward"
+      - "Pushing your hips far out"
+    easier: "Keep one hand on your hip"
+    harder: "Hold each side for three breaths"
+  vi:
+    title: "Vươn tay nghiêng người"
+    summary: "Vươn cao và nghiêng sang từng bên để giãn eo và sườn."
+    steps:
+      - "Đứng hai chân rộng bằng hông, chắp hai tay trên đầu."
+      - "Vươn người lên cao."
+      - "Nghiêng chậm sang một bên, hông giữ yên."
+      - "Trở về giữa rồi nghiêng sang bên kia."
+    mistakes:
+      - "Đổ người ra trước"
+      - "Đẩy hông sang bên quá nhiều"
+    easier: "Một tay chống hông"
+    harder: "Giữ mỗi bên ba nhịp thở"

@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [glutes]
+secondary: [calves, abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 15 s each leg", intermediate: "3 × 45 s each leg" }
+order: 146
+i18n:
+  en:
+    title: "Single-leg balance"
+    summary: "Stand on one leg. Simple, and useful at every age."
+    steps:
+      - "Stand tall near a wall or chair."
+      - "Lift one knee to hip height and open your arms."
+      - "Look at one still point and keep your hips level."
+      - "Hold, then switch legs."
+    mistakes:
+      - "Locking your standing knee"
+      - "Leaning to one side"
+    easier: "Keep one finger on the wall"
+    harder: "Close your eyes, or stand on a folded towel"
+  vi:
+    title: "Đứng một chân"
+    summary: "Đơn giản và có ích ở mọi độ tuổi."
+    steps:
+      - "Đứng thẳng gần tường hoặc ghế."
+      - "Nâng một gối ngang hông và dang hai tay."
+      - "Nhìn vào một điểm cố định, giữ hông cân bằng."
+      - "Giữ yên rồi đổi chân."
+    mistakes:
+      - "Khóa cứng gối chân trụ"
+      - "Nghiêng người sang một bên"
+    easier: "Chạm một ngón tay vào tường"
+    harder: "Nhắm mắt hoặc đứng trên khăn gấp"

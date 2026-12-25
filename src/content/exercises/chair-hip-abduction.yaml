@@ -1,0 +1,35 @@
+places: [home, office]
+equipment: [bench]
+primary: [glutes]
+secondary: [quads]
+level: beginner
+minutes: 3
+sets: { beginner: "2 × 10 each leg", intermediate: "3 × 15 each leg" }
+order: 124
+i18n:
+  en:
+    title: "Side leg raise with chair"
+    summary: "Trains the side of your hip, which helps keep your knee steady when you walk."
+    steps:
+      - "Stand behind a sturdy chair and hold its back."
+      - "Stand tall with your weight on one leg."
+      - "Lift the other leg out to the side, toes facing forward."
+      - "Lower it slowly. Finish the reps, then switch legs."
+    mistakes:
+      - "Leaning your body to the side"
+      - "Swinging the leg"
+    easier: "Lift only a little"
+    harder: "Hold with one finger, or add a mini band"
+  vi:
+    title: "Vịn ghế nâng chân ngang"
+    summary: "Tập cơ bên hông, giúp gối vững hơn khi đi lại."
+    steps:
+      - "Đứng sau một chiếc ghế chắc chắn, hai tay vịn lưng ghế."
+      - "Đứng thẳng, dồn trọng lượng vào một chân."
+      - "Nâng chân còn lại sang ngang, mũi chân hướng về trước."
+      - "Hạ xuống từ từ. Làm đủ số lần rồi đổi chân."
+    mistakes:
+      - "Nghiêng người sang bên"
+      - "Vung chân theo đà"
+    easier: "Chỉ nâng một chút"
+    harder: "Vịn bằng một ngón tay hoặc thêm mini band"

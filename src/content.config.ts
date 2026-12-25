@@ -3,7 +3,7 @@ import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const PLACES = ['home', 'office', 'outdoor', 'gym'] as const;
-const EQUIP = ['none', 'dumbbell', 'kettlebell', 'pullupbar', 'band', 'bench', 'bike', 'running'] as const;
+const EQUIP = ['none', 'dumbbell', 'kettlebell', 'pullupbar', 'band', 'miniband', 'bench', 'household', 'rope', 'mace', 'ball', 'bike', 'running'] as const;
 const MUSCLES = ['chest', 'back', 'shoulders', 'triceps', 'biceps', 'forearms', 'abs', 'glutes', 'quads', 'hamstrings', 'calves', 'traps', 'cardio'] as const;
 
 const text = z.object({
@@ -20,15 +20,18 @@ const text = z.object({
 const exercises = defineCollection({
   loader: glob({ pattern: '*.yaml', base: './src/content/exercises' }),
   schema: z.object({
-    /** 'stretch' = bài giãn cơ: có trong thư viện và chương trình, không dùng khi tự tạo lịch tập */
-    kind: z.enum(['workout', 'stretch']).default('workout'),
+    /** 'stretch' = bài giãn cơ, 'breath' = bài thở và thiền: có trong thư viện và chương trình, không dùng khi tự tạo lịch tập */
+    kind: z.enum(['workout', 'stretch', 'breath']).default('workout'),
     places: z.array(z.enum(PLACES)).min(1),
     equipment: z.array(z.enum(EQUIP)).min(1),
-    primary: z.array(z.enum(MUSCLES)).min(1),
+    /** Chỉ bài 'breath' được để trống */
+    primary: z.array(z.enum(MUSCLES)).default([]),
     secondary: z.array(z.enum(MUSCLES)).default([]),
     level: z.enum(['beginner', 'intermediate', 'advanced']),
     minutes: z.number().positive(),
     sets: z.object({ beginner: z.string(), intermediate: z.string() }),
+    /** Vòng thở: số giây hít vào, giữ, thở ra, nghỉ; 0 = bỏ nhịp đó */
+    breath: z.array(z.number().min(0)).length(4).optional(),
     camera: z.boolean().default(false),
     featured: z.boolean().default(false),
     youtube: z.string().optional(),
@@ -38,7 +41,7 @@ const exercises = defineCollection({
     reviewed: z.boolean().default(false),
     order: z.number().default(100),
     i18n: z.record(z.string(), text),
-  }),
+  }).refine((e) => e.kind === 'breath' || e.primary.length > 0, 'Thiếu cơ chính (primary)'),
 });
 
 const products = defineCollection({
@@ -89,7 +92,9 @@ const i18n = <T extends z.ZodType>(o: T) => z.object({ en: o }).catchall(o);
 const trends = defineCollection({
   loader: glob({ pattern: '*.yaml', base: './src/content/trends' }),
   schema: z.object({
-    kind: z.enum(['traditional', 'modern']),
+    kind: z.enum(['traditional', 'modern', 'control', 'jump', 'outdoor']),
+    /** Cần tập ở phòng có huấn luyện viên */
+    coach: z.boolean().default(false),
     figure,
     intensity: z.enum(['light', 'light-moderate', 'moderate', 'moderate-high', 'high']),
     minutes: z.string(),
@@ -126,6 +131,25 @@ const audiences = defineCollection({
     i18n: i18n(z.object({
       title: z.string(), short: z.string(), lead: z.string(), facts: z.array(z.string()), stop: z.string(), stagesTitle: z.string(),
       stages: z.array(z.object({ name: z.string(), text: z.string() })), do: three, avoid: three,
+    })),
+  }),
+});
+
+/** Chủ đề bài tập ở Thư viện (kế hoạch 003). Chỉ liệt kê bài đã có file. */
+const topics = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/topics' }),
+  schema: z.object({
+    figure,
+    /** true = chỉ hiện trên web khi `reviewed` là true (xem lib/review.ts) */
+    sensitive: z.boolean().default(false),
+    reviewed: z.boolean().default(false),
+    program: z.string().optional(),
+    order: z.number().default(100),
+    sources,
+    groups: z.array(z.array(z.string()).min(1)).min(1),
+    i18n: i18n(z.object({
+      title: z.string(), short: z.string(), lead: z.string(), facts: z.array(z.string()).default([]), stop: z.string().optional(),
+      groups: z.array(z.string()).min(1),
     })),
   }),
 });
@@ -180,4 +204,4 @@ const menus = defineCollection({
   }),
 });
 
-export const collections = { exercises, products, programs, trends, audiences, posts, blog, foods, meals, menus };
+export const collections = { exercises, products, programs, trends, audiences, topics, posts, blog, foods, meals, menus };

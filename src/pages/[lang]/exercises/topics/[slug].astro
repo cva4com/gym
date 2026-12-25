@@ -1,0 +1,59 @@
+---
+// Trang một chủ đề bài tập (kế hoạch 003, AC-5).
+import { getEntry } from 'astro:content';
+import Base from '../../../../layouts/Base.astro';
+import MoveCard from '../../../../components/MoveCard.astro';
+import Pic from '../../../../components/Pic.astro';
+import Sources from '../../../../components/Sources.astro';
+import { t, ENABLED_LOCALES } from '../../../../i18n/ui';
+import { href } from '../../../../lib/url';
+import { isDraft } from '../../../../lib/review';
+import { allExercises } from '../../../../lib/exercises';
+import { programText } from '../../../../lib/programView';
+import { setsText } from '../../../../lib/session';
+import { allTopics, topicSize, topicText, type Topic } from '../../../../lib/topics';
+export async function getStaticPaths() {
+  const list = await allTopics();
+  return ENABLED_LOCALES.flatMap((l) => list.map((topic) => ({ params: { lang: l.code, slug: topic.id }, props: { topic } })));
+}
+const { lang } = Astro.params as { lang: string };
+const { topic } = Astro.props as { topic: Topic };
+const d = topic.data, tx = topicText(topic, lang);
+const exs = await allExercises();
+const sets = (id: string) => setsText((k) => t(lang, k as any), exs.find((e) => e.id === id)!.data.sets.beginner);
+const program = d.program ? await getEntry('programs', d.program) : undefined;
+---
+<Base lang={lang} section="exercises" title={tx.title} description={tx.lead} noindex={isDraft(d)}>
+  <div class="wrap" style="padding-top:18px">
+    <div class="crumb"><a href={href(lang, 'exercises')}>{t(lang, 'nav.exercises')}</a> / {t(lang, 'tp.crumb')}</div>
+    {isDraft(d) && <p class="note"><b>{t(lang, 'rv.draft')}</b></p>}
+    <section class="hero2">
+      <div><h1>{tx.title}</h1><p class="lead">{tx.lead}</p><div class="chips">{[t(lang, 'tp.count', { n: topicSize(topic) }), ...tx.facts].map((f) => <span class="tag fact">{f}</span>)}</div></div>
+      <Pic fig={d.figure} label={tx.short} />
+    </section>
+    {tx.stop && <p class="warn" style="margin:18px 0 22px"><b>{t(lang, 'tp.stop')}</b> {tx.stop}</p>}
+    {d.groups.length > 1 && (
+      <div class="chips scr" id="groups" role="group" aria-label={tx.title}>
+        <button class="pill" type="button" data-f="" aria-pressed="true">{t(lang, 'shop.all')}</button>
+        {tx.groups.map((g, i) => <button class="pill" type="button" data-f={i} aria-pressed="false">{g}</button>)}
+      </div>
+    )}
+    {d.groups.map((list, i) => (
+      <section data-group={i} style="margin-top:22px"><h2>{tx.groups[i]}</h2>
+        <div class="grid cols3 rows1">{list.map((id) => <MoveCard ex={id} lang={lang} note={sets(id)} row />)}</div>
+      </section>
+    ))}
+    {program && <p style="margin:22px 0 6px">{t(lang, 'tp.program')} <a class="u" href={href(lang, `programs/${program.id}`)}>{programText(program, lang).title} →</a></p>}
+    <div style="margin:22px 0"><Sources lang={lang} reviewed={d.reviewed} sources={d.sources} /></div>
+  </div>
+</Base>
+<script>
+  import { onPick } from '../../../../lib/filter';
+  const groups = document.getElementById('groups');
+  if (groups) onPick(groups, (i) => document.querySelectorAll<HTMLElement>('[data-group]').forEach((s) => { s.hidden = !!i && s.dataset.group !== i; }));
+</script>
+<style>
+  .fact{font-size:14px;padding:4px 12px}.u{text-decoration:underline;text-underline-offset:3px}.hero2 :global(.pic){height:260px}
+  .rows1 :global(.row-m){display:grid;grid-template-columns:120px 1fr}.rows1 :global(.row-m .pic){height:120px;align-items:center}
+  @media (max-width:760px){.hero2 :global(.pic){height:200px}}
+</style>

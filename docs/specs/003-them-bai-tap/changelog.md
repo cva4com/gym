@@ -38,7 +38,11 @@ Lên kế hoạch thêm các bài tập khác:
 ```
 
 ### Câu hỏi làm rõ
-Chưa có. Những điều chưa rõ được ghi ở mục Giả định trong `spec.md`.
+| # | Câu hỏi | Trả lời của người dùng |
+|---|---|---|
+| 1 | Duyệt kế hoạch và mockup để bắt đầu làm (thẻ lựa chọn, 2026-12-25 15:50) | Duyệt, làm lần lượt 5 đợt |
+
+Những điều chưa rõ khác được ghi ở mục Giả định trong `spec.md`.
 
 ### Đã sửa
 - spec: tạo AC-1 → AC-14, mockup M1 → M4
@@ -47,3 +51,9 @@ Chưa có. Những điều chưa rõ được ghi ở mục Giả định trong 
 
 ## Nhật ký triển khai
 - 2026-12-25 14:50 — T1: vẽ xong 4 mockup, chờ duyệt (Opus 5.6)
+- 2026-12-25 15:50 — T1: mockup được duyệt
+- 2026-12-25 16:00 — T2–T5: dữ liệu, trang chủ đề, vòng thở, nhóm Xu hướng (Opus 5.6). Bộ lọc Dụng cụ chỉ hiện dụng cụ đã có bài, nên Mini band, Đồ có sẵn trong nhà... hiện dần theo đợt. Vòng thở thêm ô "Báo tiếng khi hết giờ" vì mockup ghi tiếng báo tắt được.
+- 2026-12-25 16:12 — T7, T18 (phần 1a): 6 bài Plank, chủ đề Plank; test và build đạt, xem ở 1280, 390, 360px (Opus 5.6)
+- 2026-12-25 16:39 — T7 (phần 1b): 7 bài Squat, chủ đề Squat; 257 test đạt, build được, xem ở 1280, 390, 360px (Opus 5.6)
+- 2026-12-25 17:21 — T8–T10, T18 (đợt 2): 18 bài Văn phòng, thở và thiền, ba trang chủ đề, chương trình Cổ vai lưng 5 phút; 297 test đạt, build được, xem ở 1280, 390, 360px. Sửa Thư viện bị tràn ngang trên điện thoại khi có từ 5 chủ đề (Opus 5.6)
+- 2026-12-25 18:00 — T11–T13, T18 (đợt 3): 20 bài Yoga, trẻ em, tuổi đang lớn, chương trình Yoga 15 phút; trang Trẻ em (2 trang) và Tuổi đang lớn ẩn chờ người chuyên môn duyệt, danh sách câu cần duyệt ở plan.md. Trang Thanh thiếu niên thêm nhóm Bật nhảy tốt hơn. 342 test đạt, build được, xem ở 1280, 390, 360px (Opus 5.6)

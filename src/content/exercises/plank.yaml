@@ -8,7 +8,7 @@ sets: { beginner: "3 × 20 s", intermediate: "3 × 60 s" }
 order: 7
 i18n:
   en:
-    title: Plank
+    title: Forearm plank
     summary: A static hold that builds a strong core and protects your lower back.
     steps:
       - Rest on your forearms, elbows under your shoulders.
@@ -21,7 +21,7 @@ i18n:
     easier: Plank on knees
     harder: Plank with shoulder taps
   vi:
-    title: Plank
+    title: Plank chống cẳng tay
     summary: Bài giữ tĩnh giúp cơ trung tâm khỏe và bảo vệ lưng dưới.
     steps:
       - Chống cẳng tay xuống sàn, khuỷu tay ngay dưới vai.

@@ -9,7 +9,7 @@
 - **Viết mới:**
   - Mỗi bài trong chủ đề có thật, không trùng trong cùng một vùng (AC-5).
   - Chủ đề Trẻ em, Tuổi đang lớn có `sensitive: true` và không công khai khi chưa duyệt (AC-11).
-  - Tạo lịch không bao giờ trả về bài thở; 60 bài cũ cho ra đúng lịch như trước (AC-8, AC-14).
+  - Tạo lịch không bao giờ trả về bài thở (AC-8). Thêm bài mới thì lịch tạo mới có thể khác trước, còn lịch đã lưu giữ nguyên (AC-14).
   - Vòng thở tính đúng nhịp và thời gian còn lại (AC-7).
   - Quét cụm từ cấm như "tăng chiều cao", "chữa khỏi", "hết đau", "grow taller", "cure" trong nội dung mới (AC-12).
 

@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [rope]
+primary: [cardio, calves]
+secondary: [quads, shoulders]
+level: beginner
+minutes: 4
+sets: { beginner: "5 × 20 s", intermediate: "5 × 60 s" }
+order: 148
+i18n:
+  en:
+    title: "Jump rope"
+    summary: "A small rope and a lot of cardio. It also trains rhythm and timing."
+    steps:
+      - "Hold the handles at hip height with your elbows close to your body."
+      - "Turn the rope with your wrists, not your arms."
+      - "Jump just high enough for the rope to pass."
+      - "Land softly on the balls of your feet."
+    mistakes:
+      - "Jumping too high"
+      - "Turning the rope with your whole arm"
+    easier: "Jump without a rope"
+    harder: "Alternate feet, as if running"
+  vi:
+    title: "Nhảy dây"
+    summary: "Một sợi dây nhỏ mà tập tim mạch rất nhiều, lại luyện nhịp điệu."
+    steps:
+      - "Cầm tay cầm ngang hông, khuỷu tay sát thân người."
+      - "Quay dây bằng cổ tay, không quay bằng cả cánh tay."
+      - "Nhảy vừa đủ cao để dây đi qua."
+      - "Tiếp đất nhẹ bằng nửa trước bàn chân."
+    mistakes:
+      - "Nhảy quá cao"
+      - "Quay dây bằng cả cánh tay"
+    easier: "Nhảy không cần dây"
+    harder: "Đổi chân liên tục như đang chạy"

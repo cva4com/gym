@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [shoulders, calves]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 20 s each side", intermediate: "3 × 40 s each side" }
+order: 135
+i18n:
+  en:
+    title: "Warrior 1"
+    summary: "A long lunge with your arms overhead. Builds steady legs and lengthens your hips."
+    steps:
+      - "Step one foot far back and turn it out a little."
+      - "Bend your front knee until it is above your ankle."
+      - "Turn your hips to the front and raise your arms."
+      - "Press through the back foot, breathe and hold. Then switch sides."
+    mistakes:
+      - "Front knee falling inward"
+      - "Arching your lower back"
+    easier: "Take a shorter step and keep your hands on your hips"
+    harder: "Bend your front knee deeper"
+  vi:
+    title: "Chiến binh 1"
+    summary: "Chùng chân dài với hai tay giơ cao, giúp chân vững và giãn hông."
+    steps:
+      - "Bước một chân ra sau thật xa, bàn chân xoay nhẹ ra ngoài."
+      - "Gập gối trước đến khi gối ở ngay trên cổ chân."
+      - "Xoay hông hướng về trước và giơ hai tay lên."
+      - "Ấn bàn chân sau xuống sàn, thở đều và giữ. Sau đó đổi bên."
+    mistakes:
+      - "Gối trước đổ vào trong"
+      - "Ưỡn lưng dưới"
+    easier: "Bước ngắn hơn, hai tay chống hông"
+    harder: "Gập gối trước sâu hơn"

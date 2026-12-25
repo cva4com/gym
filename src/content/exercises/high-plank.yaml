@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [abs]
+secondary: [shoulders, chest]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 20 s", intermediate: "3 × 45 s" }
+order: 101
+i18n:
+  en:
+    title: "High plank"
+    summary: "A straight-arm hold that trains your core and gets you ready for push-ups."
+    steps:
+      - "Place your hands on the floor, shoulder-width apart, wrists under your shoulders."
+      - "Step your feet back until your body makes a straight line from head to heels."
+      - "Push the floor away, squeeze your abs and glutes, and look at a spot just in front of your hands."
+      - "Breathe steadily and hold for the target time."
+    mistakes:
+      - "Hips sagging or lifted high"
+      - "Shoulders drifting behind the wrists"
+    easier: "Hands on a table or chair"
+    harder: "Plank with shoulder taps"
+  vi:
+    title: "Plank thẳng tay"
+    summary: "Giữ người trên hai tay duỗi thẳng, tập cơ trung tâm và làm nền cho bài hít đất."
+    steps:
+      - "Đặt hai bàn tay xuống sàn rộng bằng vai, cổ tay ngay dưới vai."
+      - "Bước hai chân ra sau đến khi người thẳng từ đầu đến gót."
+      - "Đẩy sàn ra xa, siết bụng và mông, mắt nhìn xuống ngay trước bàn tay."
+      - "Thở đều và giữ trong thời gian mục tiêu."
+    mistakes:
+      - "Võng hông hoặc đẩy hông lên cao"
+      - "Vai lùi ra sau cổ tay"
+    easier: "Chống tay lên bàn hoặc ghế"
+    harder: "Plank chạm vai"

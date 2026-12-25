@@ -19,7 +19,7 @@ const count = (k: string) => trends.filter((x) => x.data.kind === k).length;
     <div class="sechead"><h2>{t(lang, 'tr.styles')}</h2>
       <div class="chips scr" id="kinds" role="group" aria-label={t(lang, 'tr.styles')}>
         <button class="pill" type="button" data-f="" aria-pressed="true">{t(lang, 'shop.all')} · {trends.length}</button>
-        {(['traditional', 'modern'] as const).map((k) => <button class="pill" type="button" data-f={k} aria-pressed="false">{t(lang, `tr.${k}`)} · {count(k)}</button>)}
+        {(['traditional', 'modern', 'control', 'jump', 'outdoor'] as const).filter(count).map((k) => <button class="pill" type="button" data-f={k} aria-pressed="false">{t(lang, `tr.${k}`)} · {count(k)}</button>)}
       </div>
     </div>
     <div class="grid cols4 keep2">{trends.map((x) => <TrendCard trend={x} lang={lang} />)}</div>

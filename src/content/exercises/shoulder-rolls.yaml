@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [shoulders]
+secondary: [traps, back]
+level: beginner
+minutes: 1
+sets: { beginner: "2 × 10", intermediate: "3 × 12" }
+order: 118
+i18n:
+  en:
+    title: "Shoulder rolls"
+    summary: "Slow circles that loosen your shoulders in less than a minute."
+    steps:
+      - "Sit or stand tall and let your arms hang."
+      - "Lift your shoulders toward your ears."
+      - "Roll them back, then down."
+      - "Bring them forward to the start. After one set, change direction."
+    mistakes:
+      - "Moving too fast"
+      - "Pushing your head forward"
+    easier: "Roll one shoulder at a time"
+    harder: "Make the circles bigger and slower"
+  vi:
+    title: "Xoay vai"
+    summary: "Xoay vòng chậm để vai bớt cứng trong chưa đến một phút."
+    steps:
+      - "Ngồi hoặc đứng thẳng, hai tay buông thõng."
+      - "Nâng hai vai lên gần tai."
+      - "Xoay vai ra sau rồi hạ xuống."
+      - "Đưa vai ra trước về vị trí đầu. Hết một hiệp thì đổi chiều."
+    mistakes:
+      - "Làm quá nhanh"
+      - "Đưa đầu ra trước"
+    easier: "Xoay từng vai một"
+    harder: "Xoay vòng lớn và chậm hơn"

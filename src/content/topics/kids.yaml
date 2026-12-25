@@ -1,0 +1,24 @@
+figure: bear-crawl
+sensitive: true
+order: 10
+sources:
+  - { title: "CDC: Physical activity guidelines for school-aged children", url: "https://www.cdc.gov/physical-activity-education/guidelines/" }
+groups:
+  - [bear-crawl, crab-walk, frog-jump, inchworm]
+  - [jumping-jack, high-knees, march-in-place, jump-rope, line-hop]
+  - [single-leg-balance, tree-pose, reach-tiptoe]
+i18n:
+  en:
+    title: Exercises for children
+    short: Children
+    lead: Turn exercise into a game. Pick three moves, play for ten minutes and stop while it is still fun. An adult should be nearby.
+    facts: [Ages 6 to 12, At least 60 minutes of activity a day]
+    stop: a child has chest pain, faints, is short of breath for a long time, or a joint is swollen or hurts after a fall.
+    groups: [Move like an animal, Hop and run, Balance and reach]
+  vi:
+    title: Bài tập cho trẻ em
+    short: Trẻ em
+    lead: Biến bài tập thành trò chơi. Chọn ba động tác, chơi mười phút và dừng khi bé vẫn còn thích. Nên có người lớn ở gần.
+    facts: [Từ 6 đến 12 tuổi, Vận động ít nhất 60 phút mỗi ngày]
+    stop: trẻ đau ngực, ngất, khó thở kéo dài, hoặc khớp sưng đau sau khi ngã.
+    groups: [Đi như con vật, Nhảy và chạy, Thăng bằng và vươn người]

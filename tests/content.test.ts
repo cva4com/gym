@@ -8,7 +8,7 @@ const read = (f: string) => readFileSync(`src/content/${f}`, 'utf8');
 const dir = (d: string) => readdirSync(`src/content/${d}`).map((f) => [f.replace('.yaml', ''), parse(read(`${d}/${f}`))] as const);
 const ids = (d: string) => new Set(readdirSync(`src/content/${d}`).map((f) => f.replace('.yaml', '')));
 const exercises = ids('exercises'), programs = ids('programs'), products = parse(read('products.yaml'));
-const trends = dir('trends'), audiences = dir('audiences'), posts = Object.entries<any>(parse(read('posts.yaml')));
+const trends = dir('trends'), audiences = dir('audiences'), topics = dir('topics'), posts = Object.entries<any>(parse(read('posts.yaml')));
 
 /** Cấu trúc của phần chữ: bản en và vi phải có cùng trường, cùng số dòng. */
 const shape = (x: any): any => (Array.isArray(x) ? x.map(shape) : x && typeof x === 'object' ? Object.fromEntries(Object.keys(x).sort().map((k) => [k, shape(x[k])])) : typeof x);
@@ -28,7 +28,7 @@ describe('xu hướng (AC-17)', () => {
 });
 
 describe('đối tượng (AC-18)', () => {
-  it('đủ 6 nhóm', () => expect(audiences.map(([id]) => id).sort()).toEqual(['beginners', 'office', 'older-adults', 'overweight', 'pregnancy', 'teens']));
+  it('đủ 7 nhóm', () => expect(audiences.map(([id]) => id).sort()).toEqual(['beginners', 'children', 'office', 'older-adults', 'overweight', 'pregnancy', 'teens']));
   it.each(audiences)('%s: bài tập có thật, đủ chữ cho từng giai đoạn, có nguồn', (_, x) => {
     expect(figureOk(x.figure)).toBe(true);
     for (const m of x.stages.flat()) expect(exercises, m.ex).toContain(m.ex);
@@ -40,6 +40,32 @@ describe('đối tượng (AC-18)', () => {
   it('trang mang thai chỉ hiện khi đã duyệt', () => {
     expect(audiences.find(([id]) => id === 'pregnancy')![1].sensitive).toBe(true);
     expect([isPublic({ sensitive: true, reviewed: true }), isPublic({ sensitive: false, reviewed: false })]).toEqual([true, true]);
+  });
+});
+
+describe('chủ đề bài tập (kế hoạch 003)', () => {
+  it.each(topics)('%s: bài có thật, không trùng, từ 3 bài; en và vi khớp nhau', (_, x) => {
+    const all: string[] = x.groups.flat();
+    expect(figureOk(x.figure)).toBe(true);
+    for (const e of all) expect(exercises, e).toContain(e);
+    expect(new Set(all).size).toBe(all.length);
+    expect(all.length).toBeGreaterThanOrEqual(3);
+    if (x.program) expect(programs).toContain(x.program);
+    expect(x.i18n.en.groups).toHaveLength(x.groups.length);
+    expect(shape(x.i18n.vi)).toEqual(shape(x.i18n.en));
+  });
+  it('chủ đề cho trẻ em và tuổi đang lớn phải có người duyệt mới hiện', () => {
+    for (const [id, x] of topics) if (['kids', 'growth'].includes(id)) expect(x.sensitive, id).toBe(true);
+  });
+});
+
+describe('bài tập', () => {
+  it.each(dir('exercises'))('%s: en và vi khớp nhau', (_, x) => expect(shape(x.i18n.vi)).toEqual(shape(x.i18n.en)));
+});
+
+describe('lời hứa về sức khỏe (kế hoạch 003, AC-12)', () => {
+  it('không nói bài tập làm tăng chiều cao, chữa hay hết đau', () => {
+    for (const [id, x] of [...topics, ...dir('exercises'), ...trends, ...audiences]) expect(JSON.stringify(x.i18n), id).not.toMatch(/tăng chiều cao|cao thêm|chữa khỏi|hết đau|grow taller|\bcures?\b/i);
   });
 });
 

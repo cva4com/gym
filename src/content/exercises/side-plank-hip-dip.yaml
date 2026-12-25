@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [abs]
+secondary: [glutes, shoulders]
+level: intermediate
+minutes: 3
+sets: { beginner: "2 × 8 each side", intermediate: "3 × 15 each side" }
+order: 106
+i18n:
+  en:
+    title: "Side plank hip dip"
+    summary: "Lower and lift your hips in a side plank to train the sides of your waist."
+    steps:
+      - "Lie on your side, forearm on the floor, elbow under your shoulder, legs stacked."
+      - "Lift your hips into a side plank."
+      - "Lower your hips slowly until they almost touch the floor."
+      - "Use your waist to lift them back up, then repeat and switch sides."
+    mistakes:
+      - "Rolling the chest toward the floor"
+      - "Dropping instead of lowering"
+    easier: "Keep your lower knee on the floor"
+    harder: "Pause for two seconds at the top"
+  vi:
+    title: "Plank nghiêng hạ hông"
+    summary: "Hạ và nâng hông trong tư thế plank nghiêng để tập cơ hai bên eo."
+    steps:
+      - "Nằm nghiêng, chống cẳng tay xuống sàn, khuỷu tay dưới vai, hai chân chồng lên nhau."
+      - "Nâng hông lên thành plank nghiêng."
+      - "Hạ hông từ từ đến khi gần chạm sàn."
+      - "Dùng cơ eo nâng hông lên, lặp lại rồi đổi bên."
+    mistakes:
+      - "Để ngực đổ về phía sàn"
+      - "Thả rơi hông thay vì hạ chậm"
+    easier: "Chống gối dưới xuống sàn"
+    harder: "Dừng hai giây ở vị trí cao nhất"

@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [hamstrings, abs]
+secondary: [back, shoulders]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 20 s each side", intermediate: "3 × 40 s each side" }
+order: 137
+i18n:
+  en:
+    title: "Triangle pose"
+    summary: "A side bend with straight legs that stretches your legs and waist."
+    steps:
+      - "Stand with your feet wide and turn one foot out."
+      - "Reach your arms out, then reach far over the turned foot."
+      - "Rest your lower hand on your shin and point the other hand up."
+      - "Keep your chest open, breathe, then come up and switch sides."
+    mistakes:
+      - "Dropping your chest toward the floor"
+      - "Pressing down on your knee"
+    easier: "Rest your hand on a chair"
+    harder: "Bring your hand closer to the floor"
+  vi:
+    title: "Tam giác"
+    summary: "Nghiêng người với hai chân thẳng, giãn chân và eo."
+    steps:
+      - "Đứng hai chân mở rộng, xoay một bàn chân ra ngoài."
+      - "Dang hai tay rồi vươn thật xa về phía bàn chân đó."
+      - "Đặt tay dưới lên cẳng chân, tay kia chỉ lên trần."
+      - "Giữ ngực mở, thở đều, rồi đứng lên và đổi bên."
+    mistakes:
+      - "Để ngực úp xuống sàn"
+      - "Tì tay lên đầu gối"
+    easier: "Đặt tay lên ghế"
+    harder: "Đưa tay xuống gần sàn hơn"

@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [calves, cardio]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 5", intermediate: "3 × 10" }
+order: 144
+i18n:
+  en:
+    title: "Frog jump"
+    summary: "Squat low, touch the floor and jump up like a frog."
+    steps:
+      - "Stand with your feet wide and squat down until your hands touch the floor."
+      - "Swing your arms and jump up."
+      - "Land softly on the balls of your feet and bend your knees."
+      - "Go straight into the next squat."
+    mistakes:
+      - "Landing with stiff knees"
+      - "Knees falling inward"
+    easier: "Stand up without jumping"
+    harder: "Jump forward each time"
+  vi:
+    title: "Ếch nhảy"
+    summary: "Ngồi xổm thấp, chạm sàn rồi bật lên như chú ếch."
+    steps:
+      - "Đứng hai chân mở rộng, ngồi xổm đến khi tay chạm sàn."
+      - "Vung tay và bật người lên."
+      - "Tiếp đất nhẹ bằng nửa trước bàn chân và gập gối."
+      - "Hạ xuống ngay cho lần tiếp theo."
+    mistakes:
+      - "Tiếp đất với gối cứng"
+      - "Gối chụm vào trong"
+    easier: "Đứng lên mà không bật"
+    harder: "Mỗi lần bật ra phía trước"

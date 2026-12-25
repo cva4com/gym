@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [glutes, quads]
+secondary: [calves, hamstrings]
+level: intermediate
+minutes: 3
+sets: { beginner: "3 × 4", intermediate: "4 × 6" }
+order: 151
+i18n:
+  en:
+    title: "Standing broad jump"
+    summary: "Jump forward as far as you can from standing. Trains power in your legs."
+    steps:
+      - "Stand with your feet hip-width apart on a surface that is not slippery."
+      - "Bend your knees and swing your arms back."
+      - "Swing your arms forward and jump."
+      - "Land softly with bent knees, then walk back to the start."
+    mistakes:
+      - "Landing with straight knees"
+      - "Jumping again before you are steady"
+    easier: "Jump a short distance"
+    harder: "Rest one minute between jumps and aim for more distance"
+  vi:
+    title: "Bật xa tại chỗ"
+    summary: "Đứng yên rồi bật ra trước thật xa, tập sức bật cho chân."
+    steps:
+      - "Đứng hai chân rộng bằng hông trên mặt sàn không trơn."
+      - "Gập gối và đưa hai tay ra sau."
+      - "Vung tay ra trước và bật người đi."
+      - "Tiếp đất nhẹ với gối gập, rồi đi bộ về chỗ cũ."
+    mistakes:
+      - "Tiếp đất với gối thẳng"
+      - "Bật tiếp khi chưa đứng vững"
+    easier: "Bật khoảng cách ngắn"
+    harder: "Nghỉ một phút giữa các lần và cố bật xa hơn"

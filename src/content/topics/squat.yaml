@@ -1,0 +1,20 @@
+figure: squat
+order: 2
+groups:
+  - [chair-squat, squat, wall-sit, sumo-squat, split-squat, deep-squat-hold]
+  - [squat-pulse, cossack-squat, goblet-squat, bulgarian-split-squat, jump-squat, single-leg-chair-squat]
+i18n:
+  en:
+    title: Squat exercises
+    short: Squat
+    lead: New to squats? Start by sitting down and standing up from a chair, then move on to the basic squat. The harder versions add balance, weight or jumps.
+    facts: [Legs and glutes]
+    stop: you feel sharp pain in your knee, hip or back, or your knee swells or gives way.
+    groups: [Good to start with, Harder versions]
+  vi:
+    title: Các bài tập Squat
+    short: Squat
+    lead: Mới tập squat thì bắt đầu bằng ngồi xuống đứng lên với ghế, rồi chuyển sang squat cơ bản. Các bài khó hơn thêm thăng bằng, vật nặng hoặc bật nhảy.
+    facts: [Chân và mông]
+    stop: đau nhói ở gối, hông hoặc lưng, hoặc gối bị sưng hay khuỵu xuống.
+    groups: [Dễ bắt đầu, Khó hơn]

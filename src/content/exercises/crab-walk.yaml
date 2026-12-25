@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [triceps, glutes]
+secondary: [shoulders, hamstrings]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 15 s", intermediate: "3 × 30 s" }
+order: 143
+i18n:
+  en:
+    title: "Crab walk"
+    summary: "Walk on hands and feet with your belly facing up."
+    steps:
+      - "Sit with your knees bent, hands on the floor behind you."
+      - "Lift your hips off the floor."
+      - "Walk with opposite hand and foot together."
+      - "Keep your chest open and your hips up."
+    mistakes:
+      - "Hips dragging on the floor"
+      - "Bending your wrists painfully far back"
+    easier: "Hold the position without walking"
+    harder: "Lift your hips higher and walk sideways"
+  vi:
+    title: "Cua bò"
+    summary: "Đi bằng tay và chân với bụng hướng lên trần."
+    steps:
+      - "Ngồi gập gối, hai tay chống xuống sàn phía sau."
+      - "Nâng hông khỏi sàn."
+      - "Di chuyển tay và chân đối diện cùng lúc."
+      - "Giữ ngực mở và hông cao."
+    mistakes:
+      - "Hông kéo lê trên sàn"
+      - "Cổ tay bẻ ngược quá mức gây đau"
+    easier: "Giữ yên tư thế, không di chuyển"
+    harder: "Nâng hông cao hơn và đi ngang"

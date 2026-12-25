@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [shoulders, back]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 15 s", intermediate: "3 × 40 s" }
+order: 139
+i18n:
+  en:
+    title: "Chair pose"
+    summary: "Sit into an invisible chair with your arms up. Short, and your legs will notice."
+    steps:
+      - "Stand with your feet close together."
+      - "Bend your knees and push your hips back as if sitting down."
+      - "Raise your arms next to your ears."
+      - "Keep your weight in your heels, breathe and hold."
+    mistakes:
+      - "Knees going far past your toes"
+      - "Arching your lower back"
+    easier: "Sit less deep and keep your hands at your chest"
+    harder: "Lift your heels"
+  vi:
+    title: "Cái ghế"
+    summary: "Ngồi vào chiếc ghế vô hình, hai tay giơ cao. Ngắn thôi nhưng chân sẽ thấm mệt."
+    steps:
+      - "Đứng hai chân gần nhau."
+      - "Gập gối và đẩy hông ra sau như sắp ngồi xuống."
+      - "Giơ hai tay lên cạnh tai."
+      - "Dồn trọng lượng vào gót chân, thở đều và giữ."
+    mistakes:
+      - "Gối vượt xa mũi chân"
+      - "Ưỡn lưng dưới"
+    easier: "Ngồi cao hơn, hai tay để trước ngực"
+    harder: "Nhấc gót chân"

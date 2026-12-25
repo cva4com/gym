@@ -7,6 +7,7 @@ stages:
   - [{ ex: jumping-jack, sets: "3 × 30 s" }, { ex: squat, sets: "3 × 12" }, { ex: high-knees, sets: "3 × 20 s" }]
   - [{ ex: push-up, sets: "3 × 8" }, { ex: plank, sets: "3 × 20 s" }, { ex: reverse-lunge, sets: "3 × 10 each leg" }]
   - [{ ex: pull-up, sets: "3 × 3" }, { ex: jump-squat, sets: "3 × 8" }, { ex: mountain-climber, sets: "3 × 20 s" }]
+  - [{ ex: jump-rope, sets: "3 × 30 s" }, { ex: broad-jump, sets: "3 × 4" }, { ex: line-hop, sets: "3 × 20 s" }]
 i18n:
   en:
     title: Training for teenagers
@@ -19,6 +20,7 @@ i18n:
       - { name: Get moving, text: "Short bursts between homework sessions. Music helps." }
       - { name: Get stronger, text: "Learn bodyweight basics first. Good form earns you harder versions." }
       - { name: Play better, text: "Jumping, pulling and quick feet help in football, basketball and badminton." }
+      - { name: Jump well, text: "Land softly with bent knees. Rest fully between rounds." }
     do: ["Sleep 8–10 hours", "Eat enough, including breakfast", "Learn lifts with a coach before adding weight"]
     avoid: ["Testing your maximum lift alone", "Skipping meals to lose weight", "Using supplements without asking a doctor"]
   vi:
@@ -32,5 +34,6 @@ i18n:
       - { name: Vận động nhiều hơn, text: "Tập ngắn giữa các giờ học. Bật nhạc lên cho vui." }
       - { name: Khỏe hơn, text: "Học động tác tay không trước. Đúng tư thế rồi mới lên bản khó." }
       - { name: Chơi thể thao tốt hơn, text: "Bật nhảy, kéo xà và chân nhanh giúp ích cho bóng đá, bóng rổ, cầu lông." }
+      - { name: Bật nhảy tốt hơn, text: "Tiếp đất êm, gối hơi gập. Nghỉ đủ giữa các lượt." }
     do: ["Ngủ 8–10 tiếng", "Ăn đủ, có bữa sáng", "Học nâng tạ với huấn luyện viên trước khi tăng tạ"]
     avoid: ["Thử mức tạ tối đa một mình", "Bỏ bữa để giảm cân", "Tự dùng thực phẩm bổ sung khi chưa hỏi bác sĩ"]

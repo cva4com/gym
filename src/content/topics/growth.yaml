@@ -1,0 +1,25 @@
+figure: jump-rope
+sensitive: true
+order: 11
+sources:
+  - { title: "Review: Effects of physical activity on children's growth (Jornal de Pediatria)", url: "https://www.scielo.br/j/jped/a/wJXB3374FfPsCZGjdvRNV9Q/?lang=en" }
+  - { title: "CDC: Physical activity guidelines for school-aged children", url: "https://www.cdc.gov/physical-activity-education/guidelines/" }
+groups:
+  - [jump-rope, line-hop, jumping-jack, frog-jump, jump-squat, broad-jump]
+  - [dead-hang, pull-up]
+  - [reach-tiptoe, standing-side-bend, cobra-pose]
+i18n:
+  en:
+    title: Exercises for growing years
+    short: Growing years
+    lead: Jumping, hanging and stretching help build strong bones and muscles and a tall posture while you are growing. Adult height depends mostly on genes, food, sleep and health. The studies we read do not show that any exercise makes a person taller.
+    facts: [Ages 10 to 18, Bone and muscle work 3 days a week]
+    stop: pain in a knee, heel or back lasts more than a week, a joint swells, or you have chest pain or faint. If you worry about growth, ask a doctor.
+    groups: [Jump, Hang and pull, Stretch and stand tall]
+  vi:
+    title: Bài tập cho tuổi đang lớn
+    short: Tuổi đang lớn
+    lead: Bật nhảy, treo xà và vươn người giúp xương và cơ khỏe, giữ dáng thẳng trong những năm đang lớn. Chiều cao khi trưởng thành chủ yếu do di truyền, dinh dưỡng, giấc ngủ và sức khỏe. Các nghiên cứu chúng tôi đã đọc không cho thấy bài tập nào làm người cao hơn.
+    facts: [Từ 10 đến 18 tuổi, Tập cho xương và cơ 3 ngày mỗi tuần]
+    stop: đau gối, gót chân hoặc lưng kéo dài hơn một tuần, khớp bị sưng, đau ngực hoặc ngất. Nếu lo lắng về chiều cao, hãy hỏi bác sĩ.
+    groups: [Bật nhảy, Treo và kéo xà, Vươn người và đứng thẳng]

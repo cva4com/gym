@@ -1,0 +1,35 @@
+places: [home, gym]
+equipment: [none]
+primary: [quads]
+secondary: [abs]
+level: beginner
+minutes: 3
+sets: { beginner: "2 × 10 each leg", intermediate: "3 × 15 each leg" }
+order: 123
+i18n:
+  en:
+    title: "Straight leg raise"
+    summary: "Strengthens the front of your thigh without bending the knee."
+    steps:
+      - "Lie on your back with one knee bent and the other leg straight."
+      - "Tighten the thigh of the straight leg."
+      - "Lift it slowly to the height of the other knee."
+      - "Lower it with control. Finish the reps, then switch legs."
+    mistakes:
+      - "Letting the knee bend"
+      - "Arching your lower back"
+    easier: "Lift only halfway"
+    harder: "Hold for three seconds at the top"
+  vi:
+    title: "Nằm nâng chân thẳng"
+    summary: "Tập cơ đùi trước mà không phải gập gối."
+    steps:
+      - "Nằm ngửa, một chân gập gối, chân còn lại duỗi thẳng."
+      - "Siết cơ đùi của chân đang duỗi."
+      - "Nâng chân lên từ từ đến ngang gối bên kia."
+      - "Hạ xuống có kiểm soát. Làm đủ số lần rồi đổi chân."
+    mistakes:
+      - "Để gối bị gập"
+      - "Ưỡn lưng dưới"
+    easier: "Chỉ nâng một nửa"
+    harder: "Giữ ba giây ở vị trí cao nhất"

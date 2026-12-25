@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [abs, shoulders]
+secondary: [glutes, hamstrings]
+level: intermediate
+minutes: 3
+sets: { beginner: "2 × 6 each leg", intermediate: "3 × 10 each leg" }
+order: 133
+i18n:
+  en:
+    title: "Three-legged dog to knee drive"
+    summary: "Lift one leg high in downward dog, then sweep the knee to your chest. It works your core, shoulders and hips together."
+    steps:
+      - "Start in downward dog and lift one leg in line with your back."
+      - "Shift forward over your hands and draw that knee toward your chest."
+      - "Round your upper back and press the floor away for one second."
+      - "Push back, lift the leg again and repeat, then switch sides."
+    mistakes:
+      - "Shoulders stopping behind the hands"
+      - "Swinging the leg instead of controlling it"
+    easier: "Bring the knee in only halfway, or rest between reps"
+    harder: "Bring the knee to the opposite elbow"
+  vi:
+    title: "Chó úp mặt nâng chân, đưa gối về ngực"
+    summary: "Nâng một chân cao ở tư thế chó úp mặt rồi đưa gối về ngực, tập cùng lúc bụng, vai và hông."
+    steps:
+      - "Vào tư thế chó úp mặt, nâng một chân lên thẳng hàng với lưng."
+      - "Đưa người ra trước, vai ngay trên bàn tay, kéo gối chân đó về ngực."
+      - "Cong nhẹ lưng trên và đẩy sàn ra xa trong một giây."
+      - "Đẩy người về, nâng chân lên lại, làm đủ số lần rồi đổi bên."
+    mistakes:
+      - "Vai dừng lại phía sau bàn tay"
+      - "Vung chân theo đà thay vì kiểm soát"
+    easier: "Đưa gối về nửa chừng hoặc nghỉ giữa các lần"
+    harder: "Đưa gối về khuỷu tay bên đối diện"

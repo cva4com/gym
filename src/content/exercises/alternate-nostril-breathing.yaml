@@ -1,0 +1,37 @@
+kind: breath
+places: [home, office]
+equipment: [none]
+primary: []
+secondary: []
+level: beginner
+minutes: 4
+sets: { beginner: "1 × 3 min", intermediate: "1 × 5 min" }
+breath: [4, 0, 4, 0]
+order: 128
+i18n:
+  en:
+    title: "Alternate nostril breathing"
+    summary: "A yoga breathing exercise that switches sides with each breath."
+    steps:
+      - "Sit tall. Bring your right hand to your nose."
+      - "Close the right nostril with your thumb and breathe in through the left for 4 seconds."
+      - "Close the left nostril with your ring finger, open the right and breathe out for 4 seconds."
+      - "Breathe in through the right, then switch and breathe out through the left. That is one round."
+    mistakes:
+      - "Pressing hard on your nose"
+      - "Doing it with a blocked nose"
+    easier: "Breathe through both nostrils at the same pace"
+    harder: "Practise for 5 minutes"
+  vi:
+    title: "Thở luân phiên hai mũi"
+    summary: "Bài thở của yoga, đổi bên mũi sau mỗi nhịp."
+    steps:
+      - "Ngồi thẳng lưng, đưa tay phải lên mũi."
+      - "Dùng ngón cái bịt mũi phải, hít vào bằng mũi trái trong 4 giây."
+      - "Dùng ngón áp út bịt mũi trái, mở mũi phải và thở ra trong 4 giây."
+      - "Hít vào bằng mũi phải, đổi bên rồi thở ra bằng mũi trái. Vậy là xong một vòng."
+    mistakes:
+      - "Bóp mạnh mũi"
+      - "Tập khi đang nghẹt mũi"
+    easier: "Thở bằng cả hai mũi với cùng nhịp"
+    harder: "Tập trong 5 phút"

@@ -1,0 +1,36 @@
+kind: stretch
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [shoulders, abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 20 s each side", intermediate: "3 × 40 s each side" }
+order: 136
+i18n:
+  en:
+    title: "Warrior 2"
+    summary: "A wide stance with open arms that builds endurance in your legs and shoulders."
+    steps:
+      - "Stand with your feet very wide. Turn one foot out and the other slightly in."
+      - "Bend the front knee toward your toes."
+      - "Reach your arms out at shoulder height."
+      - "Look over your front hand, breathe and hold. Then switch sides."
+    mistakes:
+      - "Leaning your body over the front leg"
+      - "Front knee falling inward"
+    easier: "Bend your knee less"
+    harder: "Hold for one minute"
+  vi:
+    title: "Chiến binh 2"
+    summary: "Đứng chân rộng, dang hai tay, tập sức bền cho chân và vai."
+    steps:
+      - "Đứng hai chân mở thật rộng. Một bàn chân xoay ra ngoài, bàn chân kia hơi xoay vào."
+      - "Gập gối trước hướng theo mũi chân."
+      - "Dang hai tay ngang vai."
+      - "Mắt nhìn qua bàn tay trước, thở đều và giữ. Sau đó đổi bên."
+    mistakes:
+      - "Đổ người về phía chân trước"
+      - "Gối trước đổ vào trong"
+    easier: "Gập gối ít hơn"
+    harder: "Giữ trong một phút"

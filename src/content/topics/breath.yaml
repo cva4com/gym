@@ -1,0 +1,22 @@
+figure: seated-meditation
+order: 4
+sources:
+  - { title: "NCCIH: Meditation and mindfulness, effectiveness and safety", url: "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety" }
+groups:
+  - [belly-breathing, long-exhale-breathing, box-breathing, alternate-nostril-breathing]
+  - [seated-meditation, body-scan, walking-meditation]
+i18n:
+  en:
+    title: Breathing and meditation
+    short: Breathing and meditation
+    lead: Slow down for a few minutes. Start with belly breathing for one minute, then follow the breathing circle on each exercise page.
+    facts: [Nothing to prepare]
+    stop: you often feel short of breath or have chest pain. If meditation makes you anxious or low, stop and talk to someone you trust or a professional.
+    groups: [Breathing, Meditation]
+  vi:
+    title: Hít thở và thiền
+    short: Thở và thiền
+    lead: Dành vài phút để chậm lại. Bắt đầu bằng thở bụng trong một phút, rồi tập theo vòng thở ở trang của từng bài.
+    facts: [Không cần chuẩn bị gì]
+    stop: hay thấy hụt hơi hoặc đau ngực. Nếu thiền làm bạn bất an hay buồn hơn, hãy dừng lại và nói chuyện với người bạn tin tưởng hoặc người có chuyên môn.
+    groups: [Hít thở, Thiền]

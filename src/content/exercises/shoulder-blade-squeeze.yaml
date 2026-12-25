@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [back]
+secondary: [shoulders, traps]
+level: beginner
+minutes: 1
+sets: { beginner: "2 × 12", intermediate: "3 × 15" }
+order: 117
+i18n:
+  en:
+    title: "Shoulder blade squeeze"
+    summary: "Draw your shoulder blades together to wake up your upper back after sitting."
+    steps:
+      - "Sit tall with your elbows bent and close to your sides."
+      - "Draw your elbows back and squeeze your shoulder blades together."
+      - "Hold for two seconds with your shoulders low."
+      - "Return slowly."
+    mistakes:
+      - "Shrugging your shoulders"
+      - "Arching your lower back"
+    easier: "Make the movement smaller"
+    harder: "Hold a resistance band between your hands"
+  vi:
+    title: "Siết bả vai"
+    summary: "Kéo hai bả vai lại gần nhau để lưng trên hoạt động sau khi ngồi lâu."
+    steps:
+      - "Ngồi thẳng, gập khuỷu tay sát thân người."
+      - "Kéo khuỷu tay ra sau và siết hai bả vai lại gần nhau."
+      - "Giữ hai giây, vai hạ thấp."
+      - "Trở về từ từ."
+    mistakes:
+      - "Nhún vai lên"
+      - "Ưỡn lưng dưới"
+    easier: "Làm với biên độ nhỏ hơn"
+    harder: "Cầm dây kháng lực giữa hai tay"
