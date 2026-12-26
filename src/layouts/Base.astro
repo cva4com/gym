@@ -64,7 +64,8 @@ const gaId = import.meta.env.PROD && SITE_CONFIG.analytics.provider === 'ga4' ? 
       window.dataLayer = window.dataLayer || [];
       window.gtag = function () { window.dataLayer.push(arguments); };
       window.gtag('js', new Date());
-      window.gtag('config', gaId);
+      // Bỏ phần sau "#": link chia sẻ chứa lịch tập ở đó, không gửi cho Google.
+      window.gtag('config', gaId, { page_location: location.href.split('#')[0] });
       const s = document.createElement('script');
       s.async = true;
       s.src = `https://www.googletagmanager.com/gtag/js?id=${gaId}`;

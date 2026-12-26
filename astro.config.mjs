@@ -21,8 +21,8 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      // Bỏ các trang noindex: trang ngoại tuyến và các mục "Sắp có".
-      filter: (page) => ![...SOON_SECTIONS, 'offline'].some((s) => page.endsWith(`/${s}/`)),
+      // Bỏ các trang noindex: trang ngoại tuyến, trang xem lịch được chia sẻ và các mục "Sắp có".
+      filter: (page) => ![...SOON_SECTIONS, 'offline', 'programs/shared'].some((s) => page.endsWith(`/${s}/`)),
       i18n: {
         defaultLocale: DEFAULT_LOCALE,
         locales: Object.fromEntries(ENABLED_LOCALES.map((l) => [l.code, l.hreflang])),

@@ -2,6 +2,7 @@
 // Tạo lịch tập theo tuần (T10, AC-16, mockup M8). Thuật toán ở src/lib/planner.ts, chạy trên trình duyệt.
 import Base from '../../../../layouts/Base.astro';
 import SessionStyles from '../../../../components/SessionStyles.astro';
+import SharePanel from '../../../../components/SharePanel.astro';
 import { t, langPaths, stringsFor } from '../../../../i18n/ui';
 import { href } from '../../../../lib/url';
 import { allExercises } from '../../../../lib/exercises';
@@ -10,7 +11,7 @@ export const getStaticPaths = langPaths;
 const { lang } = Astro.params as { lang: string };
 const exs = await allExercises();
 const gear = ['bench', 'dumbbell', 'pullupbar', 'kettlebell', 'band', 'miniband', 'household', 'rope', 'mace', 'ball', 'bike', 'running'].filter((q) => exs.some((e) => e.data.equipment.includes(q as any)));
-const data = { lang, strings: stringsFor(lang, 'pg.', ['ex.easier', 'ex.cameraTitle']), counter: href(lang, 'counter'), exercises: exs.map((e) => ({ ...exView(e, lang), kind: e.data.kind, places: e.data.places, equipment: e.data.equipment, primary: e.data.primary, level: e.data.level, minutes: e.data.minutes, sets: e.data.sets })) };
+const data = { lang, sharePage: new URL(href(lang, 'programs/shared'), Astro.site).href, strings: stringsFor(lang, 'pg.', ['ex.easier', 'ex.cameraTitle']), counter: href(lang, 'counter'), exercises: exs.map((e) => ({ ...exView(e, lang), kind: e.data.kind, places: e.data.places, equipment: e.data.equipment, primary: e.data.primary, level: e.data.level, minutes: e.data.minutes, sets: e.data.sets })) };
 const T = (k: string, v?: Record<string, string | number>) => t(lang, k as any, v);
 const radios = [
   { name: 'goal', label: 'pg.q1', def: 'health', items: ['fatloss', 'muscle', 'health'].map((v) => [v, T(`pg.goal.${v}`)]) },
@@ -37,8 +38,9 @@ const radios = [
       </form>
       <div>
         <div class="sechead" style="margin:0"><h2 id="sum" aria-live="polite"></h2>
-          <div class="acts"><button class="btn ghost" type="button" id="swap">↻ {t(lang, 'pg.swap')}</button><button class="btn primary" type="button" id="save">{t(lang, 'pg.save')}</button><button class="btn ghost" type="button" id="stop" hidden>{t(lang, 'pg.remove')}</button></div>
+          <div class="acts"><button class="btn ghost" type="button" id="swap">↻ {t(lang, 'pg.swap')}</button><button class="btn primary" type="button" id="save">{t(lang, 'pg.save')}</button><button class="btn ghost" type="button" id="share">{t(lang, 'pg.share')}</button><button class="btn ghost" type="button" id="stop" hidden>{t(lang, 'pg.remove')}</button></div>
         </div>
+        <SharePanel lang={lang} />
         <div class="week" id="week"></div>
         <p class="note" id="missing" hidden></p>
         <div class="res" id="res"></div>
@@ -53,9 +55,11 @@ const radios = [
   import { fromStrings } from '../../../../lib/strings';
   import { beginSession, nextSession, readActive, saveCustom, stopActive, type Active } from '../../../../lib/active';
   import { bindSessions } from '../../../../lib/follow';
-  import { buildPlan, WARMUP, type Plan, type PlanExercise, type PlanInput } from '../../../../lib/planner';
-  import { dayName, sessionHtml, type ExView } from '../../../../lib/session';
-  const { lang, strings, counter, exercises } = JSON.parse(document.getElementById('planData')!.textContent!) as { lang: string; strings: Record<string, string>; counter: string; exercises: (PlanExercise & ExView)[] };
+  import { buildPlan, type Plan, type PlanInput } from '../../../../lib/planner';
+  import { drawPlan, type PlanExerciseView } from '../../../../lib/planView';
+  import { shareUrl } from '../../../../lib/share';
+  import { sharePanel } from '../../../../lib/sharePanel';
+  const { lang, sharePage, strings, counter, exercises } = JSON.parse(document.getElementById('planData')!.textContent!) as { lang: string; sharePage: string; strings: Record<string, string>; counter: string; exercises: PlanExerciseView[] };
   const T = fromStrings(strings);
   const byId = new Map(exercises.map((e) => [e.id, e]));
   const $ = <E extends HTMLElement>(id: string) => document.getElementById(id) as E;
@@ -74,21 +78,15 @@ const radios = [
   function fillForm(i: PlanInput) {
     boxes.forEach((b) => { const v = i[b.name as keyof PlanInput]; b.checked = Array.isArray(v) ? v.includes(b.value) : String(v) === b.value; });
   }
+  const share = sharePanel(T);
+  $('share').addEventListener('click', () => share.toggle($('share'), shareUrl(sharePage, readForm(), plan)));
   function draw(input: PlanInput) {
+    share.close();
     const n = plan.week.filter(Boolean).length;
     $('sum').textContent = T('pg.sum', { n, m: input.minutes });
-    $('week').replaceChildren(...plan.week.map((s, i) => {
-      const d = document.createElement('div'), b = document.createElement('b');
-      d.className = s ? 'wd on' : 'wd'; b.textContent = dayName(lang, i, 'short'); d.append(b, s ? T(`pg.focus.${s.focus}`) : T('pg.off'));
-      return d;
-    }));
     $('missing').hidden = !plan.missing.length;
     $('missing').textContent = T('pg.missing', { list: plan.missing.map((m) => T(`pg.pat.${m}`)).join(', ') });
-    $('res').innerHTML = plan.week.map((s, i) => (s ? sessionHtml(T, {
-      index: i, title: `${dayName(lang, i)} · ${T(`pg.focus.${s.focus}`)}`,
-      meta: [T('pg.min', { n: s.minutes }), T('pg.warmup', { n: WARMUP }), T('pg.rest', { n: plan.rest }), ...(s.rounds > 1 ? [T('pg.rounds', { n: s.rounds })] : [])],
-      items: s.items.map((x) => ({ ex: byId.get(x.id)!, sets: x.sets, stretch: x.stretch })),
-    }, counter) : '')).join('');
+    drawPlan(T, lang, plan, byId, counter, $('week'), $('res'));
     follow();
   }
   function follow() {
@@ -103,10 +101,7 @@ const radios = [
   form.addEventListener('submit', (e) => e.preventDefault());
   form.addEventListener('change', () => { variant = 0; preview(); });
   $('swap').addEventListener('click', () => { variant++; preview(); });
-  $('save').addEventListener('click', () => {
-    if (readActive() && !confirm(T('pg.confirmReplace'))) return;
-    active = saveCustom(readForm(), plan); follow();
-  });
+  $('save').addEventListener('click', () => { active = saveCustom(readForm(), plan); follow(); });
   $('stop').addEventListener('click', () => { if (confirm(T('pg.confirmStop'))) { stopActive(); active = null; follow(); } });
 
   if (active?.kind === 'custom') {
@@ -126,9 +121,6 @@ const radios = [
   .opt{position:relative}.opt input{position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%;cursor:pointer}
   .opt span{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:7px 12px;font-size:13px}
   .opt input:checked+span{background:var(--text);color:var(--bg);border-color:var(--text)}.opt input:focus-visible+span{outline:3px solid var(--brand);outline-offset:2px}
-  .week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:12px 0}
-  .week :global(.wd){border:1px solid var(--border);border-radius:10px;text-align:center;padding:8px 2px;font-size:12px;background:var(--surface);color:var(--muted);overflow-wrap:anywhere}
-  .week :global(.wd.on){background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}.week :global(b){display:block;font-size:13px}
-  #missing{margin:0 0 12px}.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
-  @media (max-width:760px){.b{grid-template-columns:1fr}.week :global(.wd){font-size:10px}}
+  #missing{margin:0 0 12px}
+  @media (max-width:760px){.b{grid-template-columns:1fr}}
 </style>

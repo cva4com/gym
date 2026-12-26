@@ -3,6 +3,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import Figure from '../../../components/Figure.astro';
+import SharePanel from '../../../components/SharePanel.astro';
 import { t, langPaths, stringsFor } from '../../../i18n/ui';
 import { href } from '../../../lib/url';
 import { allExercises, mainView } from '../../../lib/exercises';
@@ -21,7 +22,18 @@ const places = ['home', 'office', 'outdoor', 'gym'] as const;
     <section class="card mine" id="mine" hidden>
       <div><span class="tag acc">{t(lang, 'pg.following')}</span><h2 id="mineTitle"></h2><div class="muted small" id="mineInfo"></div>
         <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label={t(lang, 'pg.progress')}><i></i></div></div>
-      <a class="btn primary" id="mineGo"></a>
+      <a class="btn primary" id="mineGo"></a><button class="btn ghost" type="button" id="share">{t(lang, 'pg.share')}</button>
+    </section>
+    <SharePanel lang={lang} />
+    <section id="plans" hidden>
+      <div class="sechead"><h2>{t(lang, 'pg.mine')}</h2><span class="muted small">{t(lang, 'pg.mineNote')}</span></div>
+      <div class="card plans" id="planRows"></div>
+      <template id="planRow">
+        <div class="plan">
+          <div class="pm"><a data-at="name"></a> <span class="tag acc" data-at="on">{t(lang, 'pg.following')}</span><span class="tag" data-at="from">{t(lang, 'pg.fromShare')}</span><div class="muted small" data-at="info"></div></div>
+          <div class="pa"><button class="pill on" type="button" data-at="follow">{t(lang, 'pg.followPlan')}</button><button class="pill" type="button" data-at="share">{t(lang, 'pg.share')}</button><button class="pill" type="button" data-at="rename">{t(lang, 'pg.rename')}</button><button class="pill" type="button" data-at="delete">{t(lang, 'pg.delete')}</button></div>
+        </div>
+      </template>
     </section>
     <section class="cta"><div><h2>{t(lang, 'pg.ctaTitle')}</h2><p class="muted">{t(lang, 'pg.ctaText')}</p></div><a class="btn primary" href={href(lang, 'programs/builder')}>{t(lang, 'pg.build')}</a></section>
     <div class="sechead"><h2>{t(lang, 'pg.ready')}</h2>
@@ -45,32 +57,68 @@ const places = ['home', 'office', 'outdoor', 'gym'] as const;
     </div>
     <p class="note" id="empty" hidden aria-live="polite">{t(lang, 'pg.empty')}</p>
   </div>
-  <script type="application/json" id="pgData" set:html={JSON.stringify({ strings: stringsFor(lang, 'pg.'), info, builder: href(lang, 'programs/builder') }).replace(/</g, '\\u003c')} />
+  <script type="application/json" id="pgData" set:html={JSON.stringify({ strings: stringsFor(lang, 'pg.'), info, builder: href(lang, 'programs/builder'), sharePage: new URL(href(lang, 'programs/shared'), Astro.site).href }).replace(/</g, '\\u003c')} />
 </Base>
 <script>
   import { fromStrings } from '../../../lib/strings';
-  import { doneSet, nextSession, readActive } from '../../../lib/active';
-  const { strings, info, builder } = JSON.parse(document.getElementById('pgData')!.textContent!) as { strings: Record<string, string>; builder: string; info: Record<string, { title: string; url: string; weeks: number[] }> };
+  import { doneSet, followSaved, nextSession, planKey, readActive, readSaved, removePlan, renamePlan, type Active } from '../../../lib/active';
+  import { shareUrl } from '../../../lib/share';
+  import { sharePanel } from '../../../lib/sharePanel';
+  const { strings, info, builder, sharePage } = JSON.parse(document.getElementById('pgData')!.textContent!) as { strings: Record<string, string>; builder: string; sharePage: string; info: Record<string, { title: string; url: string; weeks: number[] }> };
   const t = fromStrings(strings);
-  const $ = (id: string) => document.getElementById(id)!;
-  const a = readActive();
-  const program = a?.kind === 'program' ? info[a.id] : null;
-  if (a && (program || a.kind === 'custom')) {
+  const $ = <E extends HTMLElement>(id: string) => document.getElementById(id) as E;
+  const share = sharePanel(t);
+
+  /** Tên, tiến độ và địa chỉ của một lịch; null nếu chương trình đã bị gỡ khỏi web. */
+  function view(a: Active) {
+    const program = a.kind === 'program' ? info[a.id] : null;
+    if (a.kind === 'program' && !program) return null;
     const all = a.kind === 'custom' ? a.plan.week.flatMap((s, i) => (s ? [i] : [])) : program!.weeks.map((_, i) => i);
     const done = [...doneSet(a)].filter((i) => all.includes(i)).length, next = nextSession(a, all);
-    const count = t('pg.doneOf', { a: done, b: all.length });
-    $('mineTitle').textContent = program ? program.title : t('pg.myPlan');
-    $('mineInfo').textContent = [
-      program ? t('pg.weekOf', { a: (program.weeks[next ?? all.length - 1] ?? 0) + 1, b: Math.max(...program.weeks) + 1 }) : t('pg.thisWeek'),
-      count, t('pg.onDevice'),
-    ].join(' · ');
-    const pct = Math.round((done / all.length) * 100), bar = document.querySelector<HTMLElement>('.bar')!;
-    bar.setAttribute('aria-valuenow', String(pct)); bar.querySelector('i')!.style.width = `${pct}%`;
-    const go = $('mineGo') as HTMLAnchorElement, url = program ? program.url : builder;
-    go.href = next === null ? url : `${url}?start=1#s${next}`;
-    go.textContent = next === null ? `✓ ${t('pg.allDone')}` : program ? `▶ ${t('pg.trainN', { n: next + 1 })}` : `▶ ${t('pg.start')}`;
-    $('mine').hidden = false;
+    const link = a.kind === 'custom' ? shareUrl(sharePage, a.input, a.plan) : new URL(program!.url, sharePage).href;
+    return {
+      a, all, done, next, link, url: program ? program.url : builder,
+      // Xem lịch không theo: chương trình có trang riêng, lịch tự tạo mở bằng trang xem lịch được chia sẻ.
+      see: new URL(link).pathname + new URL(link).hash,
+      name: a.name ?? (a.kind === 'custom' ? t('pg.planName', { goal: t(`pg.goal.${a.input.goal}`), n: all.length }) : program!.title),
+      info: [
+        program ? t('pg.weekOf', { a: (program.weeks[next ?? all.length - 1] ?? 0) + 1, b: Math.max(...program.weeks) + 1 }) : t('pg.thisWeek'),
+        t('pg.doneOf', { a: done, b: all.length }),
+      ],
+    };
   }
+  function draw() {
+    share.close();
+    const active = readActive(), current = active && view(active);
+    $('mine').hidden = !current;
+    if (current) {
+      const { done, all, next, url } = current;
+      $('mineTitle').textContent = current.name;
+      $('mineInfo').textContent = [...current.info, t('pg.onDevice')].join(' · ');
+      const pct = Math.round((done / all.length) * 100), bar = document.querySelector<HTMLElement>('.bar')!;
+      bar.setAttribute('aria-valuenow', String(pct)); bar.querySelector('i')!.style.width = `${pct}%`;
+      const go = $('mineGo') as HTMLAnchorElement;
+      go.href = next === null ? url : `${url}?start=1#s${next}`;
+      go.textContent = next === null ? `✓ ${t('pg.allDone')}` : current.a.kind === 'program' ? `▶ ${t('pg.trainN', { n: next + 1 })}` : `▶ ${t('pg.start')}`;
+      $('share').onclick = () => share.toggle($('share'), current.link, $('mine'));
+    }
+    const others = readSaved().flatMap((a) => view(a) ?? []), list = [...(current ? [current] : []), ...others];
+    $('plans').hidden = !others.length;
+    $('planRows').replaceChildren(...list.map((p) => {
+      const row = $<HTMLTemplateElement>('planRow').content.firstElementChild!.cloneNode(true) as HTMLElement;
+      const at = <E extends HTMLElement>(k: string) => row.querySelector<E>(`[data-at=${k}]`)!, key = planKey(p.a), on = p === current;
+      at('name').textContent = p.name; at<HTMLAnchorElement>('name').href = on ? p.url : p.see;
+      at('info').textContent = p.info.join(' · ');
+      at('on').hidden = !on; at('from').hidden = !(p.a.kind === 'custom' && p.a.shared);
+      at('follow').hidden = on;
+      at('follow').onclick = () => { followSaved(key); draw(); $('mineGo').focus(); };
+      at('share').onclick = () => share.toggle(at('share'), p.link, row);
+      at('rename').onclick = () => { const name = prompt(t('pg.renameAsk'), p.name); if (name !== null && name !== p.name) { renamePlan(key, name); draw(); } };
+      at('delete').onclick = () => { if (confirm(t('pg.confirmDelete', { name: p.name }))) { removePlan(key); draw(); } };
+      return row;
+    }));
+  }
+  draw();
   const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-place]')], cards = [...document.querySelectorAll<HTMLElement>('.pcard')];
   chips.forEach((b) => b.addEventListener('click', () => {
     chips.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
@@ -83,6 +131,8 @@ const places = ['home', 'office', 'outdoor', 'gym'] as const;
   .mine{display:flex;gap:18px;align-items:center;padding:16px;margin:16px 0;flex-wrap:wrap}.mine>div:first-child{flex:1;min-width:220px}.mine h2{margin:2px 0}
   .bar{height:8px;border-radius:9px;background:var(--surface2);overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;width:0;background:var(--accent)}
   .cta{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;background:var(--brand-soft);border-radius:16px;padding:20px 22px;margin:16px 0 26px}.cta p{margin:0}
+  .plans{padding:4px 16px;margin-bottom:26px}.plan{display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--border)}.plan:first-child{border-top:0}
+  .pm{flex:1 1 280px;min-width:0;overflow-wrap:anywhere}.pm a{font-weight:600;margin-inline-end:6px}.pa{display:flex;gap:6px;flex-wrap:wrap}
   .chips{display:flex;gap:8px;flex-wrap:wrap}.pcard[hidden]{display:none}.pcard p{margin:0 0 8px}.pcard .cbody>.small:last-child{margin-top:4px}
   @media (max-width:760px){.list{grid-template-columns:1fr}.pcard{display:grid;grid-template-columns:110px 1fr}.pcard :global(.body-svg),.pcard :global(.body-3d){height:120px}}
 </style>

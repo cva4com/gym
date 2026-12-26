@@ -3,6 +3,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import SessionStyles from '../../../components/SessionStyles.astro';
+import SharePanel from '../../../components/SharePanel.astro';
 import { t, stringsFor, useT, ENABLED_LOCALES } from '../../../i18n/ui';
 import { href } from '../../../lib/url';
 import { allExercises } from '../../../lib/exercises';
@@ -48,6 +49,8 @@ const html = (s: (typeof sessions)[number]) => sessionHtml(useT(lang) as T, {
         </dl>
         <button class="btn primary wide" type="button" id="follow">{t(lang, 'pg.follow')}</button>
         <button class="btn ghost wide" type="button" id="stop" hidden>{t(lang, 'pg.stop')}</button>
+        <button class="btn ghost wide" type="button" id="share">{t(lang, 'pg.share')}</button>
+        <SharePanel lang={lang} />
         <p class="warn">⚠ {t(lang, 'ex.safety')}</p>
       </aside>
     </div>
@@ -58,6 +61,7 @@ const html = (s: (typeof sessions)[number]) => sessionHtml(useT(lang) as T, {
   import { fromStrings } from '../../../lib/strings';
   import { beginSession, doneSet, nextSession, readActive, startProgram, stopActive, type Active } from '../../../lib/active';
   import { bindSessions } from '../../../lib/follow';
+  import { sharePanel } from '../../../lib/sharePanel';
   const root = document.getElementById('program')!, id = root.dataset.id!, t = fromStrings(JSON.parse(root.dataset.strings!));
   const cards = [...root.querySelectorAll<HTMLElement>('[data-session]')], all = cards.map((c) => Number(c.dataset.session));
   const tabs = [...root.querySelectorAll<HTMLButtonElement>('[data-week]')], lists = [...root.querySelectorAll<HTMLElement>('[data-days]')];
@@ -90,11 +94,11 @@ const html = (s: (typeof sessions)[number]) => sessionHtml(useT(lang) as T, {
     if (start) document.getElementById(`s${next}`)?.scrollIntoView({ block: 'start' });
   }
   tabs.forEach((b) => b.addEventListener('click', () => showWeek(b.dataset.week!)));
-  $('follow').addEventListener('click', () => {
-    if (readActive() && !confirm(t('pg.confirmReplace'))) return;
-    active = startProgram(id); render(); openNext();
-  });
+  $('follow').addEventListener('click', () => { active = startProgram(id); render(); openNext(); });
   $('stop').addEventListener('click', () => { if (confirm(t('pg.confirmStop'))) { stopActive(); active = null; render(); } });
+  // Chương trình có sẵn đã có trang riêng nên chia sẻ luôn địa chỉ trang này.
+  const share = sharePanel(t);
+  $('share').addEventListener('click', () => share.toggle($('share'), document.querySelector<HTMLLinkElement>('link[rel=canonical]')!.href));
   render();
   openNext(new URLSearchParams(location.search).has('start'));
 </script>
@@ -102,6 +106,6 @@ const html = (s: (typeof sessions)[number]) => sessionHtml(useT(lang) as T, {
   .g{display:grid;grid-template-columns:1fr 320px;gap:26px;margin-top:16px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
   .days{display:grid;gap:14px}.days[hidden]{display:none}
   .side{padding:16px;align-self:start;position:sticky;top:80px}.side dl{margin:0 0 14px}.side dl div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--border);font-size:14px}.side dt{color:var(--muted)}.side dd{margin:0;font-weight:600;text-align:end}
-  .wide{width:100%;justify-content:center}.side .warn{margin:14px 0 0}
+  .wide{width:100%;justify-content:center;margin-top:8px}.side .warn{margin:14px 0 0}
   @media (max-width:760px){.g{grid-template-columns:1fr}.side{order:-1;position:static}}
 </style>

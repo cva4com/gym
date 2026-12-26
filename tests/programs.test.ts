@@ -4,7 +4,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { programSessions } from '../src/lib/programs';
 import { dayName, sessionHtml, setsText } from '../src/lib/session';
 import { WARMUP } from '../src/lib/planner';
-import { beginSession, doneSet, finishSession, nextSession, readActive, saveCustom, startProgram, stopActive, toggleItem, undoSession } from '../src/lib/active';
+import { beginSession, doneSet, finishSession, followSaved, hasPlan, keepShared, nextSession, planKey, readActive, readSaved, removePlan, renamePlan, saveCustom, startProgram, stopActive, toggleItem, undoSession } from '../src/lib/active';
 
 const load = (dir: string) => new Map(readdirSync(dir).map((f) => [f.replace('.yaml', ''), parse(readFileSync(`${dir}/${f}`, 'utf8'))]));
 const exercises = load('src/content/exercises'), programs = load('src/content/programs');
@@ -69,7 +69,43 @@ describe('tiến độ lưu trên máy', () => {
     expect(nextSession(finishSession(a, 4, wed), [0, 2, 4], wed)).toBe(0);
     expect(doneSet(a, nextMon).size).toBe(0);
   });
+  const input = { goal: 'muscle' as const, place: 'gym', equipment: ['dumbbell'], level: 'beginner' as const, days: 2, minutes: 30 };
+  const plan = { week: [session, null, null, session, null, null, null], rest: 90, missing: [] };
+  it('nhiều lịch: đổi lịch không mất tiến độ, không lưu trùng (005 AC-11, AC-12)', () => {
+    const first = finishSession(custom(), 0, wed), key = planKey(first);
+    const p = finishSession(startProgram('p'), 0, wed);
+    expect([readActive(), readSaved()]).toEqual([p, [first]]);
+    followSaved(key);
+    expect([readActive(), readSaved()]).toEqual([first, [p]]);
+    expect(startProgram('p').done).toHaveLength(1);
+    custom(); custom();
+    expect([planKey(readActive()!), readSaved().length]).toEqual([key, 1]);
+  });
+  it('lưu lịch từ link: đang theo lịch khác thì chỉ cất, chưa theo lịch nào thì theo luôn (005 AC-4, AC-5)', () => {
+    const a = custom();
+    keepShared(input, plan); keepShared(input, plan);
+    expect([readActive(), readSaved().length, hasPlan(input, plan)]).toEqual([a, 1, 'saved']);
+    stopActive(); removePlan(planKey(readSaved()[0]));
+    expect(hasPlan(input, plan)).toBeNull();
+    keepShared(input, plan);
+    expect([hasPlan(input, plan), readSaved()]).toEqual(['active', []]);
+  });
+  it('đổi tên, xóa đúng lịch (005 AC-13)', () => {
+    const a = custom(); keepShared(input, plan);
+    const key = planKey(readSaved()[0]);
+    renamePlan(key, '  Lịch tập tạ  '); renamePlan(planKey(a), 'Ở nhà');
+    expect([readSaved()[0].name, readActive()!.name]).toEqual(['Lịch tập tạ', 'Ở nhà']);
+    renamePlan(key, ' '); expect(readSaved()[0].name).toBeUndefined();
+    removePlan(planKey(a)); expect([readActive(), readSaved().length]).toEqual([null, 1]);
+  });
+  it('tab cũ ghi tiến độ sau khi tab khác đã đổi lịch: không đè lịch đang theo', () => {
+    const old = custom(), now = startProgram('p');
+    finishSession(old, 0, wed);
+    expect(readActive()).toEqual(now);
+    expect(readSaved()[0].done).toHaveLength(1);
+  });
   it('dữ liệu hỏng thì bỏ qua', () => {
+    store['gymA4.plans.v1'] = '[null,{"v":1,"kind":"custom","done":[],"input":{},"plan":{"week":[]}}]'; expect(readSaved()).toEqual([]);
     for (const bad of ['{', '{"v":1}', '{"v":1,"kind":"custom","done":[]}', '{"v":2,"kind":"program","id":"x","done":[]}']) { store['gymA4.plan.v1'] = bad; expect(readActive()).toBeNull(); }
   });
 });

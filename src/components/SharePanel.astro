@@ -1,0 +1,16 @@
+---
+// Khung chia sẻ lịch tập: hiện link, chép, gửi qua ứng dụng (kế hoạch 005). Script ở src/lib/sharePanel.ts.
+import { t } from '../i18n/ui';
+const { lang } = Astro.props as { lang: string };
+---
+<section class="card sharebox" id="shareBox" aria-labelledby="shareTitle" hidden>
+  <h3 id="shareTitle">{t(lang, 'pg.shareTitle')}</h3>
+  <div class="line"><input type="text" id="shareUrl" readonly dir="ltr" aria-label={t(lang, 'pg.shareLink')} />
+    <button class="btn primary" type="button" id="shareCopy">{t(lang, 'pg.shareCopy')}</button>
+    <button class="btn ghost" type="button" id="shareSend" hidden>{t(lang, 'pg.shareSend')}</button></div>
+  <p class="muted small">{t(lang, 'pg.shareNote')}</p>
+</section>
+<style>
+  .sharebox{padding:14px 16px;margin:12px 0}.sharebox p{margin:8px 0 0}.line{display:flex;gap:8px;flex-wrap:wrap}
+  input{flex:1 1 220px;min-width:0;border:1px solid var(--border);background:var(--surface2);color:var(--text);border-radius:10px;padding:10px 12px;font-size:14px;text-overflow:ellipsis}
+</style>

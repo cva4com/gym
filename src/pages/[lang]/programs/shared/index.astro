@@ -1,0 +1,82 @@
+---
+// Xem lịch tập người khác chia sẻ và lưu thành lịch của mình (kế hoạch 005). Lịch nằm trong link sau dấu "#", đọc trên trình duyệt.
+import Base from '../../../../layouts/Base.astro';
+import SessionStyles from '../../../../components/SessionStyles.astro';
+import { t, langPaths, stringsFor, type UIKey } from '../../../../i18n/ui';
+import { href } from '../../../../lib/url';
+import { allExercises } from '../../../../lib/exercises';
+import { exView } from '../../../../lib/programView';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: string };
+const exs = await allExercises();
+const gear = [...new Set(exs.flatMap((e) => e.data.equipment))].map((q) => `eq.${q}` as UIKey);
+const strings = stringsFor(lang, 'pg.', ['ex.easier', 'ex.cameraTitle', 'place.home', 'place.office', 'place.outdoor', 'place.gym', 'lvl.beginner', 'lvl.intermediate', 'lvl.advanced', ...gear]);
+const data = { lang, strings, counter: href(lang, 'counter'), exercises: exs.map((e) => ({ ...exView(e, lang), places: e.data.places, equipment: e.data.equipment, primary: e.data.primary, level: e.data.level, minutes: e.data.minutes, sets: e.data.sets })) };
+---
+<Base lang={lang} section="programs" title={t(lang, 'pg.sharedTitle')} description={t(lang, 'pg.sharedDesc')} noindex>
+  <div class="wrap" style="padding-top:18px">
+    <a class="muted small" href={href(lang, 'programs')}>{t(lang, 'ui.back')} · {t(lang, 'pg.title')}</a>
+    <h1 style="margin-top:8px">{t(lang, 'pg.sharedTitle')}</h1>
+    <noscript><p class="note">{t(lang, 'pg.sharedJs')}</p></noscript>
+    <div id="shared" hidden>
+      <p class="muted" id="sum" style="margin:0 0 8px"></p>
+      <div id="tags"></div>
+      <section class="card savebox">
+        <div><b id="saveTitle"></b><div class="muted small" id="saveText"></div></div>
+        <button class="btn primary" type="button" id="save">{t(lang, 'pg.sharedSave')}</button>
+        <button class="btn primary" type="button" id="follow" hidden>{t(lang, 'pg.followPlan')}</button>
+        <a class="btn primary" id="open" href={href(lang, 'programs/builder')} hidden>{t(lang, 'pg.sharedOpen')}</a>
+      </section>
+      <p class="note" id="removed" hidden></p>
+      <div class="week" id="week"></div>
+      <div class="res" id="res"></div>
+      <p class="warn">⚠ {t(lang, 'ex.safety')}</p>
+    </div>
+    <section class="card bad" id="bad" hidden>
+      <h2>{t(lang, 'pg.sharedBad')}</h2><p class="muted">{t(lang, 'pg.sharedBadText')}</p>
+      <a class="btn primary" href={href(lang, 'programs/builder')}>{t(lang, 'pg.build')}</a>
+    </section>
+  </div>
+  <script type="application/json" id="planData" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  <SessionStyles />
+</Base>
+<script>
+  import { fromStrings } from '../../../../lib/strings';
+  import { hasPlan, keepShared, readActive, saveCustom } from '../../../../lib/active';
+  import { codeFromHash, decodePlan } from '../../../../lib/share';
+  import { drawPlan, type PlanExerciseView } from '../../../../lib/planView';
+  const { lang, strings, counter, exercises } = JSON.parse(document.getElementById('planData')!.textContent!) as { lang: string; strings: Record<string, string>; counter: string; exercises: PlanExerciseView[] };
+  const T = fromStrings(strings);
+  const $ = (id: string) => document.getElementById(id)!;
+  const shared = decodePlan(codeFromHash(location.hash), exercises);
+
+  if (shared) {
+    const { input, plan, removed } = shared;
+    $('sum').textContent = T('pg.sharedSum', { n: plan.week.filter(Boolean).length, m: input.minutes });
+    const gear = input.equipment.length ? input.equipment : ['none'];
+    $('tags').replaceChildren(...[`pg.goal.${input.goal}`, `place.${input.place}`, `lvl.${input.level}`, ...gear.map((q) => `eq.${q}`)].map((k) => {
+      const s = document.createElement('span'); s.className = 'tag'; s.textContent = T(k); return s;
+    }));
+    $('removed').hidden = !removed; $('removed').textContent = T('pg.sharedRemoved', { n: removed });
+    drawPlan(T, lang, plan, new Map(exercises.map((e) => [e.id, e])), counter, $('week'), $('res'));
+
+    const status = () => {
+      const kept = hasPlan(input, plan), other = readActive();
+      $('save').hidden = !!kept; $('follow').hidden = kept !== 'saved'; $('open').hidden = kept !== 'active';
+      $('saveTitle').textContent = kept ? `✓ ${T(kept === 'active' ? 'pg.sharedMine' : 'pg.sharedKept')}` : T('pg.sharedAsk');
+      $('saveText').textContent = kept ? T(kept === 'active' ? 'pg.sharedMineText' : 'pg.sharedKeptText') : [...(other ? [T('pg.sharedKeep')] : []), T('pg.sharedWhere')].join(' ');
+    };
+    $('save').addEventListener('click', () => { keepShared(input, plan); status(); $(hasPlan(input, plan) === 'active' ? 'open' : 'follow').focus(); });
+    $('follow').addEventListener('click', () => { saveCustom(input, plan); status(); $('open').focus(); });
+    status();
+    $('shared').hidden = false;
+  } else $('bad').hidden = false;
+
+  // Đổi ngôn ngữ thì vẫn giữ lịch đang xem.
+  document.querySelectorAll<HTMLOptionElement>('[data-lang-picker] option[data-href]').forEach((o) => { o.dataset.href += location.hash; });
+  addEventListener('hashchange', () => location.reload());
+</script>
+<style>
+  .savebox{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:14px 16px;margin:12px 0}.savebox>div{flex:1 1 240px}
+  .bad{padding:22px;margin-top:16px;max-width:560px}.bad p{margin:0 0 14px}
+</style>

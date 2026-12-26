@@ -45,7 +45,7 @@ const WEIGHT: Record<Goal, Record<Pattern, number>> = {
   muscle: { legs: 2, push: 2, pull: 2, core: 1, cardio: 0 },
   health: { legs: 2, push: 1, pull: 1, core: 1, cardio: 1 },
 };
-const REST: Record<Goal, number> = { fatloss: 30, muscle: 90, health: 60 };
+export const REST: Record<Goal, number> = { fatloss: 30, muscle: 90, health: 60 };
 const FOCUS: Record<Focus, Pattern[]> = { full: ORDER, upper: ['push', 'pull', 'core'], lower: ['legs', 'core', 'cardio'] };
 
 export function patternOf(primary: string[]): Pattern {
@@ -55,6 +55,14 @@ export function patternOf(primary: string[]): Pattern {
   if (['chest', 'shoulders', 'triceps'].includes(m)) return 'push';
   if (['back', 'biceps', 'forearms', 'traps'].includes(m)) return 'pull';
   return 'core';
+}
+
+/** Một bài trong lịch: số hiệp và gợi ý biến thể dễ theo cấp độ của người dùng. */
+export function planItem(e: PlanExercise, level: Level): PlanItem {
+  return {
+    id: e.id, pattern: patternOf(e.primary), stretch: LEVELS.indexOf(e.level) > LEVELS.indexOf(level),
+    sets: level === 'beginner' ? e.sets.beginner : e.sets.intermediate,
+  };
 }
 
 export function buildPlan(all: PlanExercise[], input: PlanInput): Plan {
@@ -102,10 +110,7 @@ export function buildPlan(all: PlanExercise[], input: PlanInput): Plan {
     if (!picked.length) return null;
     const rounds = Math.min(MAX_ROUNDS, Math.floor(budget / time));
     const items = picked
-      .map((e): PlanItem => ({
-        id: e.id, pattern: patternOf(e.primary), stretch: LEVELS.indexOf(e.level) > userLevel,
-        sets: input.level === 'beginner' ? e.sets.beginner : e.sets.intermediate,
-      }))
+      .map((e) => planItem(e, input.level))
       .sort((a, b) => ORDER.indexOf(a.pattern) - ORDER.indexOf(b.pattern));
     return { focus, items, rounds, minutes: WARMUP + time * rounds };
   };

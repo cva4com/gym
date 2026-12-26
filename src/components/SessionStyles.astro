@@ -1,5 +1,5 @@
 ---
-// CSS của thẻ buổi tập (src/lib/session.ts). Để global vì thẻ được tạo từ chuỗi HTML.
+// CSS của thẻ buổi tập (src/lib/session.ts) và lịch tuần (src/lib/planView.ts). Để global vì thẻ được tạo từ chuỗi HTML.
 ---
 <style is:global>
   .day{padding:14px 16px;scroll-margin-top:80px}.day.next{border:2px solid var(--brand)}
@@ -11,5 +11,10 @@
   .exrow .m{flex:1;min-width:0}.exrow b{display:block;font-size:14px}.exrow .easy{font-size:12px;color:var(--brand)}
   .exrow .tick{width:22px;height:22px;flex:none;accent-color:var(--accent)}
   .exrow .camb{font-size:12px;border:1px solid var(--border);border-radius:999px;padding:5px 10px;white-space:nowrap}
+  .week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:12px 0}
+  .week .wd{border:1px solid var(--border);border-radius:10px;text-align:center;padding:8px 2px;font-size:12px;background:var(--surface);color:var(--muted);overflow-wrap:anywhere}
+  .week .wd.on{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}.week b{display:block;font-size:13px}
+  .res{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+  @media (max-width:760px){.week .wd{font-size:10px}}
   .finish{padding-top:8px}.finish .btn{width:100%;justify-content:center}
 </style>
