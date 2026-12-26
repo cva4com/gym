@@ -5,6 +5,11 @@ import SexToggle from '../../../components/SexToggle.astro';
 import ModelToggle from '../../../components/ModelToggle.astro';
 import BreathGuide from '../../../components/BreathGuide.astro';
 import ExerciseCard from '../../../components/ExerciseCard.astro';
+import FormPairs from '../../../components/FormPairs.astro';
+import Refs from '../../../components/Refs.astro';
+import InfoNotice from '../../../components/InfoNotice.astro';
+import { restMistakes } from '../../../lib/forms';
+import { getCollection } from 'astro:content';
 import { t, ENABLED_LOCALES } from '../../../i18n/ui';
 import { href } from '../../../lib/url';
 import { allExercises, exText } from '../../../lib/exercises';
@@ -27,6 +32,9 @@ const related = (await allExercises()).filter((e) => e.id !== ex.id && (breath ?
 const energy = { style: '3d' as const, src: `${SITE_CONFIG.energyDir}/${ex.id}` };
 const hasEnergy = path3d(ex.id, energy) !== null;
 const showMt = tx.fallback || tx.translation === 'machine';
+// Bài chưa có file trong content/forms thì không hiện khu đúng / sai và tài liệu (kế hoạch 004).
+const form = (await getCollection('forms')).find((f) => f.id === ex.id)?.data;
+const mistakes = restMistakes(tx.mistakes, form?.pairs);
 ---
 <Base lang={lang} section="exercises" title={tx.title} description={tx.summary}>
   <div class="wrap" style="padding-top:18px">
@@ -49,7 +57,7 @@ const showMt = tx.fallback || tx.translation === 'machine';
 
         <h2 style="margin-top:20px">{t(lang, 'ex.how')}</h2>
         <ol class="steps">{tx.steps.map((s) => <li>{s}</li>)}</ol>
-        {tx.mistakes.length > 0 && (<><h2>{t(lang, 'ex.mistakes')}</h2><ul>{tx.mistakes.map((m) => <li>{m}</li>)}</ul></>)}
+        {mistakes.length > 0 && (<><h2>{t(lang, 'ex.mistakes')}</h2><ul>{mistakes.map((m) => <li>{m}</li>)}</ul></>)}
       </div>
       <div>
         {breath && <span class="tag">{t(lang, d.breath ? 'br.tag' : 'br.calm')}</span>}
@@ -84,6 +92,10 @@ const showMt = tx.fallback || tx.translation === 'machine';
         <p class="warn" style="margin-top:18px">⚠ {t(lang, breath ? 'br.safety' : 'ex.safety')}</p>
       </div>
     </div>
+
+    {form && <FormPairs lang={lang} slug={ex.id} form={form} hasEnergy={hasEnergy} />}
+    {form && <Refs lang={lang} slug={ex.id} refs={form.refs} />}
+    <InfoNotice lang={lang} title={tx.title} reviewed={d.reviewed && (form?.reviewed ?? true)} />
 
     {related.length > 0 && (
       <section class="sec"><h2>{t(lang, 'ex.related')}</h2><div class="grid cols3">{related.map((r) => <ExerciseCard ex={r} lang={lang} />)}</div></section>

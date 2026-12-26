@@ -38,7 +38,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/prisoner-squat
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: 'Watch the knees, heels and back: the three places a squat most often goes wrong.'

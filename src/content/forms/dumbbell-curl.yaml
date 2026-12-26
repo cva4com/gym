@@ -24,7 +24,7 @@ refs:
   url: https://www.canr.msu.edu/videos/standing-curls
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Torso and upper arms stay still, only the forearms move.

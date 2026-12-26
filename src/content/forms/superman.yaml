@@ -27,7 +27,7 @@ refs:
   url: https://ucalgary.ca/shred-injuries/all-sports/field-hockey/superman-holds
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Eyes on the floor, neck in line with your back.

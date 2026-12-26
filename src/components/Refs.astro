@@ -1,0 +1,56 @@
+---
+// Tài liệu tham khảo (kế hoạch 004, AC-9..11): video và ảnh người thật, rồi danh sách nguồn chữ.
+import Video from './Video.astro';
+import { t } from '../i18n/ui';
+import { asset } from '../lib/url';
+import { shownRefs, type FormRef } from '../lib/forms';
+import { SHOW_DRAFTS } from '../lib/review';
+
+const { lang, slug, refs } = Astro.props as { lang: string; slug: string; refs: FormRef[] };
+const shown = shownRefs(refs, SHOW_DRAFTS);
+const videos = shown.flatMap((r) => (r.type === 'video' && r.youtube ? [r] : []));
+const photos = shown.flatMap((r) => (r.type === 'photo' ? [r] : []));
+const links = shown.flatMap((r) => (r.type === 'photo' || (r.type === 'video' && r.youtube) ? [] : [r]));
+const language = (code: string) => new Intl.DisplayNames([lang], { type: 'language' }).of(code);
+const date = (s: string) => new Intl.DateTimeFormat(lang, { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'UTC' }).format(new Date(s));
+---
+<section class="sec refsec">
+  <h2>{t(lang, 'ref.title')}</h2>
+  {(videos.length > 0 || photos.length > 0) && (
+    <>
+      <h3>{t(lang, 'ref.people')}</h3>
+      <div class="real">
+        {videos.map((v) => (
+          <div>
+            <Video lang={lang} id={v.youtube!} title={v.title} fig={slug} />
+            <div class="muted small">{v.publisher} · {language(v.lang)}{!v.watched && <> · {t(lang, 'ref.unwatched')}</>}</div>
+          </div>
+        ))}
+        {photos.map((p) => (
+          <figure>
+            <img src={asset(p.src)} alt={p.title} loading="lazy" />
+            <figcaption class="small"><b>{p.title}</b><div class="muted">{p.author} · {p.license} · <a href={p.url} target="_blank" rel="noopener">{t(lang, 'ref.original')}</a></div></figcaption>
+          </figure>
+        ))}
+      </div>
+    </>
+  )}
+  <ul class="refs">
+    {links.map((r) => (
+      <li>
+        <span class="tag">{t(lang, `ref.${r.type}` as any)}</span>
+        <div>
+          <a href={r.url} target="_blank" rel="noopener">{r.title}</a>
+          <div class="muted small">{r.publisher} · {language(r.lang)} · {t(lang, 'ref.seen', { date: date(r.seen) })}</div>
+        </div>
+      </li>
+    ))}
+  </ul>
+</section>
+<style>
+  .refsec{padding-bottom:0}
+  .real{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;margin-bottom:8px}.real figure{margin:14px 0}.real img{width:100%;border-radius:16px}
+  .refs{list-style:none;margin:0;padding:0}.refs li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--border)}
+  .refs a{text-decoration:underline;text-underline-offset:3px;font-weight:600;overflow-wrap:anywhere}.refs .tag{justify-self:start;align-self:start;margin:2px 0 0}
+  @media (max-width:760px){.real{grid-template-columns:minmax(0,1fr)}.refs li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>

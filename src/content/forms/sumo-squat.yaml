@@ -30,7 +30,7 @@ refs:
   url: https://www.youtube.com/watch?v=IuNsvLuCgCA
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Knees follow your toes, torso stays upright.

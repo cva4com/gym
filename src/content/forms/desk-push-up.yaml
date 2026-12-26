@@ -22,7 +22,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/incline-push-up
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Body straight from head to heels, on a desk that does not move.

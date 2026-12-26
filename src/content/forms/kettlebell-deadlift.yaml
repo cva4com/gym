@@ -30,7 +30,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/kettlebell-deadlift
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Straight back on the way down, stand tall at the top without leaning back.

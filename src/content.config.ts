@@ -204,4 +204,23 @@ const menus = defineCollection({
   }),
 });
 
-export const collections = { exercises, products, programs, trends, audiences, topics, posts, blog, foods, meals, menus };
+/** Tư thế đúng và sai, tài liệu tham khảo (kế hoạch 004): một file cho mỗi bài, cùng tên với file bài tập */
+const refText = { title: z.string(), publisher: z.string(), url: z.url(), lang: z.string(), seen: z.string() };
+const formText = z.object({ hint: z.string(), pairs: z.array(z.object({ title: z.string(), right: z.string(), why: z.string(), fix: z.string() })).min(1) });
+const forms = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/forms' }),
+  schema: z.object({
+    reviewed: z.boolean().default(false),
+    /** `id` là tên hình sai, `mistake` là dòng tương ứng trong "Lỗi thường gặp" */
+    pairs: z.array(z.object({ id: z.string(), mistake: z.number().int().min(0).optional() })).min(1),
+    refs: z.array(z.discriminatedUnion('type', [
+      z.object({ type: z.enum(['guide', 'article', 'study']), ...refText }),
+      z.object({ type: z.literal('video'), ...refText, youtube: z.string().optional(), watched: z.boolean().default(false) }),
+      /** Ảnh người thật bắt buộc ghi tác giả, giấy phép, link gốc */
+      z.object({ type: z.literal('photo'), src: z.string(), title: z.string(), author: z.string(), license: z.string(), url: z.url() }),
+    ])).min(2),
+    i18n: i18n(formText),
+  }),
+});
+
+export const collections = { exercises, products, programs, trends, audiences, topics, posts, blog, foods, meals, menus, forms };

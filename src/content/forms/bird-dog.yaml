@@ -24,7 +24,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/bird-dog
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Back and hips stay still, only the arm and leg move.

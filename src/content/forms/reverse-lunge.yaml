@@ -30,7 +30,7 @@ refs:
   url: https://www.youtube.com/watch?v=3QoJr2fAtuE
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Watch the front knee and your torso.

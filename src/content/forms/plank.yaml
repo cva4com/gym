@@ -29,7 +29,7 @@ refs:
   url: https://ucalgary.ca/shred-injuries/all-sports/ringette/front-plank
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 - type: video
   title: Plank
   publisher: NASM
@@ -37,7 +37,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/plank
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: 'Follow the line from shoulder to hip to ankle: straight is right, a bend at the hip is wrong.'

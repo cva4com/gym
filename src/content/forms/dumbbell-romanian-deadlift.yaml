@@ -24,7 +24,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/dumbbell-romanian-deadlift
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Hips go back, back stays straight, knees only slightly bent.

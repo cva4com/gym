@@ -22,7 +22,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/bench-dips
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: 'Seen from behind: both elbows point straight back.'

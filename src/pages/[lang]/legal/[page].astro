@@ -1,18 +1,35 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import { t, ENABLED_LOCALES } from '../../../i18n/ui';
-import { LEGAL } from '../../../lib/legal';
+import { LEGAL, blocks } from '../../../lib/legal';
+import { href } from '../../../lib/url';
+import { reportUrl } from '../../../lib/forms';
+import { SITE_CONFIG } from '../../../config/site';
 export function getStaticPaths() {
   return ENABLED_LOCALES.flatMap((l) => Object.keys(LEGAL).map((p) => ({ params: { lang: l.code, page: p } })));
 }
 const { lang, page } = Astro.params as { lang: string; page: keyof typeof LEGAL };
 const doc = LEGAL[page][lang as 'en' | 'vi'] ?? LEGAL[page].en;
+const body = blocks(doc.body);
+// Trang dài (kế hoạch 004) có mục lục cho 5 phần đầu.
+const toc = page === 'accuracy' ? body.flatMap((b) => (b.kind === 'h2' ? [b.text] : [])).slice(0, 5) : [];
+const report = reportUrl(SITE_CONFIG.reportFormUrl, '', Astro.url.href);
 ---
 <Base lang={lang} section="more" title={doc.title} description={doc.body[0]}>
   <article class="wrap prose">
     <h1>{doc.title}</h1>
-    <p class="muted small">{t(lang, 'legal.updated')}: 2026-12-23</p>
-    {doc.body.map((p) => (p.startsWith('## ') ? <h2>{p.slice(3)}</h2> : <p>{p}</p>))}
+    <p class="muted small">{t(lang, 'legal.updated')}: {doc.updated ?? '2026-12-23'}</p>
+    {body.map((b, i) => (
+      <>
+        {b.kind === 'h2' && <h2 id={`s${toc.indexOf(b.text) + 1 || 'x' + i}`}>{b.text}</h2>}
+        {b.kind === 'ul' && <ul>{b.items.map((x) => <li>{x}</li>)}</ul>}
+        {b.kind === 'p' && <p>{b.parts.map((x) => (x.href ? <a class="ln" href={x.href.startsWith('https:') ? x.href : href(lang, x.href)}>{x.text}</a> : x.text))}</p>}
+        {b.kind === 'report' && (report
+          ? <p><a class="btn primary" href={report} target="_blank" rel="noopener">⚑ {t(lang, 'info.send')}</a></p>
+          : <p><a class="btn primary" href="https://github.com/cva4com/gym/issues/new" target="_blank" rel="noopener">⚑ {t(lang, 'info.send')}</a></p>)}
+        {i === 0 && toc.length > 0 && <nav class="chips">{toc.map((h, n) => <a class="pill" href={`#s${n + 1}`}>{h}</a>)}</nav>}
+      </>
+    ))}
   </article>
 </Base>
-<style>.prose{max-width:760px;padding-top:28px;padding-bottom:24px}.prose h2{margin-top:22px}</style>
+<style>.prose{max-width:760px;padding-top:28px;padding-bottom:24px}.prose h2{margin-top:22px}.ln{text-decoration:underline;text-underline-offset:3px}</style>

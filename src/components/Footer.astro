@@ -20,6 +20,7 @@ const { lang } = Astro.props as { lang: string };
         <a href={href(lang, 'legal/about')}>{t(lang, 'footer.about')}</a>
         <a href={href(lang, 'legal/privacy')}>{t(lang, 'footer.privacy')}</a>
         <a href={href(lang, 'legal/disclaimer')}>{t(lang, 'footer.disclaimerLink')}</a>
+        <a href={href(lang, 'legal/accuracy')}>{t(lang, 'footer.accuracy')}</a>
         <a href={href(lang, 'legal/affiliate')}>{t(lang, 'footer.affiliate')}</a>
       </nav>
       <p data-install hidden><button class="pill" type="button">⤓ {t(lang, 'pwa.install')}</button></p>

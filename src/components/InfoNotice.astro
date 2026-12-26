@@ -1,0 +1,22 @@
+---
+// Cảnh báo "chỉ để tham khảo" ở mọi trang bài tập (AC-6, AC-8, AC-13).
+import { t } from '../i18n/ui';
+import { href } from '../lib/url';
+import { reportUrl } from '../lib/forms';
+import { SITE_CONFIG } from '../config/site';
+
+const { lang, title, reviewed } = Astro.props as { lang: string; title: string; reviewed: boolean };
+const report = reportUrl(SITE_CONFIG.reportFormUrl, title, Astro.url.href);
+---
+<aside class="info">
+  <p><b>{t(lang, 'info.warn')}</b> {t(lang, 'info.contact')}</p>
+  {!reviewed && <p class="muted small">{t(lang, 'info.ai')}</p>}
+  <div class="chips">
+    <a class="pill" href={href(lang, 'legal/accuracy')}>{t(lang, 'info.more')}</a>
+    {report && <a class="pill" href={report} target="_blank" rel="noopener">⚑ {t(lang, 'info.report')}</a>}
+  </div>
+</aside>
+<style>
+  .info{border-inline-start:4px solid var(--accent);background:var(--accent-soft);padding:14px 18px;border-radius:8px;margin:24px 0 0}
+  .info p{margin:0 0 10px}.info .chips{display:flex;flex-wrap:wrap;gap:10px}
+</style>

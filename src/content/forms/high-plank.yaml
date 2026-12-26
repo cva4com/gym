@@ -24,7 +24,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/straight-arm-plank
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Shoulders right above your wrists, body straight from head to heels.

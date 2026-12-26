@@ -23,6 +23,12 @@ export const SITE_CONFIG = {
    *   wrap: { 'shopee:VN': 'https://.../deeplink?url={url}' }  mẫu deep link của mạng affiliate, {url} = link gốc
    */
   affiliate: { amazonTags: {}, wrap: {} } as AffiliateConfig,
+  /**
+   * Nút "Báo thông tin sai" (kế hoạch 004): link điền sẵn của Google Form, trong đó câu "bài tập" điền `BAI` và câu "đường dẫn" điền `LINK`.
+   * Đang dùng tạm trang Facebook; đổi sang Google Form thì dán link vào đây (cách tạo: docs/specs/004-tu-the-dung-sai/plan.md).
+   * Để trống = ẩn nút; trang legal/accuracy dùng link GitHub.
+   */
+  reportFormUrl: 'https://www.facebook.com/CVA4com' as string,
   /** Thống kê lượt xem. 'ga4' dùng cookie: đổi hoặc tắt thì sửa mục Thống kê ở lib/legal.ts cho khớp. */
   analytics: { provider: 'ga4' as 'none' | 'ga4' | 'cloudflare' | 'goatcounter', token: 'G-0SM6SYKD3T' },
 };

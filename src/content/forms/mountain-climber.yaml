@@ -28,7 +28,7 @@ refs:
   url: https://www.youtube.com/watch?v=Ck_hRt6HMC8
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Hold your body like a high plank while your knees drive in.

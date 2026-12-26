@@ -30,7 +30,7 @@ refs:
   url: https://www.canr.msu.edu/videos/standing-dumbell-press
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: The weights travel straight up overhead while your torso stays still.

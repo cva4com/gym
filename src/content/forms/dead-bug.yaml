@@ -22,7 +22,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/dead-bug
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Lower back stays pressed into the floor throughout.

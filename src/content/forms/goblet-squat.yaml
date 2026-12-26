@@ -30,7 +30,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/goblet-squat
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Weight close to your chest, upper back tall, whole foot on the floor.

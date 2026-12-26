@@ -18,7 +18,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/push-up
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 - type: guide
   title: Push-up, Exercise Library
   publisher: ACE

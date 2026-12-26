@@ -24,7 +24,7 @@ refs:
   url: https://www.canr.msu.edu/videos/single-arm-dumbbell-row
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: Back straight and shoulders level while you pull.

@@ -22,7 +22,7 @@ refs:
   url: https://www.nasm.org/resource-center/exercise-library/floor-bridge
   lang: en
   seen: '2026-12-25'
-  watched: false
+  watched: true
 i18n:
   en:
     hint: At the top, knees, hips and shoulders form one straight line.
