@@ -11,7 +11,7 @@ img,svg{max-width:100%}
 header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
 .top .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;letter-spacing:-.5px;white-space:nowrap}
-.logo b{background:var(--brand);color:var(--brand-ink);border-radius:8px;padding:2px 7px;font-size:15px}
+.logo b{background:var(--brand);color:var(--brand-ink);border-radius:8px;padding:2px 7px;font-size:15px}.logo a{padding:8px 0}
 nav.main{display:flex;gap:18px;font-size:14px;color:var(--muted);flex:1;flex-wrap:wrap}nav.main a[aria-current]{color:var(--text);font-weight:600}
 .tools-bar{display:flex;gap:8px;align-items:center;margin-inline-start:auto}
 .pill{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text);cursor:pointer;display:inline-flex;gap:6px;align-items:center;font-family:inherit}

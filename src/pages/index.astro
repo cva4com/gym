@@ -1,9 +1,12 @@
 ---
 // /gym/ → tự chuyển sang ngôn ngữ phù hợp (AC-10). Có link dự phòng khi tắt JavaScript.
+// /gym/#lang (bấm "Gym" ở trang chủ của một ngôn ngữ) → ở lại đây để chọn ngôn ngữ.
+import '../styles/global.css';
 import { ENABLED_LOCALES, t } from '../i18n/ui';
 import { href } from '../lib/url';
 const codes = ENABLED_LOCALES.map((l) => l.code);
 const base = href(null);
+const mainUrl = new URL('/', Astro.site).href;
 ---
 <!doctype html>
 <html lang="en">
@@ -16,6 +19,8 @@ const base = href(null);
   <link rel="alternate" hreflang="x-default" href={new URL(href('en'), Astro.site).href} />
   <script is:inline define:vars={{ codes, base }}>
     (function(){
+      try{var th=localStorage.getItem('gymA4.theme');if(!th)th=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=th;}catch(e){}
+      if(location.hash==='#lang'){history.replaceState(null,'',base);return;}
       var pick=null;
       try{pick=localStorage.getItem('gymA4.lang');}catch(e){}
       if(!pick||codes.indexOf(pick)<0){
@@ -31,9 +36,15 @@ const base = href(null);
       location.replace(base+(pick||'en')+'/');
     })();
   </script>
-  <style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:90vh}a{display:block;padding:6px}</style>
+  <style>
+    main{min-height:100vh;display:grid;place-content:center;justify-items:center;gap:24px;padding:24px}.logo{font-size:28px}.logo b{font-size:21px}
+    nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:560px}nav .pill{font-size:16px;padding:12px 22px}
+  </style>
 </head>
 <body>
-  <nav>{ENABLED_LOCALES.map((l) => <a href={href(l.code)} lang={l.hreflang}>{l.name}</a>)}</nav>
+  <main>
+    <h1 class="logo" style="margin:0"><span>Gym</span><a href={mainUrl} aria-label="A4 (cva4.com)"><b>A4</b></a></h1>
+    <nav aria-label={t('en', 'ui.language')}>{ENABLED_LOCALES.map((l) => <a class="pill" href={href(l.code)} lang={l.hreflang}>{l.name}</a>)}</nav>
+  </main>
 </body>
 </html>

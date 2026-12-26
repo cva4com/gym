@@ -4,10 +4,14 @@ import { href, swapLang } from '../lib/url';
 import { NAV } from '../lib/nav';
 const { lang, section } = Astro.props as { lang: string; section: string };
 const path = Astro.url.pathname;
+// Bấm "Gym": trang con về trang chủ của ngôn ngữ đang xem, trang chủ của ngôn ngữ về /gym/ (#lang: hiện trang chọn ngôn ngữ, không tự chuyển). Bấm "A4": về trang chính của tên miền.
+const home = href(lang);
+const gymUrl = path === home ? `${href(null)}#lang` : home;
+const mainUrl = new URL('/', Astro.site).href;
 ---
 <header class="top">
   <div class="wrap">
-    <a class="logo" href={href(lang)} aria-label="Gym A4">Gym <b>A4</b></a>
+    <div class="logo"><a href={gymUrl} aria-label="Gym A4">Gym</a><a href={mainUrl} aria-label="A4 (cva4.com)"><b>A4</b></a></div>
     <nav class="main" aria-label="Menu">
       {NAV.map((n) => <a href={href(lang, n.path)} aria-current={section === n.section ? 'page' : undefined}>{t(lang, n.key)}</a>)}
     </nav>
