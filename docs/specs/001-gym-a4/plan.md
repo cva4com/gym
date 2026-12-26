@@ -209,7 +209,7 @@ Slug dùng tiếng Anh cho mọi ngôn ngữ để đường dẫn ổn định 
 - **AC:** AC-14 → AC-19 · **Công sức:** 8 · **Phụ thuộc:** T20 · **Trạng thái:** 🔄 Đang làm
 - **Đã xong:** 60/60 bài tập (48 bài tập, 12 bài giãn cơ), 10/10 chương trình, đều có en + vi, chưa có người duyệt (`reviewed: false`)
 - **Đã soạn 2026-12-24 (en + vi, chưa có người duyệt):** 12/12 xu hướng, 6/6 nhóm đối tượng, 10/20 bài viết, 10/10 thực đơn. Trang mang thai và 10 thực đơn đang ẩn chờ duyệt
-- **Còn lại:** 10 bài viết; người duyệt nội dung; hình 3D cho 44 bài mới (đang dùng hình vector)
+- **Còn lại:** 10 bài viết; người duyệt nội dung
 #### T22. Dịch sang các ngôn ngữ còn lại và gửi duyệt `[SONNET]`
 - **AC:** AC-9, AC-11 · **Công sức:** 3 · **Phụ thuộc:** T5, T21 · **Trạng thái:** ⬜ Chưa làm
 #### T23. Trang pháp lý: miễn trừ y tế, quyền riêng tư, công bố affiliate, giới thiệu, liên hệ `[SONNET]`
