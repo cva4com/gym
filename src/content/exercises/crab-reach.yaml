@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [glutes, shoulders]
+secondary: [back, triceps]
+level: intermediate
+minutes: 2
+sets: { beginner: "2 × 5 each side", intermediate: "3 × 8 each side" }
+order: 174
+i18n:
+  en:
+    title: "Crab reach"
+    summary: "Lift your hips and reach over your head. Opens your chest and hips in one move."
+    steps:
+      - "Sit with your knees bent, feet on the floor and hands behind you."
+      - "Lift your hips a little and bring one hand in front of you."
+      - "Push through your feet, raise your hips and reach that arm up and over."
+      - "Look at your supporting hand, then lower and switch sides."
+    mistakes:
+      - "Sinking into the shoulder that holds you"
+      - "Rushing the reach"
+    easier: "Raise your hips without reaching"
+    harder: "Pause for three breaths at the top"
+  vi:
+    title: "Cua vươn tay"
+    summary: "Nâng hông và vươn tay qua đầu, mở ngực và hông trong một động tác."
+    steps:
+      - "Ngồi gập gối, bàn chân trên sàn, hai tay chống phía sau."
+      - "Nhấc nhẹ hông và đưa một tay ra trước."
+      - "Đạp chân, nâng hông cao và vươn tay đó lên, vòng qua đầu."
+      - "Mắt nhìn tay chống, rồi hạ xuống và đổi bên."
+    mistakes:
+      - "Dồn hết sức nặng vào khớp vai của tay chống"
+      - "Vươn tay quá vội"
+    easier: "Chỉ nâng hông, không vươn tay"
+    harder: "Dừng ba nhịp thở ở vị trí cao nhất"

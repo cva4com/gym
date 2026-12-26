@@ -1,0 +1,72 @@
+reviewed: false
+pairs:
+- id: valgus
+  mistake: 0
+- id: heel
+  mistake: 1
+- id: round
+  mistake: 2
+refs:
+- type: study
+  title: 'The back squat: functional deficits and technical factors'
+  publisher: Myer và cộng sự, Strength and Conditioning Journal, 2014
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4262933
+  lang: en
+  seen: '2026-12-25'
+- type: study
+  title: A biomechanical review of the squat exercise
+  publisher: Straub, Powers, Int J Sports Phys Ther, 2024
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10987311/
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Strength exercises
+  publisher: NHS
+  url: https://www.nhs.uk/live-well/exercise/strength-exercises
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Prisoner squat, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/prisoner-squat
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Prisoner squat
+  publisher: NASM
+  youtube: UYbsgiiZgao
+  url: https://www.nasm.org/resource-center/exercise-library/prisoner-squat
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: 'Watch the knees, heels and back: the three places a squat most often goes wrong.'
+    pairs:
+    - title: Knees caving inward
+      right: Knees point the same way as your toes throughout.
+      why: Knees that fall inward often mean the hip muscles are not yet strong enough to keep the legs in line.
+      fix: Push both knees out in line with your toes. If they still cave in, do not go as deep.
+    - title: Heels lifting
+      right: Whole foot on the floor, heels down.
+      why: Lifting the heels makes you less stable and adds load to the ankles, knees, hips and back.
+      fix: Push your hips further back and press through the middle of your foot and heel. If your ankles are stiff, do not go as deep.
+    - title: Rounding the lower back
+      right: Back naturally straight, chest open, leaning from the hips.
+      why: A rounded spine tolerates load less well than one kept straight.
+      fix: Open your chest, brace your abs and only go as deep as you can with a straight back.
+  vi:
+    hint: 'Nhìn đầu gối, gót chân và lưng: ba chỗ hay sai nhất khi squat.'
+    pairs:
+    - title: Đầu gối chụm vào trong
+      right: Đầu gối hướng cùng chiều với mũi chân trong cả động tác.
+      why: Gối đổ vào trong thường cho thấy cơ mông chưa đủ khỏe để giữ chân thẳng hướng.
+      fix: Chủ động đẩy hai gối ra ngoài theo mũi chân. Vẫn chụm thì xuống nông hơn.
+    - title: Nhấc gót chân
+      right: Cả bàn chân bám sàn, gót không rời đất.
+      why: Nhấc gót làm chân đứng kém vững và dồn thêm lực lên cổ chân, gối, hông và lưng.
+      fix: Đẩy hông ra sau nhiều hơn, dồn lực vào giữa bàn chân và gót. Cổ chân cứng thì xuống nông hơn.
+    - title: Cong lưng dưới
+      right: Lưng giữ thẳng tự nhiên, ngực mở, người nghiêng từ hông.
+      why: Khi lưng cong, cột sống chịu tải kém hơn so với khi giữ thẳng.
+      fix: Mở ngực, siết bụng và chỉ xuống đến mức còn giữ được lưng thẳng.

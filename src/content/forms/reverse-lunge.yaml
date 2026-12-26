@@ -1,0 +1,56 @@
+reviewed: false
+pairs:
+- id: valgus
+  mistake: 0
+- id: lean
+  mistake: 1
+refs:
+- type: article
+  title: 'Lunges: how to do them and common mistakes'
+  publisher: Cleveland Clinic
+  url: https://health.clevelandclinic.org/lunges-muscles-worked
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Reverse lunge (PDF)
+  publisher: University of Sussex
+  url: https://www.sussex.ac.uk/sport/documents/8-reverse-lunge.pdf
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: '4-D lunges: technical points and common errors'
+  publisher: University of Calgary, SHRed Injuries
+  url: https://ucalgary.ca/shred-injuries/all-sports/rugby/4-d-lunges
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: 'Exercises with an athletic trainer: reverse lunges'
+  publisher: Children's Hospital Colorado
+  youtube: 3QoJr2fAtuE
+  url: https://www.youtube.com/watch?v=3QoJr2fAtuE
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Watch the front knee and your torso.
+    pairs:
+    - title: Front knee caving in
+      right: Front knee, shin and ankle in line, knee pointing over the toes.
+      why: Knee, shin and ankle are no longer in line, so the standing leg is less stable.
+      fix: Gently push the front knee out. If you lose balance, hold a wall or chair.
+    - title: Leaning forward
+      right: Chest and head up, lowering straight down.
+      why: You bend at the waist instead of lowering with your legs.
+      fix: Look straight ahead, brace your abs and drop the back knee toward the floor rather than moving your chest forward.
+  vi:
+    hint: Nhìn gối chân trước và thân người.
+    pairs:
+    - title: Gối trước đổ vào trong
+      right: Gối trước, cẳng chân và cổ chân thẳng hàng, gối hướng theo mũi chân.
+      why: Gối, cẳng chân và cổ chân không còn thẳng hàng, nên chân đứng kém vững.
+      fix: Đẩy nhẹ gối trước ra ngoài. Mất thăng bằng thì vịn tường hoặc ghế.
+    - title: Đổ người về trước
+      right: Ngực và đầu hướng lên, hạ người thẳng xuống.
+      why: Người gập ở thắt lưng thay vì hạ xuống bằng hai chân.
+      fix: Mắt nhìn thẳng, siết bụng, hạ gối sau xuống sàn thay vì đưa ngực ra trước.

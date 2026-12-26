@@ -1,0 +1,46 @@
+reviewed: false
+pairs:
+- id: shrug
+  mistake: 2
+refs:
+- type: article
+  title: How to do a pull-up
+  publisher: Cleveland Clinic
+  url: https://health.clevelandclinic.org/pull-ups
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Pull-ups, Exercise Library
+  publisher: ACE
+  url: https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Pull-up, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/pull-up
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Pull-up
+  publisher: NASM
+  youtube: 9yVGh3XbJ34
+  url: https://www.nasm.org/resource-center/exercise-library/pull-up
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Set your shoulders down, away from your ears, before you pull.
+    pairs:
+    - title: Shrugging up to the ears
+      right: Shoulder blades down and back, long neck.
+      why: With the shoulders shrugged, it is harder to keep the shoulder joints steady while you pull.
+      fix: Before each rep, bring your shoulders down away from your ears, then bend your elbows. If that is still hard, use a band for help.
+  vi:
+    hint: Vai hạ xuống xa tai trước khi kéo.
+    pairs:
+    - title: Nhún vai lên sát tai
+      right: Hai bả vai hạ xuống và kéo ra sau, cổ dài.
+      why: Vai nhún lên thì khớp vai khó được giữ vững trong lúc kéo.
+      fix: Trước mỗi lần kéo, hạ hai vai xuống xa tai rồi mới gập khuỷu. Còn khó thì dùng dây kháng lực hỗ trợ.

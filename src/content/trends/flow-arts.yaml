@@ -1,0 +1,27 @@
+kind: outdoor
+figure: pose:flow-arts
+intensity: light-moderate
+minutes: 10–40
+equipment: [special]
+places: [home, outdoor]
+exercises: [shoulder-rolls, wall-angel, single-leg-balance]
+order: 5
+sources:
+  - { title: "University of Auckland: Taking the health benefits of poi to the world", url: "https://www.auckland.ac.nz/en/news/2020/02/17/health-benefits-poi.html" }
+i18n:
+  en:
+    title: Flow arts (poi, staff, hoop)
+    summary: "Spin a prop and make patterns with your body."
+    lead: "Poi are balls on cords, first used by the Māori people of New Zealand. Flow arts also use sticks and hoops. You learn patterns, then let them run into each other."
+    why: "It is relaxing, creative and cheap: two socks with a tennis ball are enough. In a University of Auckland study, a month of poi improved grip strength, balance and attention in healthy older adults."
+    sessions: ["Spin one soft poi next to your body, 2 minutes on each side.", "Spin both in the same direction.", "Turn around slowly while you keep spinning."]
+    fits: ["You like juggling, dance or music", "You want gentle movement that keeps your mind busy"]
+    cautions: ["Your shoulder or wrist hurts: keep circles small and stop early", "Use soft props, clear the space and never use fire without training"]
+  vi:
+    title: Flow arts (poi, gậy, vòng)
+    summary: "Xoay dụng cụ và tạo hình cùng cơ thể."
+    lead: "Poi là quả bóng buộc dây, bắt nguồn từ người Māori ở New Zealand. Flow arts còn dùng gậy và vòng. Bạn học từng hình xoay rồi nối chúng liền mạch."
+    why: "Thư giãn, sáng tạo và rẻ: hai chiếc tất và hai quả bóng tennis là đủ. Trong một nghiên cứu của Đại học Auckland, tập poi một tháng giúp người lớn tuổi khỏe mạnh cải thiện lực nắm, thăng bằng và khả năng chú ý."
+    sessions: ["Xoay một quả poi mềm cạnh người, mỗi bên 2 phút.", "Xoay cả hai quả cùng chiều.", "Vừa xoay poi vừa quay người chậm."]
+    fits: ["Thích tung hứng, nhảy hoặc âm nhạc", "Muốn vận động nhẹ mà đầu óc vẫn bận rộn"]
+    cautions: ["Đau vai hoặc cổ tay: xoay vòng nhỏ và nghỉ sớm", "Dùng dụng cụ mềm, dọn trống xung quanh và không dùng lửa khi chưa được huấn luyện"]

@@ -1,0 +1,40 @@
+reviewed: false
+pairs:
+- id: flare
+  mistake: 1
+refs:
+- type: guide
+  title: Bench dips, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/bench-dips
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: 'Bench dips: how to and common mistakes'
+  publisher: Healthline
+  url: https://www.healthline.com/health/fitness-exercise/bench-dips
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Bench dips
+  publisher: NASM
+  youtube: WVeZDBhZwLA
+  url: https://www.nasm.org/resource-center/exercise-library/bench-dips
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: 'Seen from behind: both elbows point straight back.'
+    pairs:
+    - title: Elbows flaring out
+      right: Elbows point straight back, close to your body.
+      why: Elbows that open to the sides put more stress on the shoulders and work the triceps less.
+      fix: Place your hands shoulder-width apart and think of gently squeezing your elbows together. Only lower until your elbows bend to about 90 degrees.
+  vi:
+    hint: 'Nhìn từ phía sau: hai khuỷu tay hướng thẳng ra sau.'
+    pairs:
+    - title: Khuỷu tay mở rộng
+      right: Khuỷu tay hướng thẳng ra sau, gần thân.
+      why: Khuỷu mở ngang làm vai chịu thêm áp lực và cơ tay sau làm việc ít hơn.
+      fix: Đặt hai tay rộng bằng vai, nghĩ đến việc kẹp nhẹ hai khuỷu vào nhau. Chỉ hạ đến khi khuỷu gập khoảng 90 độ.

@@ -1,0 +1,56 @@
+reviewed: false
+pairs:
+- id: heel
+  mistake: 1
+- id: round
+  mistake: 2
+refs:
+- type: guide
+  title: Goblet squat, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/goblet-squat
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: 'The goblet squat: coaching and programming guide'
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/blog/training/how-to-perform-goblet-squats
+  lang: en
+  seen: '2026-12-25'
+- type: study
+  title: 'The back squat: functional deficits and technical factors'
+  publisher: Myer và cộng sự, Strength and Conditioning Journal, 2014
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4262933
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Goblet squat
+  publisher: NASM
+  youtube: nfX7IFK9UNI
+  url: https://www.nasm.org/resource-center/exercise-library/goblet-squat
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Weight close to your chest, upper back tall, whole foot on the floor.
+    pairs:
+    - title: Heels lifting
+      right: Whole foot on the floor, heels down.
+      why: Lifting the heels makes you less stable and adds load to the ankles, knees, hips and back.
+      fix: Push your hips back and shift your weight toward your heels. If your ankles are stiff, do not go as deep.
+    - title: Rounding the upper back
+      right: Chest open, torso tall, weight close to your chest.
+      why: The weight sits in front of you, so your torso has to stay firm. When the chest collapses, the weight pulls you forward.
+      fix: Open your chest, keep the weight close and brace before each rep. If you still round, use a lighter weight.
+  vi:
+    hint: Tạ sát ngực, lưng trên thẳng, cả bàn chân bám sàn.
+    pairs:
+    - title: Nhấc gót chân
+      right: Cả bàn chân bám sàn, gót không rời đất.
+      why: Nhấc gót làm chân đứng kém vững và dồn thêm lực lên cổ chân, gối, hông và lưng.
+      fix: Đẩy hông ra sau và dồn lực về gót. Cổ chân cứng thì xuống nông hơn.
+    - title: Gù lưng trên
+      right: Ngực mở, thân cao, tạ sát ngực.
+      why: Tạ nằm phía trước nên thân phải giữ vững. Ngực sụp xuống thì tạ kéo người ra trước.
+      fix: Mở ngực, giữ tạ sát người và siết bụng trước mỗi lần xuống. Vẫn gù thì dùng tạ nhẹ hơn.

@@ -1,0 +1,35 @@
+places: [outdoor]
+equipment: [household]
+primary: [glutes, calves]
+secondary: [back, quads, cardio]
+level: beginner
+minutes: 30
+sets: { beginner: "1 × 20 min", intermediate: "1 × 45 min" }
+order: 180
+i18n:
+  en:
+    title: "Rucking"
+    summary: "Walk with a weighted backpack. Simple as that."
+    steps:
+      - "Start with an empty backpack or about 2 kg, packed close to your back, and tighten the straps."
+      - "Stand tall and lean forward a little from your ankles."
+      - "Walk at a pace that still lets you talk."
+      - "Add only time or weight each week, never both, and only about 10%."
+    mistakes:
+      - "Loading too much too soon"
+      - "Letting the backpack hang low"
+    easier: "Walk without extra weight"
+    harder: "Choose a route with hills"
+  vi:
+    title: "Đi bộ đeo balo nặng"
+    summary: "Đeo balo có thêm vật nặng rồi đi bộ. Chỉ vậy thôi."
+    steps:
+      - "Bắt đầu với balo rỗng hoặc khoảng 2 kg, xếp sát lưng và siết quai."
+      - "Đứng thẳng, hơi nghiêng người ra trước từ cổ chân."
+      - "Đi ở tốc độ vẫn nói chuyện được."
+      - "Mỗi tuần chỉ tăng thời gian hoặc cân nặng, không tăng cả hai, và chỉ khoảng 10%."
+    mistakes:
+      - "Mang quá nặng quá sớm"
+      - "Để balo trễ xuống thấp"
+    easier: "Đi bộ không mang thêm vật nặng"
+    harder: "Chọn đường có dốc"

@@ -1,0 +1,35 @@
+places: [home, office]
+equipment: [bench]
+primary: [abs, cardio]
+secondary: [shoulders, quads]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 15 s", intermediate: "3 × 40 s" }
+order: 164
+i18n:
+  en:
+    title: "Desk mountain climber"
+    summary: "Mountain climbers with your hands on a desk. Easier on your wrists and shoulders."
+    steps:
+      - "Place your hands on the edge of a heavy, steady desk."
+      - "Walk your feet back until your body is straight."
+      - "Pull one knee toward your chest, then switch legs."
+      - "Keep your hips level and breathe."
+    mistakes:
+      - "Using a desk that slides"
+      - "Hips moving up and down"
+    easier: "Move slowly, one leg at a time"
+    harder: "Speed up, or use a lower and steady bench"
+  vi:
+    title: "Leo núi chống tay lên bàn"
+    summary: "Leo núi với hai tay chống lên bàn, nhẹ hơn cho cổ tay và vai."
+    steps:
+      - "Đặt hai tay lên mép một chiếc bàn nặng và chắc."
+      - "Bước chân ra sau đến khi người thẳng."
+      - "Kéo một gối về ngực rồi đổi chân."
+      - "Giữ hông ổn định và thở đều."
+    mistakes:
+      - "Dùng bàn dễ trượt"
+      - "Hông nhấp nhô"
+    easier: "Làm chậm, từng chân một"
+    harder: "Tăng tốc hoặc chống lên băng ghế thấp và chắc"

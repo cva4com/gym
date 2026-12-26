@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [miniband]
+primary: [glutes]
+secondary: [hamstrings, abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 8 each leg", intermediate: "3 × 15 each leg" }
+order: 155
+i18n:
+  en:
+    title: "Mini band kickback"
+    summary: "Stand behind a chair and press one leg back against the band."
+    steps:
+      - "Put the band around your ankles and hold the back of a steady chair."
+      - "Shift your weight to one leg and tighten your belly."
+      - "Press the other leg straight back."
+      - "Return slowly without letting the band go slack."
+    mistakes:
+      - "Arching your lower back to reach higher"
+      - "Swinging your leg"
+    easier: "Move the band above your knees"
+    harder: "Pause for two seconds at the back"
+  vi:
+    title: "Đá chân sau với mini band"
+    summary: "Đứng sau ghế và đẩy từng chân ra sau chống lại dây."
+    steps:
+      - "Đeo dây ở cổ chân, vịn lưng một chiếc ghế chắc."
+      - "Dồn trọng lượng vào một chân và siết bụng."
+      - "Đẩy chân kia thẳng ra sau."
+      - "Thu về chậm, không để dây chùng."
+    mistakes:
+      - "Ưỡn lưng dưới để đá cao hơn"
+      - "Vung chân theo đà"
+    easier: "Đeo dây trên gối"
+    harder: "Dừng hai giây khi chân ở phía sau"

@@ -1,0 +1,40 @@
+reviewed: false
+pairs:
+- id: arch
+  mistake: 0
+refs:
+- type: guide
+  title: Dead bug, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/dead-bug
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: The many benefits of the dead bug
+  publisher: Harvard Health
+  url: https://www.health.harvard.edu/exercise-and-fitness/the-many-benefits-of-the-dead-bug
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Dead bug
+  publisher: NASM
+  youtube: bxn9FBrt4-A
+  url: https://www.nasm.org/resource-center/exercise-library/dead-bug
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Lower back stays pressed into the floor throughout.
+    pairs:
+    - title: Lower back lifting off the floor
+      right: Lower back touching the floor, abs gently tightened.
+      why: An arching back shows that your abs have let go and your spine is less stable.
+      fix: Draw your navel toward your spine before you lower. Only lower your limbs as far as your back stays down.
+  vi:
+    hint: Lưng dưới ép xuống sàn suốt động tác.
+    pairs:
+    - title: Lưng dưới cong khỏi sàn
+      right: Lưng dưới chạm sàn, bụng siết nhẹ.
+      why: Lưng cong lên cho thấy bụng không còn giữ, cột sống kém vững.
+      fix: Kéo rốn về phía cột sống trước khi hạ. Chỉ hạ tay chân đến mức lưng vẫn chạm sàn.

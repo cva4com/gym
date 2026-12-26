@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [miniband]
+primary: [glutes]
+secondary: [quads, abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 8 each side", intermediate: "3 × 15 each side" }
+order: 152
+i18n:
+  en:
+    title: "Mini band lateral walk"
+    summary: "Step sideways against a small loop band to wake up the sides of your hips."
+    steps:
+      - "Place the band just above your knees and stand with your feet hip-width apart."
+      - "Bend your knees and hips a little."
+      - "Step to one side, then follow with the other foot. Keep some tension in the band."
+      - "Do all the steps one way, then come back."
+    mistakes:
+      - "Knees falling inward"
+      - "Rocking your body from side to side"
+    easier: "Use a lighter band"
+    harder: "Lower the band to your ankles"
+  vi:
+    title: "Đi ngang với mini band"
+    summary: "Bước ngang chống lại lực kéo của dây vòng nhỏ, tập phần hông bên."
+    steps:
+      - "Đeo dây ngay trên gối, đứng hai chân rộng bằng hông."
+      - "Hơi gập gối và hông."
+      - "Bước một chân sang ngang rồi kéo chân kia theo. Luôn giữ dây hơi căng."
+      - "Bước đủ số lần về một phía rồi quay lại."
+    mistakes:
+      - "Gối đổ vào trong"
+      - "Lắc người từ bên này sang bên kia"
+    easier: "Dùng dây nhẹ hơn"
+    harder: "Hạ dây xuống cổ chân"

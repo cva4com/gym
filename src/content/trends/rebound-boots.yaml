@@ -1,0 +1,28 @@
+kind: jump
+coach: true
+figure: pose:rebound-boots
+intensity: moderate-high
+minutes: 20–45
+equipment: [special]
+places: [gym, outdoor]
+exercises: [march-in-place, high-knees, calf-raise]
+order: 2
+sources:
+  - { title: "BC Medical Journal: Kangoo Jumps, an innovative training device", url: "https://bcmj.org/articles/kangoo-jumps-innovative-training-device" }
+i18n:
+  en:
+    title: Rebound boots (Kangoo Jumps)
+    summary: "Run and dance in boots with a spring under the sole."
+    lead: "Rebound boots have a curved spring under each foot. Every step bounces, so easy jogging or dancing quickly becomes a workout. Kangoo Jumps is a registered brand. Gym A4 is not affiliated with it."
+    why: "The bounce is fun and classes are lively. Your ankles and hips work to keep you steady the whole time."
+    sessions: ["Put the boots on sitting down, then march in place next to a wall.", "Walk and turn slowly for ten minutes.", "Join a beginner class before you run outside."]
+    fits: ["You love dance or running and want a change", "You have good balance already"]
+    cautions: ["You have a recent ankle, knee or back injury, or balance problems: ask a professional first", "Wear knee and wrist pads at first, and stay off wet or uneven ground"]
+  vi:
+    title: Giày bật (Kangoo Jumps)
+    summary: "Chạy và nhảy với giày có lò xo dưới đế."
+    lead: "Giày bật có lò xo cong dưới mỗi bàn chân. Bước nào cũng nảy, nên chạy nhẹ hay nhảy theo nhạc nhanh chóng thành một buổi tập. Kangoo Jumps là tên thương hiệu. Gym A4 không liên kết với thương hiệu này."
+    why: "Cảm giác nảy rất vui và lớp học sôi động. Cổ chân và hông luôn phải làm việc để giữ bạn đứng vững."
+    sessions: ["Ngồi để mang giày, rồi giậm chân tại chỗ cạnh tường.", "Đi và xoay người chậm trong mười phút.", "Tham gia lớp cho người mới trước khi chạy ngoài trời."]
+    fits: ["Thích nhảy hoặc chạy và muốn đổi mới", "Đã giữ thăng bằng tốt"]
+    cautions: ["Mới chấn thương cổ chân, gối, lưng hoặc khó giữ thăng bằng: hỏi người có chuyên môn trước", "Thời gian đầu nên đeo bảo vệ gối và cổ tay, tránh mặt đường ướt hoặc gồ ghề"]

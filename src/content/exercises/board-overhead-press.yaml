@@ -1,0 +1,35 @@
+places: [home]
+equipment: [household]
+primary: [shoulders]
+secondary: [triceps, abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 10", intermediate: "3 × 15" }
+order: 169
+i18n:
+  en:
+    title: "Cutting board press"
+    summary: "Press a wooden cutting board above your head."
+    steps:
+      - "Hold a clean, dry board by its sides in front of your chest."
+      - "Stand tall and tighten your belly."
+      - "Press the board up until your arms are almost straight."
+      - "Lower it slowly in front of your face."
+    mistakes:
+      - "Leaning back"
+      - "Holding a wet, slippery board"
+    easier: "Use a lighter board or a book"
+    harder: "Use a heavier board"
+  vi:
+    title: "Đẩy thớt qua đầu"
+    summary: "Đẩy một chiếc thớt gỗ lên cao quá đầu."
+    steps:
+      - "Cầm hai cạnh bên của thớt sạch, khô ở trước ngực."
+      - "Đứng thẳng và siết bụng."
+      - "Đẩy thớt lên đến khi tay gần thẳng."
+      - "Hạ chậm xuống trước mặt."
+    mistakes:
+      - "Ngả người ra sau"
+      - "Cầm thớt ướt, trơn"
+    easier: "Dùng thớt nhẹ hơn hoặc quyển sách"
+    harder: "Dùng thớt nặng hơn"

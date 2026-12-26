@@ -1,0 +1,27 @@
+kind: control
+figure: pose:slackline
+intensity: light-moderate
+minutes: 15–40
+equipment: [special]
+places: [outdoor]
+exercises: [single-leg-balance, tree-pose, single-leg-chair-squat]
+order: 3
+sources:
+  - { title: "Meta-analysis: Slackline training and balance performance (Sports Medicine)", url: "https://link.springer.com/doi/10.1007/s40279-016-0631-9" }
+i18n:
+  en:
+    title: Slackline
+    summary: "Balance on a flat, bouncy strap between two anchors."
+    lead: "A slackline is a flat strap tied low between two strong trees or posts. It moves under you, so your feet, hips and arms work all the time to keep you up."
+    why: "Progress is easy to feel: first one second, then five, then a step. Research shows you mostly get better at slacklining itself, so mix it with other balance exercises."
+    sessions: ["Stand on one leg on the ground, 3 times on each side.", "Set the line at knee height. Stand on one foot next to a friend's shoulder.", "Try three steps with your eyes on the far anchor."]
+    fits: ["You like being outdoors with friends", "You want playful balance practice"]
+    cautions: ["Keep the line at knee height over grass, and check the straps and trees each time", "You fall easily, have weak bones or a recent ankle or knee injury: ask a professional first"]
+  vi:
+    title: Slackline
+    summary: "Giữ thăng bằng trên sợi dây dẹt, đàn hồi giữa hai điểm neo."
+    lead: "Slackline là dây dẹt căng thấp giữa hai thân cây hoặc cột chắc. Dây luôn rung nên bàn chân, hông và tay phải làm việc liên tục để giữ bạn đứng được."
+    why: "Tiến bộ rất dễ thấy: đầu tiên là một giây, rồi năm giây, rồi một bước. Nghiên cứu cho thấy chủ yếu bạn giỏi hơn ở chính môn này, nên hãy tập thêm các bài thăng bằng khác."
+    sessions: ["Đứng một chân trên mặt đất, mỗi bên 3 lần.", "Căng dây ngang gối. Đứng một chân trên dây, vịn vai bạn cùng tập.", "Thử đi ba bước, mắt nhìn điểm neo phía xa."]
+    fits: ["Thích ra ngoài trời cùng bạn bè", "Muốn tập thăng bằng như một trò chơi"]
+    cautions: ["Căng dây ngang gối trên bãi cỏ, mỗi lần đều kiểm tra dây và gốc cây", "Dễ ngã, xương yếu hoặc mới chấn thương cổ chân, gối: hỏi người có chuyên môn trước"]

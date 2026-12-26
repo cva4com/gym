@@ -1,0 +1,50 @@
+reviewed: false
+pairs:
+- id: round
+  mistake: 0
+- id: twist
+  mistake: 1
+refs:
+- type: guide
+  title: Single arm dumbbell row, Exercise Library
+  publisher: ACE
+  url: https://www.acefitness.org/resources/everyone/exercise-library/126/single-arm-dumbbell-row/
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Single arm dumbbell row
+  publisher: Michigan State University Extension
+  url: https://www.canr.msu.edu/videos/single-arm-dumbbell-row
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Single arm dumbbell row
+  publisher: Michigan State University Extension
+  youtube: rbrKQVwHrrk
+  url: https://www.canr.msu.edu/videos/single-arm-dumbbell-row
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Back straight and shoulders level while you pull.
+    pairs:
+    - title: Rounding the back
+      right: Back flat, head in line with your spine.
+      why: Your back is no longer held straight under load.
+      fix: Push your hips back, open your chest and brace before you pull. Use a lighter weight if your back still rounds.
+    - title: Twisting to lift the weight
+      right: Shoulders parallel to the floor, only the arm moves.
+      why: The weight goes up because your torso turns, not because your back pulls.
+      fix: Stop pulling when your torso starts to turn. Use a lighter weight and pull slowly.
+  vi:
+    hint: Lưng thẳng và hai vai ngang nhau trong lúc kéo tạ.
+    pairs:
+    - title: Gù lưng
+      right: Lưng phẳng, đầu thẳng hàng với cột sống.
+      why: Lưng không còn giữ được vị trí thẳng trong lúc chịu tải.
+      fix: Đẩy hông ra sau, mở ngực, siết bụng rồi mới kéo. Giảm tạ nếu lưng vẫn cong.
+    - title: Xoay người để nhấc tạ
+      right: Hai vai song song với sàn, chỉ có cánh tay di chuyển.
+      why: Tạ lên nhờ xoay thân, không phải nhờ cơ lưng kéo.
+      fix: Dừng kéo khi thân bắt đầu xoay. Dùng tạ nhẹ hơn và kéo chậm.

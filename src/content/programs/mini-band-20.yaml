@@ -1,0 +1,21 @@
+places: [home]
+equipment: [miniband]
+level: beginner
+minutes: 20
+rest: 45
+figure: band-lateral-walk
+order: 13
+sessions:
+  a: [march-in-place, band-lateral-walk, band-squat, band-glute-bridge, band-clamshell, plank]
+  b: [march-in-place, band-squat, band-kickback, band-lateral-walk, band-glute-bridge, superman]
+weeks:
+  - days: [0, 2, 4]
+    plan: [a, b, a]
+    sets: { march-in-place: "1 × 90 s", band-lateral-walk: "2 × 8 each side", band-squat: "2 × 10", band-glute-bridge: "2 × 10", band-clamshell: "2 × 8 each side", plank: "2 × 20 s", band-kickback: "2 × 8 each leg", superman: "2 × 8" }
+  - plan: [b, a, b]
+  - plan: [a, b, a]
+    sets: { band-lateral-walk: "2 × 12 each side", band-squat: "3 × 10", band-glute-bridge: "2 × 15", band-clamshell: "2 × 12 each side", plank: "2 × 30 s", band-kickback: "2 × 12 each leg", superman: "2 × 12" }
+  - plan: [b, a, b]
+i18n:
+  en: { title: 20-minute mini band, summary: "One small loop band for stronger hips and legs, three days a week." }
+  vi: { title: Mini band 20 phút, summary: "Một sợi dây vòng nhỏ cho hông và chân khỏe hơn, 3 ngày mỗi tuần." }

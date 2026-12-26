@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [band]
+primary: [shoulders]
+secondary: [triceps, abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 8", intermediate: "3 × 12" }
+order: 158
+i18n:
+  en:
+    title: "Band overhead press"
+    summary: "Stand on the band and press it to the ceiling."
+    steps:
+      - "Stand on the middle of the band with both feet."
+      - "Bring your hands to shoulder height, palms facing forward."
+      - "Tighten your belly and press up."
+      - "Lower slowly to your shoulders."
+    mistakes:
+      - "Leaning back"
+      - "Band slipping off the front of your feet"
+    easier: "Press one arm at a time"
+    harder: "Pause for two seconds at the top"
+  vi:
+    title: "Đẩy vai với dây"
+    summary: "Đứng lên dây và đẩy hai tay lên trần."
+    steps:
+      - "Hai chân giẫm lên giữa dây."
+      - "Đưa hai tay lên ngang vai, lòng bàn tay hướng ra trước."
+      - "Siết bụng và đẩy lên."
+      - "Hạ chậm về ngang vai."
+    mistakes:
+      - "Ngả người ra sau"
+      - "Dây trượt khỏi mũi chân"
+    easier: "Đẩy từng tay một"
+    harder: "Dừng hai giây khi tay ở trên"

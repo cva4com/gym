@@ -1,0 +1,20 @@
+figure: bucket-carry
+program: home-items-20
+order: 8
+groups:
+  - [bucket-carry, bucket-deadlift, bucket-row]
+  - [board-overhead-press, board-halo, board-twist]
+  - [backpack-squat]
+i18n:
+  en:
+    title: Exercises with things you have at home
+    short: Home items
+    lead: A bucket of water, a cutting board or a backpack can be your first weights. Start light, check that handles are strong and keep the floor dry.
+    facts: [One litre of water weighs one kilogram]
+    groups: [Water bucket, Cutting board, Backpack]
+  vi:
+    title: Bài tập với đồ có sẵn trong nhà
+    short: Đồ có sẵn trong nhà
+    lead: Xô nước, thớt hay balo đều có thể là quả tạ đầu tiên của bạn. Bắt đầu nhẹ, kiểm tra quai có chắc không và giữ sàn khô ráo.
+    facts: [Một lít nước nặng một kilôgam]
+    groups: [Xô nước, Thớt, Balo]

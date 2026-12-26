@@ -1,0 +1,35 @@
+places: [home, outdoor]
+equipment: [household]
+primary: [glutes, hamstrings]
+secondary: [back, forearms]
+level: beginner
+minutes: 3
+sets: { beginner: "2 × 8", intermediate: "3 × 12" }
+order: 167
+i18n:
+  en:
+    title: "Bucket deadlift"
+    summary: "Practise lifting a heavy object from the floor the right way."
+    steps:
+      - "Put a bucket with a strong handle between your feet. Start one third full."
+      - "Push your hips back, bend your knees and hold the handle with both hands."
+      - "Keep your back flat and stand up by pressing your feet down."
+      - "Lower the bucket the same way."
+    mistakes:
+      - "Rounding your back"
+      - "Jerking the bucket off the floor"
+    easier: "Put the bucket on a low step"
+    harder: "Add water"
+  vi:
+    title: "Nhấc xô nước"
+    summary: "Tập cách nhấc vật nặng từ sàn đúng tư thế."
+    steps:
+      - "Đặt xô có quai chắc giữa hai chân. Bắt đầu với một phần ba xô nước."
+      - "Đẩy hông ra sau, gập gối và nắm quai bằng hai tay."
+      - "Giữ lưng phẳng, đạp chân xuống sàn để đứng lên."
+      - "Hạ xô xuống theo đúng cách đó."
+    mistakes:
+      - "Cong lưng"
+      - "Giật xô khỏi sàn"
+    easier: "Kê xô lên bậc thấp"
+    harder: "Thêm nước"

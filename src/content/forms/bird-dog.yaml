@@ -1,0 +1,50 @@
+reviewed: false
+pairs:
+- id: arch
+  mistake: 0
+- id: tilt
+  mistake: 1
+refs:
+- type: guide
+  title: Bird dog, Exercise Library
+  publisher: ACE
+  url: https://www.acefitness.org/resources/everyone/exercise-library/14/bird-dog/
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Bird dog, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/bird-dog
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Bird dog
+  publisher: NASM
+  youtube: ZdAHe9_HeEw
+  url: https://www.nasm.org/resource-center/exercise-library/bird-dog
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Back and hips stay still, only the arm and leg move.
+    pairs:
+    - title: Lower back sagging
+      right: Back in its natural position, leg no higher than your hips.
+      why: This exercise trains you to keep the lower back still while your limbs move. If it sags, you are not controlling it yet.
+      fix: Brace before you reach, and lift only as high as you can while your back stays still.
+    - title: Hips tilting to one side
+      right: Both hips level and parallel to the floor.
+      why: Rotating hips show that your core is not yet keeping your torso steady.
+      fix: Imagine a cup of water resting on your lower back. Reach more slowly and not as high.
+  vi:
+    hint: Lưng và hông giữ yên, chỉ có tay và chân di chuyển.
+    pairs:
+    - title: Võng lưng dưới
+      right: Lưng ở vị trí tự nhiên, chân nâng ngang hông.
+      why: Bài này tập giữ yên lưng dưới trong lúc tay chân di chuyển. Lưng võng xuống nghĩa là chưa giữ được.
+      fix: Siết bụng trước khi duỗi, chỉ nâng tay và chân đến mức lưng vẫn giữ yên.
+    - title: Hông nghiêng một bên
+      right: Hai bên hông ngang nhau, song song với sàn.
+      why: Hông xoay cho thấy cơ trung tâm chưa giữ vững được thân.
+      fix: Tưởng tượng có một cốc nước đặt trên lưng dưới. Duỗi chậm và thấp hơn.

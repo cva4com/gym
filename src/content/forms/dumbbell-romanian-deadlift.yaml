@@ -1,0 +1,50 @@
+reviewed: false
+pairs:
+- id: round
+  mistake: 0
+- id: squatty
+  mistake: 1
+refs:
+- type: guide
+  title: Dumbbell Romanian deadlift, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/dumbbell-romanian-deadlift
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: 'ACE Technique Series: Romanian deadlift'
+  publisher: ACE
+  url: https://www.acefitness.org/education-and-resources/professional/prosource/january-2016/5767/ace-technique-series-romanian-deadlift
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Dumbbell Romanian deadlift
+  publisher: NASM
+  youtube: V8Hdl1FiNt4
+  url: https://www.nasm.org/resource-center/exercise-library/dumbbell-romanian-deadlift
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Hips go back, back stays straight, knees only slightly bent.
+    pairs:
+    - title: Rounding the back
+      right: Back straight from hips to neck, chest open.
+      why: You bend at the lower back instead of the hips, which makes you less stable.
+      fix: Push your hips back, keep the weights close to your legs and stop when your back starts to round. Go lighter if needed.
+    - title: Bending the knees into a squat
+      right: Knees slightly bent and almost still while the hips travel back.
+      why: It turns into a squat and is no longer a hip hinge.
+      fix: Keep your shins close to vertical and imagine closing a door behind you with your hips.
+  vi:
+    hint: Hông đẩy ra sau, lưng thẳng, gối chỉ hơi gập.
+    pairs:
+    - title: Gù lưng
+      right: Lưng thẳng từ hông đến cổ, ngực mở.
+      why: Người gập ở lưng dưới thay vì ở hông, làm thân kém vững.
+      fix: Đẩy hông ra sau, giữ tạ sát chân và dừng khi lưng bắt đầu cong. Tạ quá nặng thì giảm.
+    - title: Gập gối thành squat
+      right: Gối hơi gập và gần như giữ nguyên, hông đi ra sau.
+      why: Động tác biến thành squat, không còn là bài gập hông.
+      fix: Giữ cẳng chân gần như thẳng đứng, nghĩ đến việc dùng mông đóng cửa phía sau.

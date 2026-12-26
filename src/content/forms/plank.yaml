@@ -1,0 +1,63 @@
+reviewed: false
+pairs:
+- id: sag
+  mistake: 0
+- id: pike
+refs:
+- type: guide
+  title: 'Front plank: technical points and common errors'
+  publisher: University of Calgary, SHRed Injuries
+  url: https://ucalgary.ca/shred-injuries/all-sports/ringette/front-plank
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: Straight talk on planking
+  publisher: Harvard Health
+  url: https://www.health.harvard.edu/blog/straight-talk-on-planking-2019111318304
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Plank, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/plank
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Front plank
+  publisher: University of Calgary, SHRed Injuries
+  youtube: elxD-6kzaDo
+  url: https://ucalgary.ca/shred-injuries/all-sports/ringette/front-plank
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+- type: video
+  title: Plank
+  publisher: NASM
+  youtube: mwlp75MS6Rg
+  url: https://www.nasm.org/resource-center/exercise-library/plank
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: 'Follow the line from shoulder to hip to ankle: straight is right, a bend at the hip is wrong.'
+    pairs:
+    - title: Hips sagging
+      right: Head, shoulders, hips and heels in one straight line, elbows right under the shoulders.
+      why: Sagging hips show that your abs are no longer holding your body, and the lower back arches too much.
+      fix: Tighten your abs and glutes and raise your hips slightly. If you cannot hold it, drop to your knees or rest.
+    - title: Hips too high
+      right: Hips level with the line from shoulders to heels.
+      why: Your body is no longer straight, so it is no longer a plank.
+      fix: Lower your hips slowly until your body is straight, eyes on the floor.
+  vi:
+    hint: 'Nhìn đường nối vai, hông và cổ chân: thẳng là đúng, gãy ở hông là sai.'
+    pairs:
+    - title: Võng hông
+      right: Đầu, vai, hông và gót chân nằm trên một đường thẳng, khuỷu tay ngay dưới vai.
+      why: Hông võng xuống là dấu hiệu bụng không còn giữ thân người, và lưng dưới bị ưỡn quá mức.
+      fix: Siết bụng và mông, nâng hông lên một chút. Không giữ được nữa thì chống gối hoặc nghỉ.
+    - title: Đẩy hông lên cao
+      right: Hông ngang đường nối vai và gót chân.
+      why: Thân không còn thẳng nên không còn đúng tư thế plank.
+      fix: Hạ hông từ từ đến khi thân thẳng, mắt nhìn xuống sàn.

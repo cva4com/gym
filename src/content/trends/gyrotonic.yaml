@@ -1,0 +1,28 @@
+kind: control
+coach: true
+figure: pose:gyrotonic
+intensity: light-moderate
+minutes: 45–60
+equipment: [special]
+places: [gym]
+exercises: [seated-cat-cow, seated-spinal-twist, standing-side-bend]
+order: 2
+sources:
+  - { title: "GYROTONIC: official site, about the method", url: "https://www.gyrotonic.com/about/" }
+i18n:
+  en:
+    title: Gyrotonic
+    summary: "Circles, spirals and waves on a pulley machine."
+    lead: "The Gyrotonic method was created by Juliu Horvath. A machine with weights and pulleys guides you through round, flowing moves of the spine and joints. Gyrotonic is a registered brand. Gym A4 is not affiliated with it."
+    why: "The machine supports you, so movement feels smooth, and a trainer adjusts every session to you. The sister method, Gyrokinesis, uses only a mat and a stool."
+    sessions: ["Book a trial session at a studio with a licensed trainer.", "Tell the trainer about old injuries before you start.", "At home, try seated cat-cow and a seated twist, 8 slow rounds each."]
+    fits: ["You like Pilates or dance", "You want one-to-one guidance"]
+    cautions: ["There may be no studio near you, and private sessions cost more than a gym", "This method needs its own machine and a trainer, so our site only introduces it"]
+  vi:
+    title: Gyrotonic
+    summary: "Những vòng tròn, xoắn và sóng trên máy ròng rọc."
+    lead: "Phương pháp Gyrotonic do Juliu Horvath tạo ra. Máy có tạ và ròng rọc dẫn bạn qua các chuyển động tròn, liền mạch của cột sống và khớp. Gyrotonic là tên thương hiệu. Gym A4 không liên kết với thương hiệu này."
+    why: "Máy nâng đỡ cơ thể nên chuyển động rất êm, và huấn luyện viên điều chỉnh từng buổi theo bạn. Phương pháp đi cùng là Gyrokinesis chỉ cần thảm và ghế đẩu."
+    sessions: ["Đặt một buổi tập thử ở phòng tập có huấn luyện viên được cấp phép.", "Nói với huấn luyện viên về chấn thương cũ trước khi bắt đầu.", "Ở nhà, thử mèo bò trên ghế và ngồi xoay người, mỗi bài 8 vòng chậm."]
+    fits: ["Thích Pilates hoặc múa", "Muốn được hướng dẫn một kèm một"]
+    cautions: ["Có thể gần bạn chưa có phòng tập, và học riêng đắt hơn phòng gym", "Phương pháp này cần máy riêng và huấn luyện viên, nên trang này chỉ giới thiệu"]

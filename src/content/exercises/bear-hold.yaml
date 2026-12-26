@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [none]
+primary: [abs, shoulders]
+secondary: [quads]
+level: beginner
+minutes: 2
+sets: { beginner: "3 × 10 s", intermediate: "3 × 30 s" }
+order: 173
+i18n:
+  en:
+    title: "Bear hold"
+    summary: "Hover your knees just above the floor. It looks easy for about five seconds."
+    steps:
+      - "Start on your hands and knees with your toes tucked."
+      - "Keep your back flat and tighten your belly."
+      - "Lift your knees a few centimetres off the floor."
+      - "Hold and keep breathing."
+    mistakes:
+      - "Lifting your hips too high"
+      - "Holding your breath"
+    easier: "Lift your knees for five seconds at a time"
+    harder: "Lift one hand for a moment without tilting"
+  vi:
+    title: "Gấu giữ gối cách sàn"
+    summary: "Giữ gối lơ lửng ngay trên sàn. Trông dễ, nhưng chỉ dễ trong khoảng năm giây đầu."
+    steps:
+      - "Vào tư thế bò, bấm mũi chân xuống sàn."
+      - "Giữ lưng phẳng và siết bụng."
+      - "Nhấc gối cách sàn vài centimet."
+      - "Giữ yên và tiếp tục thở."
+    mistakes:
+      - "Đẩy hông lên quá cao"
+      - "Nín thở"
+    easier: "Mỗi lần chỉ nhấc gối năm giây"
+    harder: "Nhấc một tay trong chốc lát mà không nghiêng người"

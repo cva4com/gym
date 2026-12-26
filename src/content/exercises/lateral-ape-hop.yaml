@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [quads, shoulders]
+secondary: [glutes, abs]
+level: intermediate
+minutes: 2
+sets: { beginner: "2 × 4 each side", intermediate: "3 × 8 each side" }
+order: 176
+i18n:
+  en:
+    title: "Lateral ape hop"
+    summary: "Travel sideways from a deep squat with your hands on the floor."
+    steps:
+      - "Sit in a deep squat and place both hands on the floor to one side."
+      - "Put your weight on your hands."
+      - "Hop your feet over to the other side of your hands."
+      - "Land softly in a deep squat and repeat the other way."
+    mistakes:
+      - "Landing with a thump"
+      - "Bending your elbows"
+    easier: "Step your feet across one at a time"
+    harder: "Lift your hips higher during the hop"
+  vi:
+    title: "Khỉ nhảy ngang"
+    summary: "Di chuyển ngang từ tư thế ngồi xổm sâu, hai tay chạm sàn."
+    steps:
+      - "Ngồi xổm sâu, đặt hai tay xuống sàn lệch về một bên."
+      - "Dồn trọng lượng lên hai tay."
+      - "Nhảy hai chân sang phía bên kia của tay."
+      - "Tiếp đất nhẹ ở tư thế ngồi xổm và lặp lại theo chiều ngược lại."
+    mistakes:
+      - "Tiếp đất mạnh"
+      - "Gập khuỷu tay"
+    easier: "Bước từng chân sang"
+    harder: "Nâng hông cao hơn khi nhảy"

@@ -1,0 +1,46 @@
+reviewed: false
+pairs:
+- id: valgus
+  mistake: 0
+refs:
+- type: article
+  title: How to do a split squat
+  publisher: Hinge Health
+  url: https://www.hingehealth.com/resources/articles/split-squat/
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: 'Lunges: how to do them and common mistakes'
+  publisher: Cleveland Clinic
+  url: https://health.clevelandclinic.org/lunges-muscles-worked
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Bulgarian split squat, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/bulgarian-split-squat
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Bulgarian split squat
+  publisher: NASM
+  youtube: hbw7hdyOpq0
+  url: https://www.nasm.org/resource-center/exercise-library/bulgarian-split-squat
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: 'Seen from the front: the front knee stays right above the ankle.'
+    pairs:
+    - title: Front knee caving in
+      right: Front knee, shin and ankle in line, knee pointing over the toes.
+      why: A knee that falls inward shows that the leg is not yet controlling the movement well.
+      fix: Gently push the front knee out and keep your feet hip-width apart. If you lose balance, hold a wall or chair.
+  vi:
+    hint: 'Nhìn từ phía trước: gối trước nằm ngay trên cổ chân.'
+    pairs:
+    - title: Gối trước đổ vào trong
+      right: Gối trước, cẳng chân và cổ chân thẳng hàng, gối hướng theo mũi chân.
+      why: Gối đổ vào trong cho thấy chân chưa kiểm soát tốt chuyển động.
+      fix: Đẩy nhẹ gối trước ra ngoài, đặt hai chân rộng bằng hông. Mất thăng bằng thì vịn tường hoặc ghế.

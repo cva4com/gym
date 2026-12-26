@@ -1,0 +1,27 @@
+kind: outdoor
+figure: rucking
+intensity: moderate
+minutes: 20–60
+equipment: [household]
+places: [outdoor]
+exercises: [rucking, bucket-carry, backpack-squat]
+order: 1
+sources:
+  - { title: "Cleveland Clinic: What is rucking", url: "https://health.clevelandclinic.org/what-is-rucking" }
+i18n:
+  en:
+    title: Rucking
+    summary: "Walk with a weighted backpack."
+    lead: "Rucking comes from military marching. You put some weight in a backpack and go for a walk. That is all."
+    why: "You need no skill and hardly any gear, you can do it with friends, and an ordinary walk becomes a real workout."
+    sessions: ["20 minutes with an empty backpack or about 2 kg.", "The same route again, 5 minutes longer.", "30 minutes with a small hill."]
+    fits: ["You like walking and want more", "You want to train outside and talk to people"]
+    cautions: ["You have joint, bone or back problems: talk to a professional first", "Do not start heavy. Raise time or weight by about 10% a week, not both"]
+  vi:
+    title: Rucking (đi bộ đeo balo nặng)
+    summary: "Đi bộ với balo có thêm vật nặng."
+    lead: "Rucking bắt nguồn từ hành quân. Bạn cho một ít vật nặng vào balo rồi đi bộ. Chỉ vậy thôi."
+    why: "Không cần kỹ năng, gần như không cần dụng cụ, đi cùng bạn bè được, và một buổi đi bộ bình thường trở thành buổi tập thật sự."
+    sessions: ["20 phút với balo rỗng hoặc khoảng 2 kg.", "Đi lại đường cũ, thêm 5 phút.", "30 phút có một đoạn dốc nhỏ."]
+    fits: ["Thích đi bộ và muốn khó hơn", "Muốn tập ngoài trời và trò chuyện"]
+    cautions: ["Có vấn đề về khớp, xương hoặc lưng: hỏi người có chuyên môn trước", "Không mang nặng ngay. Mỗi tuần tăng khoảng 10% thời gian hoặc cân nặng, không tăng cả hai"]

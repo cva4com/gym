@@ -1,0 +1,56 @@
+reviewed: false
+pairs:
+- id: arch
+  mistake: 0
+- id: forward
+  mistake: 1
+refs:
+- type: article
+  title: 'Overhead press: muscles worked and form'
+  publisher: Healthline
+  url: https://www.healthline.com/health/overhead-press-muscles
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Standing dumbbell press
+  publisher: Michigan State University Extension
+  url: https://www.canr.msu.edu/videos/standing-dumbell-press
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: Overhead press mistakes
+  publisher: Tom's Guide
+  url: https://www.tomsguide.com/wellness/fitness/stop-doing-overhead-presses-until-you-fix-these-3-huge-mistakes-says-a-personal-trainer
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Standing dumbbell press
+  publisher: Michigan State University Extension
+  youtube: vBNrJKtr2cM
+  url: https://www.canr.msu.edu/videos/standing-dumbell-press
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: The weights travel straight up overhead while your torso stays still.
+    pairs:
+    - title: Arching the lower back
+      right: Back in its natural position, abs and glutes tight.
+      why: Pushing the hips forward over-arches the lower back and puts more pressure on it.
+      fix: Squeeze your glutes and abs before you press. If you still arch, go lighter or sit on a chair with a back rest.
+    - title: Pressing forward
+      right: At the top, the weights are right above your shoulders.
+      why: Weights that drift forward can throw you off balance and shift the work to the front of the shoulders.
+      fix: Press straight up, and ask someone to watch from the side or film yourself to check.
+  vi:
+    hint: Tạ đi thẳng lên trên đầu, thân đứng yên.
+    pairs:
+    - title: Ưỡn lưng dưới
+      right: Lưng ở vị trí tự nhiên, bụng và mông siết.
+      why: Hông đẩy ra trước làm lưng dưới ưỡn quá mức và chịu thêm áp lực.
+      fix: Siết mông và bụng trước khi đẩy. Vẫn ưỡn thì dùng tạ nhẹ hơn hoặc ngồi ghế có tựa lưng.
+    - title: Đẩy tạ ra trước
+      right: Ở điểm cao nhất, tạ nằm ngay trên vai.
+      why: Tạ lệch ra trước dễ làm mất thăng bằng và dồn việc vào phần trước của vai.
+      fix: Đẩy thẳng lên, nhờ người khác nhìn từ bên cạnh hoặc quay video để kiểm tra.

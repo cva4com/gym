@@ -1,0 +1,50 @@
+reviewed: false
+pairs:
+- id: sag
+  mistake: 0
+- id: behind
+  mistake: 1
+refs:
+- type: guide
+  title: Straight-arm plank, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/straight-arm-plank
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: Plank exercise benefits
+  publisher: Cleveland Clinic
+  url: https://health.clevelandclinic.org/plank-exercise-benefits
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Straight-arm plank
+  publisher: NASM
+  youtube: MDxfAuBbHHA
+  url: https://www.nasm.org/resource-center/exercise-library/straight-arm-plank
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Shoulders right above your wrists, body straight from head to heels.
+    pairs:
+    - title: Hips sagging
+      right: Body straight from head to heels, hips neither sagging nor lifted high.
+      why: Sagging hips show that your abs are no longer holding your body, so the exercise does less for you.
+      fix: Tighten your abs and glutes and raise your hips slightly. If you get too tired, drop to your knees or rest.
+    - title: Shoulders behind the wrists
+      right: Wrists right under your shoulders, arms close to vertical.
+      why: Hands too far from the shoulders put the shoulder joints in a less favourable position.
+      fix: Shift your body forward or move your hands back until your shoulders are right above your wrists.
+  vi:
+    hint: Vai ở ngay trên cổ tay, thân thẳng từ đầu đến gót chân.
+    pairs:
+    - title: Võng hông
+      right: Thân thẳng từ đầu đến gót chân, không võng hông cũng không đẩy hông lên cao.
+      why: Hông võng xuống cho thấy bụng không còn giữ thân người, bài tập kém hiệu quả hơn.
+      fix: Siết bụng và mông, nâng hông lên một chút. Mỏi quá thì chống gối hoặc nghỉ.
+    - title: Vai lùi ra sau cổ tay
+      right: Cổ tay ngay dưới vai, cánh tay gần như thẳng đứng.
+      why: Bàn tay ở quá xa so với vai làm khớp vai làm việc ở vị trí kém thuận lợi.
+      fix: Đưa người ra trước hoặc lùi hai bàn tay về, đến khi vai nằm ngay trên cổ tay.

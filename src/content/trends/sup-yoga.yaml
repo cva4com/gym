@@ -1,0 +1,28 @@
+kind: outdoor
+coach: true
+figure: pose:sup-yoga
+intensity: light-moderate
+minutes: 45–90
+equipment: [special]
+places: [outdoor]
+exercises: [childs-pose, downward-dog, warrior-1]
+order: 2
+sources:
+  - { title: "Transport Canada: Safety tips for stand-up paddleboarders", url: "https://tc.canada.ca/en/marine-transportation/marine-safety/boating-safety/notices-recalls/safety-tips-standup-paddleboarders" }
+i18n:
+  en:
+    title: Paddleboard yoga
+    summary: "Yoga on a wide board, floating on calm water."
+    lead: "You do slow yoga poses on a wide, stable paddleboard. The water moves a little, so simple poses ask for more balance."
+    why: "It is a quiet morning on the water, and falling in is part of the fun. You focus because you have to."
+    sessions: ["Learn the poses on land first.", "On the board, stay on your knees: child's pose and cat-cow.", "Try standing poses only in calm water, close to shore."]
+    fits: ["You can swim and like the water", "You know a few yoga poses"]
+    cautions: ["You cannot swim well: choose a pool class instead", "Wear a life jacket, never go alone, use the right leash and check the weather. Go with a guide the first time"]
+  vi:
+    title: Yoga trên ván chèo
+    summary: "Tập yoga trên ván rộng nổi trên mặt nước lặng."
+    lead: "Bạn tập các tư thế yoga chậm trên ván chèo rộng và ổn định. Mặt nước hơi chuyển động nên tư thế đơn giản cũng cần giữ thăng bằng nhiều hơn."
+    why: "Một buổi sáng yên tĩnh trên mặt nước, và ngã xuống nước cũng là một phần niềm vui. Bạn tập trung vì buộc phải vậy."
+    sessions: ["Học các tư thế trên bờ trước.", "Trên ván, giữ tư thế quỳ: em bé và mèo bò.", "Chỉ thử tư thế đứng khi nước lặng và ở gần bờ."]
+    fits: ["Biết bơi và thích nước", "Đã biết vài tư thế yoga"]
+    cautions: ["Bơi chưa vững: nên chọn lớp trong hồ bơi", "Mặc áo phao, không đi một mình, dùng đúng loại dây an toàn và xem thời tiết. Lần đầu nên đi cùng người hướng dẫn"]

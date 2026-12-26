@@ -1,0 +1,39 @@
+reviewed: false
+pairs:
+- id: neck
+  mistake: 0
+refs:
+- type: guide
+  title: Crunch, Exercise Library
+  publisher: ACE
+  url: https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/52/crunch/
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: How to work your abs without neck or back pain
+  publisher: NBC News
+  url: https://www.nbcnews.com/better/lifestyle/how-work-your-abs-without-neck-or-back-pain-ncna959951
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Abdominal crunch
+  publisher: Mayo Clinic
+  url: https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/abdominal-crunch/vid-20084664
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Neck relaxed, hands only resting lightly behind your head.
+    pairs:
+    - title: Pulling on the neck
+      right: Head in line with your spine, elbows open to the sides.
+      why: Your neck does the work instead of your abs, while the goal is to bring your ribs toward your hips with your abs.
+      fix: Touch your head lightly with your fingertips, start each rep from your abs and slow down. You can also support your head with a towel.
+  vi:
+    hint: Cổ thả lỏng, tay chỉ đỡ nhẹ sau đầu.
+    pairs:
+    - title: Dùng tay kéo cổ
+      right: Đầu thẳng hàng với cột sống, khuỷu tay mở sang hai bên.
+      why: Cổ làm việc thay cho bụng, trong khi mục tiêu là đưa lồng ngực lại gần hông bằng cơ bụng.
+      fix: Chỉ chạm nhẹ đầu ngón tay, bắt đầu mỗi lần gập từ bụng và làm chậm lại. Có thể đỡ đầu bằng khăn.

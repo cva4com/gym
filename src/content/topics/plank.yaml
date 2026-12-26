@@ -1,7 +1,7 @@
 figure: plank
 order: 1
 groups:
-  - [plank, high-plank, side-plank, reverse-plank]
+  - [plank, high-plank, bear-hold, side-plank, reverse-plank]
   - [plank-shoulder-tap, plank-leg-lift, side-plank-hip-dip, plank-jack, mountain-climber]
 i18n:
   en:

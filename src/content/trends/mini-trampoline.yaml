@@ -1,0 +1,27 @@
+kind: jump
+figure: pose:mini-trampoline
+intensity: moderate
+minutes: 10–30
+equipment: [special]
+places: [home, gym]
+exercises: [march-in-place, jumping-jack, high-knees]
+order: 3
+sources:
+  - { title: "ACE-sponsored research: Putting mini-trampolines to the test", url: "https://www.acefitness.org/continuing-education/prosource/october-2016/6081/putting-mini-trampolines-to-the-test/" }
+i18n:
+  en:
+    title: Mini trampoline
+    summary: "Bounce to music on a small trampoline."
+    lead: "A mini trampoline turns jogging and jumping into soft, springy moves. You stay low and push down into the mat instead of jumping high."
+    why: "In a small study of students, a 19-minute routine reached moderate to vigorous intensity while it felt light to moderate. It also fits in a living room."
+    sessions: ["Bounce gently with both feet on the mat for 5 minutes.", "Add marching and small jacks, 30 seconds on, 30 seconds off.", "Follow one song from start to finish."]
+    fits: ["You want cardio at home, even when it rains", "You like moving to music"]
+    cautions: ["You have balance problems, weak bones or pelvic floor problems: ask a professional first", "One person at a time, on a flat floor with space around it. Choose one with a handle if you are new"]
+  vi:
+    title: Trampoline mini
+    summary: "Nhún theo nhạc trên bạt nhảy nhỏ."
+    lead: "Bạt nhảy mini biến chạy và nhảy thành những động tác êm, có độ nảy. Bạn giữ người thấp và ấn xuống mặt bạt thay vì nhảy cao."
+    why: "Trong một nghiên cứu nhỏ với sinh viên, bài tập 19 phút đạt cường độ vừa đến cao trong khi người tập chỉ thấy nhẹ đến vừa. Bạt cũng đặt vừa trong phòng khách."
+    sessions: ["Nhún nhẹ, hai chân không rời bạt, trong 5 phút.", "Thêm giậm chân và nhảy dang tay nhỏ, 30 giây tập, 30 giây nghỉ.", "Tập trọn một bài hát."]
+    fits: ["Muốn tập tim mạch ở nhà, cả khi trời mưa", "Thích vận động theo nhạc"]
+    cautions: ["Khó giữ thăng bằng, xương yếu hoặc có vấn đề ở sàn chậu: hỏi người có chuyên môn trước", "Mỗi lần một người, đặt bạt trên sàn phẳng, xung quanh trống. Người mới nên chọn loại có tay vịn"]

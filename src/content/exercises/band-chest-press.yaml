@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [band]
+primary: [chest]
+secondary: [triceps, shoulders]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 8", intermediate: "3 × 15" }
+order: 157
+i18n:
+  en:
+    title: "Band chest press"
+    summary: "A standing push-up with a band around your back."
+    steps:
+      - "Pass the band behind your upper back and hold one end in each hand."
+      - "Stand with one foot in front and your hands at chest height."
+      - "Press both hands forward until your arms are almost straight."
+      - "Come back slowly."
+    mistakes:
+      - "Shrugging your shoulders"
+      - "Letting the band slide up to your neck"
+    easier: "Use a lighter band"
+    harder: "Press with one arm at a time"
+  vi:
+    title: "Đẩy ngực với dây"
+    summary: "Giống hít đất nhưng đứng, có dây vòng sau lưng."
+    steps:
+      - "Vòng dây sau lưng trên, mỗi tay cầm một đầu."
+      - "Đứng chân trước chân sau, hai tay ngang ngực."
+      - "Đẩy hai tay ra trước đến khi gần thẳng."
+      - "Thu về chậm."
+    mistakes:
+      - "Rụt vai lên"
+      - "Để dây trượt lên cổ"
+    easier: "Dùng dây nhẹ hơn"
+    harder: "Đẩy từng tay một"

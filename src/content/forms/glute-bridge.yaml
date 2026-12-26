@@ -1,0 +1,40 @@
+reviewed: false
+pairs:
+- id: arch
+  mistake: 0
+refs:
+- type: article
+  title: How to do glute bridges
+  publisher: Cleveland Clinic
+  url: https://health.clevelandclinic.org/glute-bridges
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Floor bridge, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/floor-bridge
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Floor bridge
+  publisher: NASM
+  youtube: Z3cY3d3BBo4
+  url: https://www.nasm.org/resource-center/exercise-library/floor-bridge
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: At the top, knees, hips and shoulders form one straight line.
+    pairs:
+    - title: Arching the lower back
+      right: Knees, hips and shoulders in line, ribs down.
+      why: The work moves from the glutes to the lower back.
+      fix: Brace your abs first, lift with your glutes and stop when your body is straight rather than pushing higher.
+  vi:
+    hint: Ở điểm cao nhất, gối, hông và vai nằm trên một đường thẳng.
+    pairs:
+    - title: Ưỡn lưng dưới
+      right: Gối, hông và vai thẳng hàng, xương sườn không bị đẩy lên.
+      why: Lực nâng chuyển từ mông sang lưng dưới.
+      fix: Siết bụng trước, nâng bằng mông và dừng khi thân thẳng, không cố nâng cao hơn.

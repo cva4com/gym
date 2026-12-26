@@ -6,9 +6,9 @@ sources:
   - { title: "Cochrane review: exercise therapy for chronic low back pain (2021)", url: "https://research.vu.nl/en/publications/exercise-therapy-for-chronic-low-back-pain/" }
 groups:
   - [neck-stretch, chin-tuck, neck-isometric, levator-scapulae-stretch]
-  - [cross-body-shoulder-stretch, wall-angel, shoulder-blade-squeeze, shoulder-rolls, doorway-chest-stretch, chair-thoracic-extension, wrist-forearm-stretch]
+  - [cross-body-shoulder-stretch, wall-angel, shoulder-blade-squeeze, shoulder-rolls, band-face-pull, doorway-chest-stretch, chair-thoracic-extension, wrist-forearm-stretch]
   - [seated-spinal-twist, seated-cat-cow, desk-lat-stretch, standing-back-extension, bird-dog]
-  - [seated-knee-extension, straight-leg-raise, chair-squat, chair-hip-abduction, wall-sit]
+  - [seated-knee-extension, straight-leg-raise, chair-squat, chair-hip-abduction, band-clamshell, band-hamstring-curl, wall-sit]
 i18n:
   en:
     title: Exercises for office workers

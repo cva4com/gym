@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [miniband]
+primary: [quads, glutes]
+secondary: [hamstrings, abs]
+level: beginner
+minutes: 3
+sets: { beginner: "2 × 8", intermediate: "3 × 15" }
+order: 156
+i18n:
+  en:
+    title: "Mini band squat"
+    summary: "A squat with a band that reminds you to keep your knees apart."
+    steps:
+      - "Put the band just above your knees and stand with your feet shoulder-width apart."
+      - "Push your hips back and bend your knees."
+      - "Keep pressing your knees outward as you go down."
+      - "Stand up through your whole foot."
+    mistakes:
+      - "Knees falling inward"
+      - "Heels lifting"
+    easier: "Squat to a chair"
+    harder: "Pause for three seconds at the bottom"
+  vi:
+    title: "Squat với mini band"
+    summary: "Squat có dây nhắc bạn giữ gối không chụm vào."
+    steps:
+      - "Đeo dây ngay trên gối, đứng hai chân rộng bằng vai."
+      - "Đẩy hông ra sau và gập gối."
+      - "Luôn đẩy gối ra ngoài khi hạ xuống."
+      - "Đứng lên bằng cả bàn chân."
+    mistakes:
+      - "Gối chụm vào trong"
+      - "Nhấc gót chân"
+    easier: "Squat chạm ghế"
+    harder: "Dừng ba giây ở vị trí thấp nhất"

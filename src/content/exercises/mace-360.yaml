@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [mace]
+primary: [shoulders, back]
+secondary: [abs, forearms, triceps]
+level: advanced
+minutes: 3
+sets: { beginner: "3 × 4 each side", intermediate: "4 × 8 each side" }
+order: 178
+i18n:
+  en:
+    title: "Mace 360"
+    summary: "Swing a steel mace in a full circle behind your back. Learn it with a light one."
+    steps:
+      - "Clear two metres around you. Hold the mace upright in front of your chest."
+      - "Push it over one shoulder and let the head swing down behind you."
+      - "Keep your elbows up and your ribs down as it passes your back."
+      - "Pull it over the other shoulder and stop in front of your chest."
+    mistakes:
+      - "Arching your lower back"
+      - "Starting with a heavy mace"
+    easier: "Practise with a broomstick first"
+    harder: "Use a heavier mace after you can do ten clean circles"
+  vi:
+    title: "Xoay chùy sau đầu"
+    summary: "Xoay chùy thép trọn một vòng sau lưng. Hãy học với chùy nhẹ."
+    steps:
+      - "Dọn trống hai mét xung quanh. Cầm chùy dựng đứng trước ngực."
+      - "Đưa chùy qua một vai và để đầu chùy rơi ra sau lưng."
+      - "Giữ khuỷu tay cao, sườn hạ khi chùy đi qua lưng."
+      - "Kéo chùy qua vai bên kia và dừng trước ngực."
+    mistakes:
+      - "Ưỡn lưng dưới"
+      - "Bắt đầu với chùy nặng"
+    easier: "Tập trước với cán chổi"
+    harder: "Tăng tạ khi đã làm được mười vòng gọn gàng"

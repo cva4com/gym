@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [mace]
+primary: [shoulders, forearms]
+secondary: [glutes, abs]
+level: intermediate
+minutes: 2
+sets: { beginner: "2 × 8 each side", intermediate: "3 × 12 each side" }
+order: 179
+i18n:
+  en:
+    title: "Club pendulum"
+    summary: "Swing a short club back and forth like a pendulum."
+    steps:
+      - "Clear the space around you. Hold a light club in one hand by your side."
+      - "Hinge a little at your hips and let the club swing back."
+      - "Stand tall and let it swing forward to shoulder height."
+      - "Control the way down. Finish the set and switch arms."
+    mistakes:
+      - "Gripping too loosely"
+      - "Swinging higher than your shoulder"
+    easier: "Use a small water bottle"
+    harder: "Slow the swing and pause at the top"
+  vi:
+    title: "Đung đưa chùy ngắn"
+    summary: "Đưa chùy ngắn ra trước, ra sau như con lắc."
+    steps:
+      - "Dọn trống xung quanh. Một tay cầm chùy nhẹ ở cạnh người."
+      - "Gập nhẹ hông và để chùy đưa ra sau."
+      - "Đứng thẳng, để chùy đưa ra trước đến ngang vai."
+      - "Kiểm soát lúc đi xuống. Làm đủ số lần rồi đổi tay."
+    mistakes:
+      - "Nắm chùy quá lỏng"
+      - "Đưa cao quá vai"
+    easier: "Dùng chai nước nhỏ"
+    harder: "Đưa chậm lại và dừng ở vị trí cao"

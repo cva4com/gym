@@ -1,0 +1,50 @@
+reviewed: false
+pairs:
+- id: drop
+  mistake: 0
+- id: turn
+  mistake: 1
+refs:
+- type: guide
+  title: 'Side plank: technical points and common errors'
+  publisher: University of Calgary, SHRed Injuries
+  url: https://ucalgary.ca/shred-injuries/all-sports/soccer/side-plank
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Side plank, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/side-plank
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Side plank
+  publisher: NASM
+  youtube: 44ND4bOB-T0
+  url: https://www.nasm.org/resource-center/exercise-library/side-plank
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: 'Seen from the front: body in one line, shoulders stacked.'
+    pairs:
+    - title: Hips dropping
+      right: Body straight from head to ankles, elbow right under the shoulder.
+      why: Your body is no longer straight from head to ankles.
+      fix: Push your hips toward the ceiling. If it is too hard, put your lower knee on the floor.
+    - title: Chest turning down
+      right: Chest faces straight ahead, top shoulder right above the lower one.
+      why: Your torso twists, so it is no longer a side plank.
+      fix: Open your chest, draw the top shoulder back, and put your hand on your hip or reach it up.
+  vi:
+    hint: 'Nhìn từ phía trước: thân thẳng một đường, hai vai xếp chồng lên nhau.'
+    pairs:
+    - title: Hông chùng xuống
+      right: Thân thẳng từ đầu đến cổ chân, khuỷu tay ngay dưới vai.
+      why: Thân không còn thẳng từ đầu đến cổ chân.
+      fix: Đẩy hông lên trần nhà. Quá nặng thì chống gối dưới xuống sàn.
+    - title: Xoay ngực úp xuống
+      right: Ngực hướng thẳng ra trước, vai trên nằm ngay trên vai dưới.
+      why: Thân xoay đi nên không còn đúng tư thế plank nghiêng.
+      fix: Mở ngực, kéo vai trên ra sau, đặt tay lên hông hoặc giơ lên trần.

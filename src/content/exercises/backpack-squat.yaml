@@ -1,0 +1,35 @@
+places: [home, outdoor]
+equipment: [household]
+primary: [quads, glutes]
+secondary: [hamstrings, back]
+level: beginner
+minutes: 3
+sets: { beginner: "2 × 8", intermediate: "3 × 12" }
+order: 172
+i18n:
+  en:
+    title: "Backpack squat"
+    summary: "Turn a backpack and some books into a weight."
+    steps:
+      - "Pack books tightly in a backpack and tighten the straps. Start with 2 to 5 kg."
+      - "Stand with your feet shoulder-width apart and hold the straps."
+      - "Push your hips back and bend your knees."
+      - "Stand up through your whole foot."
+    mistakes:
+      - "Leaning too far forward"
+      - "Loose items moving in the bag"
+    easier: "Take some books out"
+    harder: "Wear the backpack on your chest"
+  vi:
+    title: "Squat đeo balo"
+    summary: "Biến balo và vài quyển sách thành tạ."
+    steps:
+      - "Xếp chặt sách vào balo và siết quai. Bắt đầu với 2 đến 5 kg."
+      - "Đứng hai chân rộng bằng vai, tay giữ quai."
+      - "Đẩy hông ra sau và gập gối."
+      - "Đứng lên bằng cả bàn chân."
+    mistakes:
+      - "Đổ người ra trước quá nhiều"
+      - "Đồ trong balo xê dịch"
+    easier: "Bớt sách"
+    harder: "Đeo balo trước ngực"

@@ -1,0 +1,45 @@
+reviewed: false
+pairs:
+- id: head
+  mistake: 0
+refs:
+- type: article
+  title: Superman exercise
+  publisher: Healthline
+  url: https://www.healthline.com/health/fitness/superman-exercise
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: 'Superman holds: technical points and common errors'
+  publisher: University of Calgary, SHRed Injuries
+  url: https://ucalgary.ca/shred-injuries/all-sports/field-hockey/superman-holds
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Supermans, Exercise Library
+  publisher: ACE
+  url: https://www.acefitness.org/resources/everyone/exercise-library/9/supermans/
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Superman holds
+  publisher: University of Calgary, SHRed Injuries
+  url: https://ucalgary.ca/shred-injuries/all-sports/field-hockey/superman-holds
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Eyes on the floor, neck in line with your back.
+    pairs:
+    - title: Head tipped back
+      right: Head and neck in line with your spine, chin slightly tucked.
+      why: Looking up strains the neck and upper back.
+      fix: Look at the floor throughout and lift your arms and legs only as far as is comfortable.
+  vi:
+    hint: Mắt nhìn xuống sàn, cổ thẳng hàng với lưng.
+    pairs:
+    - title: Ngửa đầu
+      right: Đầu và cổ thẳng hàng với cột sống, cằm hơi thu.
+      why: Nhìn lên làm cổ và lưng trên bị căng.
+      fix: Nhìn xuống sàn suốt động tác, chỉ nâng tay và chân đến mức thoải mái.

@@ -1,0 +1,28 @@
+kind: control
+coach: true
+figure: pose:aerial-yoga
+intensity: light-moderate
+minutes: 45–60
+equipment: [special]
+places: [gym]
+exercises: [cat-cow, childs-pose, leg-raise]
+order: 4
+sources:
+  - { title: "American Academy of Ophthalmology: Glaucoma and exercise", url: "https://aao.org/eyenet/article/glaucoma-and-exercise" }
+i18n:
+  en:
+    title: Aerial yoga
+    summary: "Yoga in a fabric hammock hung from the ceiling."
+    lead: "A soft hammock holds part of your weight, so you can stretch, hang and try poses that are hard on the floor."
+    why: "It feels like play, and the fabric takes pressure off your hands and wrists. Small classes mean a teacher is close by."
+    sessions: ["Book a beginner class. Wear a top with sleeves and take off your jewellery.", "Learn to sit, lean back and get out of the hammock safely.", "Go upside down only when the teacher is next to you."]
+    fits: ["You enjoy yoga and want something new", "You like small classes"]
+    cautions: ["You have glaucoma, high blood pressure, a heart condition or dizziness, or you are pregnant: ask your doctor first, because hanging upside down raises pressure in the eyes", "Never hang a hammock at home without professional fitting"]
+  vi:
+    title: Yoga bay
+    summary: "Tập yoga trên võng vải treo từ trần."
+    lead: "Võng vải mềm đỡ một phần trọng lượng, nên bạn có thể giãn cơ, đu người và thử những tư thế khó làm trên sàn."
+    why: "Cảm giác như đang chơi, và võng giúp bàn tay, cổ tay đỡ chịu lực. Lớp thường nhỏ nên giáo viên luôn ở gần."
+    sessions: ["Đăng ký lớp cho người mới. Mặc áo có tay và tháo trang sức.", "Học cách ngồi, ngả người và ra khỏi võng an toàn.", "Chỉ lộn ngược khi giáo viên đứng ngay cạnh."]
+    fits: ["Thích yoga và muốn đổi mới", "Thích lớp ít người"]
+    cautions: ["Tăng nhãn áp, huyết áp cao, bệnh tim, hay chóng mặt hoặc đang mang thai: hỏi bác sĩ trước, vì lộn ngược người làm tăng áp lực trong mắt", "Không tự treo võng ở nhà khi chưa có thợ chuyên môn lắp"]

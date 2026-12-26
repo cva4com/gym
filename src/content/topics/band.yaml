@@ -1,0 +1,20 @@
+figure: band-lateral-walk
+program: mini-band-20
+order: 6
+groups:
+  - [band-lateral-walk, band-squat, band-glute-bridge, band-kickback, band-clamshell]
+  - [band-row, band-pull-apart, band-face-pull, band-chest-press, band-overhead-press, band-curl]
+  - [band-deadlift, band-hamstring-curl]
+i18n:
+  en:
+    title: Resistance band exercises
+    short: Bands
+    lead: A mini band is a small loop for your legs. A long band can replace many weights. Check the band for cracks before each session and never let go of it while it is tight.
+    facts: [Fits in a small bag, Start with the lightest band]
+    groups: [Mini band for hips and legs, Long band for the upper body, Long band for the legs]
+  vi:
+    title: Bài tập với dây kháng lực
+    short: Dây kháng lực
+    lead: Mini band là dây vòng nhỏ dùng cho chân. Dây dài có thể thay cho nhiều loại tạ. Trước mỗi buổi hãy xem dây có vết nứt không và đừng buông tay khi dây đang căng.
+    facts: [Bỏ vừa túi nhỏ, Bắt đầu với dây nhẹ nhất]
+    groups: [Mini band cho hông và chân, Dây dài cho thân trên, Dây dài cho chân]

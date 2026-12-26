@@ -1,0 +1,35 @@
+places: [home]
+equipment: [bench]
+primary: [glutes, hamstrings]
+secondary: [abs, back]
+level: intermediate
+minutes: 2
+sets: { beginner: "2 × 8", intermediate: "3 × 15" }
+order: 165
+i18n:
+  en:
+    title: "Feet-up glute bridge"
+    summary: "A glute bridge with your heels on a chair, which makes your hamstrings work harder."
+    steps:
+      - "Push a chair without wheels against a wall. Lie on your back with your heels on the seat."
+      - "Keep your arms on the floor beside you."
+      - "Press your heels down and lift your hips."
+      - "Pause for one second and lower slowly."
+    mistakes:
+      - "Chair sliding away"
+      - "Pushing with your toes"
+    easier: "Do the bridge with your feet on the floor"
+    harder: "Lift with one leg"
+  vi:
+    title: "Cầu mông gác chân lên ghế"
+    summary: "Cầu mông với gót chân đặt trên ghế, giúp mặt sau đùi làm việc nhiều hơn."
+    steps:
+      - "Kê ghế không có bánh xe sát tường. Nằm ngửa, đặt gót chân lên mặt ghế."
+      - "Hai tay để trên sàn cạnh người."
+      - "Ấn gót xuống và nâng hông lên."
+      - "Dừng một giây rồi hạ chậm."
+    mistakes:
+      - "Ghế bị trượt"
+      - "Đẩy bằng mũi chân"
+    easier: "Làm cầu mông với chân trên sàn"
+    harder: "Nâng bằng một chân"

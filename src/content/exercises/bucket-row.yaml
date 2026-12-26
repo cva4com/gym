@@ -1,0 +1,35 @@
+places: [home, outdoor]
+equipment: [household]
+primary: [back]
+secondary: [biceps, forearms]
+level: beginner
+minutes: 3
+sets: { beginner: "2 × 8 each side", intermediate: "3 × 12 each side" }
+order: 168
+i18n:
+  en:
+    title: "Bucket row"
+    summary: "A one-arm row with a bucket and a chair."
+    steps:
+      - "Lean forward with one hand on a steady chair."
+      - "Hold the bucket with your other hand and keep your back flat."
+      - "Pull your elbow toward your hip."
+      - "Lower slowly without twisting."
+    mistakes:
+      - "Twisting your body"
+      - "Shrugging your shoulder"
+    easier: "Use less water"
+    harder: "Pause for two seconds at the top"
+  vi:
+    title: "Kéo xô nước một tay"
+    summary: "Kéo lưng một tay với xô nước và một chiếc ghế."
+    steps:
+      - "Cúi người, một tay chống lên ghế chắc."
+      - "Tay kia cầm xô, giữ lưng phẳng."
+      - "Kéo khuỷu tay về phía hông."
+      - "Hạ chậm, không xoay người."
+    mistakes:
+      - "Xoay người"
+      - "Rụt vai"
+    easier: "Đổ ít nước hơn"
+    harder: "Dừng hai giây ở vị trí cao nhất"

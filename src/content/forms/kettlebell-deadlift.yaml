@@ -1,0 +1,56 @@
+reviewed: false
+pairs:
+- id: round
+  mistake: 0
+- id: back
+  mistake: 1
+refs:
+- type: guide
+  title: Kettlebell deadlift, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/kettlebell-deadlift
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: One dangerous mistake during squats and deadlifts
+  publisher: Yahoo Lifestyle
+  url: https://www.yahoo.com/lifestyle/one-dangerous-mistake-could-making-120023246.html
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: 'Technique series: how to deadlift'
+  publisher: ACE
+  url: https://acefitness.org/education-and-resources/professional/prosource/september-2015/5579/technique-series-how-to-deadlift
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Kettlebell deadlift
+  publisher: NASM
+  youtube: LnIMaf-XOpM
+  url: https://www.nasm.org/resource-center/exercise-library/kettlebell-deadlift
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Straight back on the way down, stand tall at the top without leaning back.
+    pairs:
+    - title: Rounding the back
+      right: Back straight from hips to neck, folding at the hips.
+      why: A rounded back makes you less stable while you lift.
+      fix: Push your hips back, open your chest and brace before you lift. Put the kettlebell on a low step if you cannot reach it yet.
+    - title: Leaning back at the top
+      right: Shoulders, hips and ankles in line when you stand up.
+      why: Pushing the hips too far forward over-arches the lower back and puts more force on it.
+      fix: Stand tall and squeeze your glutes, stopping when your shoulders are right above your hips.
+  vi:
+    hint: Lưng thẳng khi cúi, đứng thẳng khi lên, không ngả ra sau.
+    pairs:
+    - title: Gù lưng
+      right: Lưng thẳng từ hông đến cổ, gập ở hông.
+      why: Lưng cong làm thân kém vững trong lúc nhấc tạ.
+      fix: Đẩy hông ra sau, mở ngực, siết bụng rồi mới nhấc. Đặt tạ trên bậc thấp nếu chưa với tới.
+    - title: Ngả người ra sau
+      right: Vai, hông và cổ chân thẳng hàng khi đứng hết.
+      why: Đẩy hông quá xa ra trước làm lưng dưới bị ưỡn quá mức và chịu thêm lực.
+      fix: Đứng thẳng và siết mông, dừng khi vai nằm ngay trên hông.

@@ -2,7 +2,7 @@ figure: squat
 order: 2
 groups:
   - [chair-squat, squat, wall-sit, sumo-squat, split-squat, deep-squat-hold]
-  - [squat-pulse, cossack-squat, goblet-squat, bulgarian-split-squat, jump-squat, single-leg-chair-squat]
+  - [squat-pulse, cossack-squat, band-squat, goblet-squat, backpack-squat, bulgarian-split-squat, jump-squat, single-leg-chair-squat]
 i18n:
   en:
     title: Squat exercises

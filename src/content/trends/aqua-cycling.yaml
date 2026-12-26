@@ -1,0 +1,28 @@
+kind: outdoor
+coach: true
+figure: pose:cycling
+intensity: moderate
+minutes: 30–45
+equipment: [bike]
+places: [gym]
+exercises: [cycling, seated-knee-extension, squat]
+order: 3
+sources:
+  - { title: "Scoping review: Aquatic cycling, what do we know? (PLoS ONE)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433763/" }
+i18n:
+  en:
+    title: Aqua cycling
+    summary: "Pedal a bike in chest-deep water."
+    lead: "The bike stands on the pool floor and you sit in water up to your chest. Water pushes back on every turn, and it holds up part of your weight."
+    why: "Joints carry less load than on land, and the water keeps you cool. Classes use music, like indoor cycling."
+    sessions: ["Take a beginner class and ask for help with seat height.", "Pedal easily for 20 minutes and drink water, even if you do not notice sweat.", "Add short, faster parts of 30 seconds."]
+    fits: ["You like cycling but want less load on your joints", "You enjoy the pool"]
+    cautions: ["You have a heart condition or an open wound: ask your doctor first", "You need a pool with special bikes, so check for a class near you"]
+  vi:
+    title: Aqua cycling (đạp xe dưới nước)
+    summary: "Đạp xe trong nước ngang ngực."
+    lead: "Xe đặt dưới đáy hồ và bạn ngồi trong nước đến ngang ngực. Nước cản lại mỗi vòng đạp và đỡ một phần trọng lượng cơ thể."
+    why: "Khớp chịu tải ít hơn so với trên cạn và nước giúp bạn mát. Lớp thường có nhạc như lớp đạp xe trong nhà."
+    sessions: ["Tham gia lớp cho người mới và nhờ chỉnh độ cao yên.", "Đạp nhẹ 20 phút và uống nước, dù không thấy mồ hôi.", "Thêm các đoạn nhanh 30 giây."]
+    fits: ["Thích đạp xe nhưng muốn khớp chịu tải ít hơn", "Thích hồ bơi"]
+    cautions: ["Có bệnh tim hoặc vết thương hở: hỏi bác sĩ trước", "Cần hồ bơi có xe chuyên dụng, nên hãy tìm lớp gần bạn"]

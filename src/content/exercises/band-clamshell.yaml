@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [miniband]
+primary: [glutes]
+secondary: [abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 8 each side", intermediate: "3 × 15 each side" }
+order: 153
+i18n:
+  en:
+    title: "Mini band clamshell"
+    summary: "Lie on your side and open your top knee against the band. Small move, strong hips."
+    steps:
+      - "Put the band just above your knees and lie on your side."
+      - "Bend your hips and knees and stack your feet."
+      - "Keep your feet together and lift the top knee."
+      - "Pause for one second, then lower slowly."
+    mistakes:
+      - "Rolling your hips backwards"
+      - "Pulling your feet apart"
+    easier: "Do it without a band"
+    harder: "Hold the top position for three seconds"
+  vi:
+    title: "Mở gối nằm nghiêng với mini band"
+    summary: "Nằm nghiêng và mở gối trên chống lại dây. Động tác nhỏ nhưng tập hông rất tốt."
+    steps:
+      - "Đeo dây ngay trên gối và nằm nghiêng."
+      - "Gập hông và gối, hai bàn chân chồng lên nhau."
+      - "Giữ hai bàn chân chạm nhau và nâng gối trên lên."
+      - "Dừng một giây rồi hạ xuống chậm."
+    mistakes:
+      - "Lật hông ra sau"
+      - "Tách hai bàn chân"
+    easier: "Tập không dây"
+    harder: "Giữ ở vị trí cao nhất ba giây"

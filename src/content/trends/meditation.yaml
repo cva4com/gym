@@ -1,0 +1,27 @@
+kind: traditional
+figure: seated-meditation
+intensity: light
+minutes: 5–20
+equipment: [none]
+places: [home, office, outdoor]
+exercises: [belly-breathing, seated-meditation, body-scan]
+order: 7
+sources:
+  - { title: "NCCIH: Meditation and mindfulness, effectiveness and safety", url: "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety" }
+i18n:
+  en:
+    title: Meditation and deep breathing
+    summary: "Sit still, follow your breath and let thoughts pass."
+    lead: "Meditation trains your attention. You pick one thing to notice, usually your breath, and come back to it each time your mind wanders."
+    why: "It takes five minutes, costs nothing and fits before sleep or between meetings. Wandering off is part of the practice, not a mistake."
+    sessions: ["Three minutes of belly breathing, lying down.", "Five minutes of seated meditation. Count each breath out from one to ten.", "A ten-minute body scan before bed."]
+    fits: ["You want a quiet break in the day", "You find it hard to switch off in the evening"]
+    cautions: ["A small share of people feel more anxious or low when they meditate: stop and talk to a professional if that is you", "It does not replace treatment for anxiety, depression or poor sleep"]
+  vi:
+    title: Thiền và hít thở sâu
+    summary: "Ngồi yên, theo dõi hơi thở và để suy nghĩ trôi qua."
+    lead: "Thiền là tập trung chú ý. Bạn chọn một điều để để ý, thường là hơi thở, và quay lại với nó mỗi khi tâm trí đi xa."
+    why: "Chỉ cần năm phút, không tốn tiền, tập được trước khi ngủ hoặc giữa hai cuộc họp. Tâm trí đi lang thang là một phần của bài tập, không phải lỗi."
+    sessions: ["Ba phút thở bụng, nằm thoải mái.", "Năm phút ngồi thiền. Đếm mỗi lần thở ra từ một đến mười.", "Mười phút quét cơ thể trước khi ngủ."]
+    fits: ["Muốn có một quãng nghỉ yên tĩnh trong ngày", "Buổi tối khó thả lỏng đầu óc"]
+    cautions: ["Một số ít người thấy lo âu hoặc buồn hơn khi thiền: nếu gặp, hãy dừng lại và nói chuyện với người có chuyên môn", "Không thay cho điều trị lo âu, trầm cảm hay mất ngủ"]

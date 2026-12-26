@@ -1,0 +1,56 @@
+reviewed: false
+pairs:
+- id: valgus
+  mistake: 0
+- id: lean
+  mistake: 1
+refs:
+- type: article
+  title: 'Sumo squat: how to and variations'
+  publisher: Healthline
+  url: https://healthline.com/health/fitness-exercise/sumo-squat-exercises
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: Sumo squat exercise guide
+  publisher: MasterClass
+  url: https://www.masterclass.com/articles/sumo-squat-exercise-guide
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Sumo squat
+  publisher: PureGym
+  url: https://www.puregym.com/exercises/legs/quad-exercises/squats/sumo-squat/
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Sumo squat
+  publisher: ACE Conditioning
+  youtube: IuNsvLuCgCA
+  url: https://www.youtube.com/watch?v=IuNsvLuCgCA
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Knees follow your toes, torso stays upright.
+    pairs:
+    - title: Knees falling inward
+      right: Hips, knees and ankles in line, knees pointing over your toes.
+      why: When the knees leave the line of the toes, your weight is no longer evenly spread.
+      fix: Push your knees out on the way down and up. If they still fall in, bring your feet closer or do not go as deep.
+    - title: Leaning far forward
+      right: Torso upright, chest high, hips lowering straight down.
+      why: You fold at the hips instead of sinking between your legs, so it is no longer a true sumo squat.
+      fix: Look straight ahead and keep your chest high. If you hold a weight and it pulls you forward, use a lighter one.
+  vi:
+    hint: Gối hướng theo mũi chân, thân giữ thẳng.
+    pairs:
+    - title: Đầu gối chụm vào trong
+      right: Hông, gối và cổ chân thẳng hàng, gối hướng theo mũi chân.
+      why: Gối lệch khỏi hướng mũi chân thì trọng lượng không còn chia đều.
+      fix: Đẩy hai gối ra ngoài trong lúc hạ xuống và đứng lên. Vẫn chụm thì thu hẹp hai chân hoặc xuống nông hơn.
+    - title: Đổ người về trước
+      right: Thân thẳng, ngực cao, hông hạ thẳng xuống.
+      why: Người gập ở hông thay vì hạ xuống giữa hai chân, nên không còn đúng kiểu squat chân rộng.
+      fix: Mắt nhìn thẳng, giữ ngực cao. Nếu cầm tạ và bị tạ kéo ra trước thì dùng tạ nhẹ hơn.

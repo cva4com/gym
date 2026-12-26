@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [band]
+primary: [hamstrings, glutes]
+secondary: [back, forearms]
+level: beginner
+minutes: 3
+sets: { beginner: "2 × 10", intermediate: "3 × 15" }
+order: 160
+i18n:
+  en:
+    title: "Band deadlift"
+    summary: "Learn to lift with your hips before you use heavier weights."
+    steps:
+      - "Stand on the middle of the band and hold both ends."
+      - "Push your hips back and lean forward with a flat back."
+      - "Keep your knees slightly bent."
+      - "Press your feet down and stand tall."
+    mistakes:
+      - "Rounding your back"
+      - "Bending your knees like in a squat"
+    easier: "Go down only to your knees"
+    harder: "Hold the band shorter"
+  vi:
+    title: "Deadlift với dây"
+    summary: "Tập nâng bằng hông trước khi dùng tạ nặng hơn."
+    steps:
+      - "Giẫm lên giữa dây và cầm hai đầu."
+      - "Đẩy hông ra sau, nghiêng người với lưng phẳng."
+      - "Giữ gối hơi gập."
+      - "Đạp chân xuống sàn và đứng thẳng lên."
+    mistakes:
+      - "Cong lưng"
+      - "Gập gối nhiều như squat"
+    easier: "Chỉ hạ tay đến ngang gối"
+    harder: "Cầm dây ngắn hơn"

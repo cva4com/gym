@@ -1,0 +1,21 @@
+figure: crab-reach
+order: 9
+groups:
+  - [bear-hold, bear-crawl, crab-walk, inchworm]
+  - [crab-reach, lateral-ape-hop, ginga]
+  - [kick-through, three-legged-dog-knee-drive]
+i18n:
+  en:
+    title: Floor flow
+    short: Floor flow
+    lead: Move close to the floor on your hands and feet. Learn each move slowly, then link two or three of them without stopping.
+    facts: [Two square metres of floor]
+    stop: your wrists, shoulders or knees hurt sharply when you put weight on them.
+    groups: [Start here, Learn to link, Harder moves]
+  vi:
+    title: Vận động sàn
+    short: Vận động sàn
+    lead: Di chuyển sát sàn bằng tay và chân. Học chậm từng động tác, rồi nối hai ba động tác liên tục.
+    facts: [Hai mét vuông sàn]
+    stop: cổ tay, vai hoặc gối đau nhói khi dồn trọng lượng lên.
+    groups: [Bắt đầu, Tập nối động tác, Khó hơn]

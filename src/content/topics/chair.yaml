@@ -1,8 +1,8 @@
 figure: chair-squat
 order: 7
 groups:
-  - [chair-squat, chair-thoracic-extension, seated-cat-cow, chair-hip-abduction, bench-dip, step-up, single-leg-chair-squat]
-  - [desk-push-up, desk-lat-stretch, inverted-row]
+  - [chair-squat, chair-thoracic-extension, seated-cat-cow, chair-hip-abduction, bench-dip, step-up, chair-knee-tuck, feet-up-glute-bridge, single-leg-chair-squat]
+  - [desk-push-up, desk-lat-stretch, desk-mountain-climber, inverted-row]
 i18n:
   en:
     title: Exercises with a table or chair

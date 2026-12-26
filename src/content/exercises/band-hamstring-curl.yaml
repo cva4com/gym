@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [band]
+primary: [hamstrings]
+secondary: [calves]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 8 each leg", intermediate: "3 × 15 each leg" }
+order: 162
+i18n:
+  en:
+    title: "Band hamstring curl"
+    summary: "Bend one knee against the band to work the back of your thigh."
+    steps:
+      - "Loop the band around one ankle and stand on the other end."
+      - "Hold the back of a steady chair."
+      - "Keep your knees side by side and pull your heel toward your hips."
+      - "Lower slowly."
+    mistakes:
+      - "Moving your thigh forward"
+      - "Leaning on the chair with all your weight"
+    easier: "Do it without a band"
+    harder: "Pause for two seconds at the top"
+  vi:
+    title: "Gập gối với dây"
+    summary: "Gập từng gối chống lại dây để tập mặt sau đùi."
+    steps:
+      - "Vòng dây vào một cổ chân, chân kia giẫm lên đầu còn lại."
+      - "Vịn lưng một chiếc ghế chắc."
+      - "Giữ hai gối cạnh nhau và kéo gót về phía mông."
+      - "Hạ xuống chậm."
+    mistakes:
+      - "Đưa đùi ra trước"
+      - "Dồn hết sức nặng lên ghế"
+    easier: "Tập không dây"
+    harder: "Dừng hai giây ở vị trí cao nhất"

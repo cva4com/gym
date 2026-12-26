@@ -35,7 +35,7 @@ Lần test gần nhất: chưa test
 | FE-7 | Tạo lịch tập ở nhà, tay không → không có bài thở, không có bài cần mini band hay chùy (AC-8) | ⬜ Chưa test | | |
 | FE-8 | Tạo lịch tập có chọn Mini band → có bài mini band (AC-8) | ⬜ Chưa test | | |
 | FE-9 | Xu hướng: bấm từng nhóm lọc → đúng số cách tập; Bungee và Gyrotonic có nhãn "Tập ở phòng có HLV" (AC-9, AC-10) | ⬜ Chưa test | | |
-| FE-10 | Trang Gyrotonic, Animal Flow, HYROX, Giày bật → có câu không liên kết với thương hiệu và link trang chính thức (AC-10) | ⬜ Chưa test | | |
+| FE-10 | Trang Gyrotonic, Animal Flow, HYROX → có câu không liên kết với thương hiệu và link trang chính thức; trang Giày bật → có câu đó và link bài của BC Medical Journal (AC-10) | ⬜ Chưa test | | |
 | FE-11 | Bản build thường: không mở được trang Trẻ em, Tuổi đang lớn, không thấy trong Thư viện và sơ đồ trang; chạy `npm run dev` thì thấy kèm nhãn bản nháp (AC-11) | ⬜ Chưa test | | |
 | FE-12 | Đọc lại trang Văn phòng, Tuổi đang lớn, Thở → không có câu nói tăng chiều cao, chữa hay hết đau (AC-12) | ⬜ Chưa test | | |
 | FE-13 | Mở vài bài mới mỗi đợt ở cả Nam / Nữ và Cổ điển / Năng lượng → hình đúng động tác, đúng dụng cụ, đúng cơ được tô (AC-1, AC-2) | ⬜ Chưa test | | |

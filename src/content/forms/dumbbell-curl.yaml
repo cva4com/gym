@@ -1,0 +1,50 @@
+reviewed: false
+pairs:
+- id: swing
+  mistake: 0
+- id: elbow
+  mistake: 1
+refs:
+- type: guide
+  title: Barbell bicep curl, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/barbell-bicep-curl
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Biceps curl with dumbbell
+  publisher: Mayo Clinic
+  url: https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/biceps-curl/vid-20084675
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Standing curls
+  publisher: Michigan State University Extension
+  youtube: fXVoRDqr1qc
+  url: https://www.canr.msu.edu/videos/standing-curls
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Torso and upper arms stay still, only the forearms move.
+    pairs:
+    - title: Swinging the body
+      right: Stand tall, abs tight, lift slowly.
+      why: Momentum lifts the weight instead of your biceps, so the biceps work less.
+      fix: Use a lighter weight and lift slowly. If you still lean back, stand with your back against a wall.
+    - title: Elbows moving forward
+      right: Elbows close to your sides throughout.
+      why: When the elbows leave your sides, the exercise no longer focuses on the biceps.
+      fix: Keep your elbows at your ribs and stop when they start to move forward.
+  vi:
+    hint: Thân và cánh tay trên đứng yên, chỉ có cẳng tay di chuyển.
+    pairs:
+    - title: Đung đưa người
+      right: Đứng thẳng, bụng siết, nâng tạ chậm.
+      why: Đà của thân nâng tạ thay cho cơ tay trước, nên cơ này làm việc ít hơn.
+      fix: Dùng tạ nhẹ hơn và nâng chậm. Vẫn ngả ra sau thì đứng tựa lưng vào tường.
+    - title: Khuỷu tay đưa ra trước
+      right: Khuỷu tay ở sát hai bên thân suốt động tác.
+      why: Khuỷu rời khỏi thân thì bài tập không còn tập trung vào cơ tay trước.
+      fix: Giữ khuỷu tay sát sườn, dừng khi khuỷu bắt đầu đi ra trước.

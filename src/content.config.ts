@@ -3,7 +3,7 @@ import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const PLACES = ['home', 'office', 'outdoor', 'gym'] as const;
-const EQUIP = ['none', 'dumbbell', 'kettlebell', 'pullupbar', 'band', 'miniband', 'bench', 'household', 'rope', 'mace', 'ball', 'bike', 'running'] as const;
+const EQUIP = ['none', 'dumbbell', 'kettlebell', 'pullupbar', 'band', 'miniband', 'bench', 'household', 'rope', 'mace', 'ball', 'special', 'bike', 'running'] as const;
 const MUSCLES = ['chest', 'back', 'shoulders', 'triceps', 'biceps', 'forearms', 'abs', 'glutes', 'quads', 'hamstrings', 'calves', 'traps', 'cardio'] as const;
 
 const text = z.object({

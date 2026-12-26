@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [abs, shoulders]
+secondary: [glutes, triceps]
+level: advanced
+minutes: 2
+sets: { beginner: "2 × 4 each side", intermediate: "3 × 8 each side" }
+order: 175
+i18n:
+  en:
+    title: "Kick-through"
+    summary: "From a bear hold, turn your body and kick one leg through."
+    steps:
+      - "Start in a bear hold with your knees just above the floor."
+      - "Lift one hand and the opposite foot."
+      - "Turn on your other foot and kick the leg through to the side."
+      - "Pull the leg back to the bear hold and switch sides."
+    mistakes:
+      - "Dropping your hips to the floor"
+      - "Moving fast before you can do it slowly"
+    easier: "Step the leg through and sit down"
+    harder: "Link both sides without a pause"
+  vi:
+    title: "Xoay hông đá chân"
+    summary: "Từ tư thế gấu, xoay người và đá một chân xuyên qua."
+    steps:
+      - "Bắt đầu ở tư thế gấu, gối ngay trên sàn."
+      - "Nhấc một tay và bàn chân bên đối diện."
+      - "Xoay trên bàn chân còn lại và đá chân sang ngang."
+      - "Thu chân về tư thế gấu rồi đổi bên."
+    mistakes:
+      - "Hạ hông chạm sàn"
+      - "Làm nhanh khi chưa làm chậm được"
+    easier: "Bước chân qua rồi ngồi xuống"
+    harder: "Nối hai bên liên tục không nghỉ"

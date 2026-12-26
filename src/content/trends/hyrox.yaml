@@ -1,0 +1,27 @@
+kind: outdoor
+figure: wall-ball
+intensity: high
+minutes: 60–120
+equipment: [none, ball]
+places: [gym]
+exercises: [wall-ball, burpee-broad-jump, walking-lunge]
+order: 6
+sources:
+  - { title: "HYROX: official race format", url: "https://hyrox.com/the-fitness-race/" }
+i18n:
+  en:
+    title: HYROX
+    summary: "Run 1 km, do a workout station, repeat eight times."
+    lead: "HYROX is an indoor race. You run 1 km eight times, with one station after each run: SkiErg, sled push, sled pull, burpee broad jumps, rowing, farmers carry, sandbag lunges and wall balls. HYROX is a registered brand. Gym A4 is not affiliated with it."
+    why: "The format is the same everywhere, so you can compare your time. Doubles and relay teams make the first race less scary."
+    sessions: ["Run 400 m, then 10 walking lunges on each leg. 3 rounds.", "Run 400 m, then 8 burpee broad jumps. 3 rounds.", "Run 1 km, then 20 wall balls. 2 rounds."]
+    fits: ["You already run and do some strength training", "A race date keeps you motivated"]
+    cautions: ["You are new to exercise or have a heart condition: build a base for a few months and see a doctor first", "Do not train at race pace every session"]
+  vi:
+    title: HYROX
+    summary: "Chạy 1 km, làm một trạm bài tập, lặp lại tám lần."
+    lead: "HYROX là giải thi đấu trong nhà. Bạn chạy 1 km tám lần, sau mỗi lần là một trạm: SkiErg, đẩy xe trượt, kéo xe trượt, burpee bật xa, chèo máy, xách tạ đi bộ, chùng chân vác bao cát và ném bóng lên tường. HYROX là tên thương hiệu. Gym A4 không liên kết với thương hiệu này."
+    why: "Thể thức ở đâu cũng giống nhau nên bạn so được thành tích của mình. Thi đôi hoặc tiếp sức giúp lần đầu bớt đáng sợ."
+    sessions: ["Chạy 400 m rồi bước chùng chân mỗi bên 10 lần. 3 vòng.", "Chạy 400 m rồi burpee bật xa 8 lần. 3 vòng.", "Chạy 1 km rồi ném bóng lên tường 20 lần. 2 vòng."]
+    fits: ["Đã chạy bộ và có tập sức mạnh", "Có ngày thi đấu giúp giữ động lực"]
+    cautions: ["Mới bắt đầu tập hoặc có bệnh tim: tập nền vài tháng và đi khám trước", "Đừng tập với tốc độ thi đấu ở mọi buổi"]

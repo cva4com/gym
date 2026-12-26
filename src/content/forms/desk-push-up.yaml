@@ -1,0 +1,40 @@
+reviewed: false
+pairs:
+- id: sag
+  mistake: 1
+refs:
+- type: guide
+  title: Incline push-up, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/incline-push-up
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Push-up, Exercise Library
+  publisher: ACE
+  url: https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Incline push-up
+  publisher: NASM
+  youtube: 0JUrOH--Kdk
+  url: https://www.nasm.org/resource-center/exercise-library/incline-push-up
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Body straight from head to heels, on a desk that does not move.
+    pairs:
+    - title: Hips sagging
+      right: Body straight from head to heels, abs tight.
+      why: Sagging hips show that your abs are no longer holding your body.
+      fix: Tighten your abs and glutes before you lower your chest. If your hips still sag, use a wall.
+  vi:
+    hint: Thân thẳng từ đầu đến gót chân, bàn phải chắc chắn.
+    pairs:
+    - title: Võng hông
+      right: Thân thẳng từ đầu đến gót chân, bụng siết.
+      why: Hông võng xuống cho thấy bụng không còn giữ thân người.
+      fix: Siết bụng và mông trước khi hạ ngực. Vẫn võng thì chống tay lên tường.

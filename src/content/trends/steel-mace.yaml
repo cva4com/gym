@@ -1,0 +1,27 @@
+kind: jump
+figure: mace-360
+intensity: moderate
+minutes: 15–30
+equipment: [mace]
+places: [home, outdoor, gym]
+exercises: [club-pendulum, mace-360, goblet-squat]
+order: 4
+sources:
+  - { title: "Military.com: What is steel mace training", url: "https://www.military.com/military-fitness/what-steel-mace-training-how-stone-age-weapon-evolved-fitness-equipment" }
+i18n:
+  en:
+    title: Steel mace and clubbell
+    summary: "Swing a long mace or a short club with control."
+    lead: "A mace is a long handle with a ball at one end. A clubbell is a short, thick club. The weight sits far from your hands, so a light one already feels heavy."
+    why: "Swinging trains your shoulders, grip and trunk in directions that dumbbells rarely use. Learning a clean circle is satisfying."
+    sessions: ["Practise the circle with a broomstick, 5 each way.", "Club pendulum, 8 on each arm, 2 rounds.", "Mace 360 with a light mace, 4 each way, 3 rounds."]
+    fits: ["You already lift and want something new", "You enjoy learning a skill"]
+    cautions: ["Your shoulder, elbow or lower back hurts: skip the swings", "Start with about 4 to 5 kg, clear two metres around you and never swing near other people"]
+  vi:
+    title: Steel mace và Clubbell (chùy tập lực)
+    summary: "Xoay chùy dài hoặc chùy ngắn có kiểm soát."
+    lead: "Steel mace là cán dài có quả cầu ở một đầu. Clubbell là chùy ngắn và dày. Trọng lượng nằm xa bàn tay nên chùy nhẹ cũng cho cảm giác nặng."
+    why: "Động tác xoay tập vai, lực nắm và thân người theo những hướng mà tạ đơn ít chạm tới. Xoay được một vòng gọn gàng rất thích."
+    sessions: ["Tập vòng xoay với cán chổi, mỗi chiều 5 lần.", "Đung đưa chùy ngắn, mỗi tay 8 lần, 2 vòng.", "Xoay chùy sau đầu với chùy nhẹ, mỗi chiều 4 lần, 3 vòng."]
+    fits: ["Đã tập tạ và muốn đổi mới", "Thích học kỹ năng"]
+    cautions: ["Đau vai, khuỷu tay hoặc lưng dưới: bỏ các bài xoay", "Bắt đầu với khoảng 4 đến 5 kg, dọn trống hai mét xung quanh và không xoay gần người khác"]

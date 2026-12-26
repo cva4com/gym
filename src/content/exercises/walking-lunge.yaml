@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [hamstrings, calves]
+level: intermediate
+minutes: 3
+sets: { beginner: "2 × 8 each leg", intermediate: "3 × 15 each leg" }
+order: 181
+i18n:
+  en:
+    title: "Walking lunge"
+    summary: "Lunge forward, step through and keep going."
+    steps:
+      - "Stand tall with your hands on your hips."
+      - "Take a long step forward and lower your back knee toward the floor."
+      - "Push through your front foot and bring your back leg forward."
+      - "Step straight into the next lunge."
+    mistakes:
+      - "Front knee falling inward"
+      - "Very short steps"
+    easier: "Lunge in place while holding a chair"
+    harder: "Carry a weight in each hand"
+  vi:
+    title: "Bước chùng chân"
+    summary: "Chùng chân ra trước, bước qua rồi tiếp tục."
+    steps:
+      - "Đứng thẳng, hai tay chống hông."
+      - "Bước dài ra trước và hạ gối sau gần chạm sàn."
+      - "Đạp bàn chân trước, đưa chân sau lên."
+      - "Bước tiếp ngay vào lần chùng chân sau."
+    mistakes:
+      - "Gối trước đổ vào trong"
+      - "Bước quá ngắn"
+    easier: "Chùng chân tại chỗ, tay vịn ghế"
+    harder: "Mỗi tay cầm một quả tạ"

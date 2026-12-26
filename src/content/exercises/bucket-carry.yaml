@@ -1,0 +1,35 @@
+places: [home, outdoor]
+equipment: [household]
+primary: [forearms, abs]
+secondary: [shoulders, glutes]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 20 s", intermediate: "4 × 45 s" }
+order: 166
+i18n:
+  en:
+    title: "Bucket carry"
+    summary: "Walk with a bucket of water in each hand. Simple, useful strength."
+    steps:
+      - "Fill two buckets with strong handles about one third full."
+      - "Squat down, grip the handles and stand up with a flat back."
+      - "Walk tall with short steps."
+      - "Squat to put the buckets down."
+    mistakes:
+      - "Leaning to one side"
+      - "Spilling water where you walk"
+    easier: "Use less water"
+    harder: "Add water or carry one bucket at a time"
+  vi:
+    title: "Xách xô nước đi bộ"
+    summary: "Đi bộ với mỗi tay một xô nước, sức mạnh đơn giản mà hữu ích hằng ngày."
+    steps:
+      - "Đổ nước khoảng một phần ba vào hai xô có quai chắc."
+      - "Ngồi xuống, nắm quai và đứng lên với lưng phẳng."
+      - "Đi thẳng người, bước ngắn."
+      - "Ngồi xuống để đặt xô."
+    mistakes:
+      - "Nghiêng người sang một bên"
+      - "Làm đổ nước ra lối đi"
+    easier: "Đổ ít nước hơn"
+    harder: "Thêm nước hoặc xách từng xô một"

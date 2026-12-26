@@ -1,0 +1,50 @@
+reviewed: false
+pairs:
+- id: squatty
+  mistake: 1
+- id: round
+  mistake: 2
+refs:
+- type: article
+  title: The two-handed kettlebell swing
+  publisher: ACE
+  url: https://www.acefitness.org/continuing-education/certified/january-2025/8788/the-ace-do-it-better-series-the-two-handed-kettlebell-swing/
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Kettlebell deadlift, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/kettlebell-deadlift
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Two-handed kettlebell swing
+  publisher: ACE
+  youtube: 8GpQ66AAKU0
+  url: https://www.acefitness.org/continuing-education/certified/january-2025/8788/the-ace-do-it-better-series-the-two-handed-kettlebell-swing/
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Hips travel back, then snap forward, with a straight back throughout.
+    pairs:
+    - title: Squatting instead of hinging
+      right: Hips go back, knees slightly bent, shins close to vertical.
+      why: A swing moves forward and back. Squatting makes the muscles at the back of your hips and thighs work less effectively.
+      fix: Think of pushing your hips back rather than lowering your body. Practise the hip hinge without a weight first.
+    - title: Rounding the back
+      right: Back long and straight from hips to neck.
+      why: A rounded back makes you less stable while the weight is moving.
+      fix: Open your chest and brace before the weight swings back. If you still round, go lighter or practise the kettlebell deadlift first.
+  vi:
+    hint: Hông đẩy ra sau rồi bật ra trước, lưng luôn thẳng.
+    pairs:
+    - title: Ngồi xổm thay vì gập hông
+      right: Hông đẩy ra sau, gối chỉ hơi gập, cẳng chân gần thẳng đứng.
+      why: Vung tạ là chuyển động ra trước và ra sau. Ngồi xổm làm nhóm cơ phía sau hông và đùi làm việc kém hiệu quả hơn.
+      fix: Nghĩ đến việc đẩy mông ra sau thay vì hạ người xuống. Tập gập hông không tạ trước.
+    - title: Gù lưng
+      right: Lưng dài và thẳng từ hông đến cổ.
+      why: Lưng cong làm thân kém vững khi tạ đang chuyển động.
+      fix: Mở ngực, siết bụng trước khi tạ đi ra sau. Vẫn gù thì dùng tạ nhẹ hơn hoặc tập nhấc tạ ấm từ sàn trước.

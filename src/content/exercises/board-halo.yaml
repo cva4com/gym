@@ -1,0 +1,35 @@
+places: [home]
+equipment: [household]
+primary: [shoulders]
+secondary: [triceps, abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 5 each side", intermediate: "3 × 8 each side" }
+order: 170
+i18n:
+  en:
+    title: "Cutting board halo"
+    summary: "Move a board in a slow circle around your head to loosen your shoulders."
+    steps:
+      - "Hold a light board by its sides in front of your face."
+      - "Move it slowly around one side of your head."
+      - "Pass behind your head and come back on the other side."
+      - "Keep your ribs down and change direction each round."
+    mistakes:
+      - "Moving your head instead of the board"
+      - "Arching your lower back"
+    easier: "Make the circle higher and wider"
+    harder: "Use a heavier board"
+  vi:
+    title: "Xoay thớt quanh đầu"
+    summary: "Đưa thớt thành vòng tròn chậm quanh đầu để vai linh hoạt hơn."
+    steps:
+      - "Cầm hai cạnh một chiếc thớt nhẹ ở trước mặt."
+      - "Đưa thớt chậm qua một bên đầu."
+      - "Vòng ra sau đầu rồi trở về ở bên kia."
+      - "Giữ sườn hạ xuống, mỗi vòng đổi chiều."
+    mistakes:
+      - "Đưa đầu tránh thớt thay vì xoay thớt"
+      - "Ưỡn lưng dưới"
+    easier: "Xoay vòng cao và rộng hơn"
+    harder: "Dùng thớt nặng hơn"

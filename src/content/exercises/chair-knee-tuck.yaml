@@ -1,0 +1,35 @@
+places: [home, office]
+equipment: [bench]
+primary: [abs]
+secondary: [quads]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 8", intermediate: "3 × 15" }
+order: 163
+i18n:
+  en:
+    title: "Seated knee tuck"
+    summary: "A core exercise you can do between two emails."
+    steps:
+      - "Sit near the front edge of a steady chair without wheels and hold the sides."
+      - "Lean back a little with a straight back."
+      - "Lift both feet and pull your knees to your chest."
+      - "Stretch your legs out without touching the floor."
+    mistakes:
+      - "Rounding your back all the way"
+      - "Holding your breath"
+    easier: "Lift one knee at a time"
+    harder: "Pause for two seconds with your knees in"
+  vi:
+    title: "Ngồi ghế co gối"
+    summary: "Bài tập bụng làm được giữa hai lần trả lời email."
+    steps:
+      - "Ngồi gần mép trước của ghế chắc, không có bánh xe, hai tay giữ mép ghế."
+      - "Hơi ngả người ra sau, lưng thẳng."
+      - "Nhấc hai chân và kéo gối về ngực."
+      - "Duỗi chân ra mà không chạm sàn."
+    mistakes:
+      - "Cong hẳn lưng"
+      - "Nín thở"
+    easier: "Nâng từng gối một"
+    harder: "Dừng hai giây khi gối ở gần ngực"

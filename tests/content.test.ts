@@ -16,8 +16,9 @@ const figureOk = (fig: string) => fig.startsWith('pose:')
   ? ['m', 'f'].every((s) => existsSync(`public/illustrations/poses/${fig.slice(5)}-${s}.webp`)) : exercises.has(fig);
 
 describe('xu hướng (AC-17)', () => {
-  it('có cả truyền thống và hiện đại, mỗi nhóm 6 cách tập', () => {
-    for (const k of ['traditional', 'modern']) expect(trends.filter(([, x]) => x.kind === k)).toHaveLength(6);
+  it('đủ 5 nhóm cách tập', () => {
+    const count = Object.fromEntries(['traditional', 'modern', 'control', 'jump', 'outdoor'].map((k) => [k, trends.filter(([, x]) => x.kind === k).length]));
+    expect(count).toEqual({ traditional: 7, modern: 6, control: 4, jump: 4, outdoor: 6 });
   });
   it.each(trends)('%s: hình, bài tập, chương trình có thật; en và vi khớp nhau', (_, x) => {
     expect(figureOk(x.figure)).toBe(true);

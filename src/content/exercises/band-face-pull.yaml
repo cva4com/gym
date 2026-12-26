@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [band]
+primary: [back, shoulders]
+secondary: [biceps]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 10", intermediate: "3 × 15" }
+order: 161
+i18n:
+  en:
+    title: "Band face pull"
+    summary: "Pull the band toward your face to work the back of your shoulders."
+    steps:
+      - "Fix the band at face height to something that cannot move, and test it with a firm pull."
+      - "Hold both ends and step back until the band is tight."
+      - "Pull toward your face with your elbows high and wide."
+      - "Squeeze your shoulder blades, then return slowly."
+    mistakes:
+      - "Leaning back to pull"
+      - "Shrugging your shoulders"
+    easier: "Stand closer to the anchor"
+    harder: "Hold for two seconds near your face"
+  vi:
+    title: "Kéo dây về mặt"
+    summary: "Kéo dây về phía mặt để tập phần sau vai và lưng trên."
+    steps:
+      - "Buộc dây ngang mặt vào vật cố định, kéo thử thật mạnh trước khi tập."
+      - "Cầm hai đầu và lùi lại đến khi dây căng."
+      - "Kéo về phía mặt, khuỷu tay cao và mở rộng."
+      - "Siết hai bả vai rồi thả về chậm."
+    mistakes:
+      - "Ngả người ra sau để kéo"
+      - "Rụt vai lên"
+    easier: "Đứng gần chỗ buộc hơn"
+    harder: "Giữ hai giây khi tay ở gần mặt"

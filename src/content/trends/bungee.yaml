@@ -1,0 +1,28 @@
+kind: jump
+coach: true
+figure: pose:bungee
+intensity: moderate
+minutes: 45–60
+equipment: [special]
+places: [gym]
+exercises: [jumping-jack, superman, squat]
+order: 1
+sources:
+  - { title: "Bungee fitness: what it is and safety tips (Yahoo Life)", url: "https://www.yahoo.com/lifestyle/bungee-fitness-benefit-183500772.html" }
+i18n:
+  en:
+    title: Bungee fitness
+    summary: "Jump, lunge and dance in a harness on an elastic cord."
+    lead: "You wear a harness clipped to a bungee cord on the ceiling. The cord catches part of your weight on the way down and pulls against you when you move away."
+    why: "It is a cardio class that feels like flying, with music and a group. Most people laugh through the first lesson."
+    sessions: ["Call the studio first and ask about weight limits and trainer experience.", "Let the trainer fit your harness and choose your cord.", "Learn to squat and lean before you jump."]
+    fits: ["You like dance classes", "You want cardio that does not feel like running"]
+    cautions: ["You have a heart condition, high blood pressure, dizziness, recent surgery or you are pregnant: ask your doctor first", "The harness can press on your hips and thighs. Never copy this at home"]
+  vi:
+    title: Bungee fitness
+    summary: "Nhảy, chùng chân và múa trong đai nối với dây đàn hồi."
+    lead: "Bạn đeo đai móc vào dây đàn hồi trên trần. Dây đỡ một phần trọng lượng khi bạn hạ xuống và kéo ngược lại khi bạn di chuyển ra xa."
+    why: "Đây là lớp tập tim mạch có cảm giác như bay, có nhạc và bạn tập cùng. Buổi đầu thường rất nhiều tiếng cười."
+    sessions: ["Gọi trước để hỏi giới hạn cân nặng và kinh nghiệm của huấn luyện viên.", "Để huấn luyện viên chỉnh đai và chọn dây cho bạn.", "Học squat và nghiêng người trước khi bật nhảy."]
+    fits: ["Thích lớp nhảy", "Muốn tập tim mạch mà không giống chạy bộ"]
+    cautions: ["Bệnh tim, huyết áp cao, hay chóng mặt, mới phẫu thuật hoặc đang mang thai: hỏi bác sĩ trước", "Đai có thể ép vào hông và đùi. Không tự làm theo ở nhà"]

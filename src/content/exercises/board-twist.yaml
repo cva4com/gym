@@ -1,0 +1,35 @@
+places: [home]
+equipment: [household]
+primary: [abs]
+secondary: [shoulders]
+level: intermediate
+minutes: 2
+sets: { beginner: "2 × 8 each side", intermediate: "3 × 15 each side" }
+order: 171
+i18n:
+  en:
+    title: "Seated board twist"
+    summary: "Sit, lean back and turn from side to side with a board in your hands."
+    steps:
+      - "Sit with your knees bent and your heels on the floor."
+      - "Hold the board in front of your chest and lean back a little."
+      - "Turn your chest to one side."
+      - "Come back through the middle and turn to the other side."
+    mistakes:
+      - "Moving only your arms"
+      - "Rounding your back"
+    easier: "Do it without a board"
+    harder: "Lift your heels off the floor"
+  vi:
+    title: "Ngồi xoay người cầm thớt"
+    summary: "Ngồi ngả người và xoay sang hai bên với chiếc thớt trên tay."
+    steps:
+      - "Ngồi gập gối, gót chân trên sàn."
+      - "Cầm thớt trước ngực và hơi ngả người ra sau."
+      - "Xoay ngực sang một bên."
+      - "Trở về giữa rồi xoay sang bên kia."
+    mistakes:
+      - "Chỉ đưa tay mà không xoay người"
+      - "Cong lưng"
+    easier: "Tập không cầm thớt"
+    harder: "Nhấc gót chân khỏi sàn"

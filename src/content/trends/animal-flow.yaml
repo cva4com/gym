@@ -1,0 +1,27 @@
+kind: control
+figure: crab-reach
+intensity: moderate
+minutes: 15–45
+equipment: [none]
+places: [home, outdoor, gym]
+exercises: [bear-crawl, crab-reach, kick-through]
+order: 1
+sources:
+  - { title: "Animal Flow: official FAQ", url: "https://animalflow.com/faqs/" }
+i18n:
+  en:
+    title: Animal Flow
+    summary: "Move like an animal on hands and feet, then link the moves."
+    lead: "Animal Flow is a ground-based system created by Mike Fitch. It mixes animal walks with ideas from breakdancing, gymnastics and hand balancing. Animal Flow is a registered brand. Gym A4 is not affiliated with it."
+    why: "You train strength, mobility and coordination together, and learning a new link keeps it interesting. All you need is some floor."
+    sessions: ["Bear hold and bear crawl, 5 short rounds.", "Add crab reach, 5 on each side, slowly.", "Link bear crawl, crab reach and bear crawl without stopping."]
+    fits: ["You are bored with counting reps", "You want to move better on the floor"]
+    cautions: ["Your wrists or shoulders hurt: warm them up first and keep sessions short", "You want to learn the full system: take a class with a certified instructor"]
+  vi:
+    title: Animal Flow
+    summary: "Di chuyển như con vật bằng tay và chân, rồi nối các động tác."
+    lead: "Animal Flow là hệ thống vận động sát sàn do Mike Fitch tạo ra, kết hợp dáng đi của động vật với breakdance, thể dục dụng cụ và giữ thăng bằng trên tay. Animal Flow là tên thương hiệu. Gym A4 không liên kết với thương hiệu này."
+    why: "Bạn tập cùng lúc sức mạnh, độ linh hoạt và phối hợp. Học thêm một cách nối mới giúp buổi tập luôn thú vị. Chỉ cần một khoảng sàn."
+    sessions: ["Gấu giữ gối và gấu bò, 5 lượt ngắn.", "Thêm cua vươn tay, mỗi bên 5 lần, làm chậm.", "Nối gấu bò, cua vươn tay rồi gấu bò, không dừng."]
+    fits: ["Chán việc đếm số lần", "Muốn di chuyển linh hoạt hơn trên sàn"]
+    cautions: ["Đau cổ tay hoặc vai: khởi động kỹ và tập ngắn", "Muốn học trọn hệ thống: nên học lớp có huấn luyện viên được cấp chứng nhận"]

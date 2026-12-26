@@ -1,0 +1,21 @@
+places: [home]
+equipment: [household]
+level: beginner
+minutes: 20
+rest: 45
+figure: bucket-carry
+order: 14
+sessions:
+  a: [march-in-place, bucket-deadlift, board-overhead-press, bucket-row, board-twist]
+  b: [march-in-place, backpack-squat, bucket-carry, board-halo, push-up, plank]
+weeks:
+  - days: [0, 2, 4]
+    plan: [a, b, a]
+    sets: { march-in-place: "1 × 90 s", bucket-deadlift: "2 × 8", board-overhead-press: "2 × 10", bucket-row: "2 × 8 each side", board-twist: "2 × 8 each side", backpack-squat: "2 × 8", bucket-carry: "3 × 20 s", board-halo: "2 × 5 each side", push-up: "2 × 6", plank: "2 × 20 s" }
+  - plan: [b, a, b]
+  - plan: [a, b, a]
+    sets: { bucket-deadlift: "3 × 10", board-overhead-press: "2 × 15", bucket-row: "2 × 12 each side", board-twist: "2 × 12 each side", backpack-squat: "3 × 10", bucket-carry: "3 × 30 s", board-halo: "2 × 8 each side", push-up: "2 × 10", plank: "2 × 30 s" }
+  - plan: [b, a, b]
+i18n:
+  en: { title: 20 minutes with home items, summary: "A bucket, a cutting board and a backpack are all the weights you need, three days a week." }
+  vi: { title: Đồ trong nhà 20 phút, summary: "Xô nước, thớt và balo thay cho tạ, 3 ngày mỗi tuần." }

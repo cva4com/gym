@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [miniband]
+primary: [glutes]
+secondary: [hamstrings, abs]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 10", intermediate: "3 × 15" }
+order: 154
+i18n:
+  en:
+    title: "Mini band glute bridge"
+    summary: "A glute bridge with a band above your knees, so your hips work in two directions."
+    steps:
+      - "Put the band just above your knees. Lie on your back with your knees bent."
+      - "Press your knees out gently so the band is tight."
+      - "Push through your heels and lift your hips."
+      - "Squeeze for one second and lower slowly."
+    mistakes:
+      - "Letting your knees come together"
+      - "Arching your lower back"
+    easier: "Use a lighter band"
+    harder: "Open your knees once at the top of each rep"
+  vi:
+    title: "Cầu mông với mini band"
+    summary: "Cầu mông có dây trên gối, giúp hông làm việc theo hai hướng."
+    steps:
+      - "Đeo dây ngay trên gối. Nằm ngửa, gập gối."
+      - "Đẩy nhẹ gối ra ngoài để dây căng."
+      - "Đạp gót chân và nâng hông lên."
+      - "Siết mông một giây rồi hạ xuống chậm."
+    mistakes:
+      - "Để hai gối chụm lại"
+      - "Ưỡn lưng dưới"
+    easier: "Dùng dây nhẹ hơn"
+    harder: "Mở gối thêm một lần ở vị trí cao nhất"

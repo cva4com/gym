@@ -1,0 +1,35 @@
+places: [outdoor, gym]
+equipment: [none]
+primary: [cardio, quads]
+secondary: [chest, glutes, shoulders]
+level: advanced
+minutes: 3
+sets: { beginner: "3 × 4", intermediate: "4 × 8" }
+order: 182
+i18n:
+  en:
+    title: "Burpee broad jump"
+    summary: "A burpee that ends with a jump forward."
+    steps:
+      - "Start in a plank on a surface that is not slippery."
+      - "Jump or step your feet toward your hands."
+      - "Swing your arms and jump forward."
+      - "Land softly with bent knees, put your hands down and go again."
+    mistakes:
+      - "Landing with stiff knees"
+      - "Letting your hips sag in the plank"
+    easier: "Step instead of jumping"
+    harder: "Add a push-up in the plank"
+  vi:
+    title: "Burpee bật xa"
+    summary: "Burpee kết thúc bằng một cú bật ra trước."
+    steps:
+      - "Bắt đầu ở tư thế plank trên mặt sàn không trơn."
+      - "Nhảy hoặc bước chân về gần tay."
+      - "Vung tay và bật ra trước."
+      - "Tiếp đất nhẹ với gối gập, đặt tay xuống và làm tiếp."
+    mistakes:
+      - "Tiếp đất với gối cứng"
+      - "Võng hông khi ở tư thế plank"
+    easier: "Bước thay vì nhảy"
+    harder: "Thêm một lần hít đất ở tư thế plank"

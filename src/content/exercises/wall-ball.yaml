@@ -1,0 +1,35 @@
+places: [gym]
+equipment: [ball]
+primary: [quads, shoulders]
+secondary: [glutes, triceps, cardio]
+level: intermediate
+minutes: 3
+sets: { beginner: "3 × 8", intermediate: "4 × 15" }
+order: 183
+i18n:
+  en:
+    title: "Wall ball"
+    summary: "Squat, stand and throw a ball at a target on the wall."
+    steps:
+      - "Stand about one arm’s length from the wall with the ball at your chest."
+      - "Squat down with your chest up."
+      - "Stand up fast and throw the ball at the target."
+      - "Catch it in front of you and go into the next squat."
+    mistakes:
+      - "Throwing with your arms only"
+      - "Catching with straight arms"
+    easier: "Use a lighter ball or a lower target"
+    harder: "Use a heavier ball"
+  vi:
+    title: "Squat ném bóng lên tường"
+    summary: "Squat, đứng lên và ném bóng vào đích trên tường."
+    steps:
+      - "Đứng cách tường khoảng một cánh tay, giữ bóng trước ngực."
+      - "Squat xuống, ngực giữ cao."
+      - "Đứng lên nhanh và ném bóng vào đích."
+      - "Bắt bóng trước mặt rồi squat tiếp."
+    mistakes:
+      - "Chỉ ném bằng tay"
+      - "Bắt bóng với tay thẳng"
+    easier: "Dùng bóng nhẹ hơn hoặc đích thấp hơn"
+    harder: "Dùng bóng nặng hơn"

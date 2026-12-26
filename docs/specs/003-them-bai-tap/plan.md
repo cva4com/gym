@@ -31,8 +31,8 @@ Cách tính: 16 hoặc 25 khung cho bài động, 1 khung cho bài tĩnh, nhân 
 | 1b | 7 bài Squat | 25 phút | 2026-12-25 16:12 | 2026-12-25 16:39 | ✅ Hoàn thành |
 | 2 | Văn phòng, thở và thiền (18 bài), chia 3 lượt | 75 phút | 2026-12-25 16:39 | 2026-12-25 17:21 | ✅ Hoàn thành |
 | 3 | Yoga, trẻ em, tuổi đang lớn (20 bài), chia 3 lượt | 75 phút | 2026-12-25 17:21 | 2026-12-25 18:00 | ✅ Hoàn thành |
-| 4 | Dây kháng lực, bàn ghế, đồ trong nhà (21 bài), chia 5 lượt | 130 phút | 2026-12-25 18:00 | | 🔄 Đang làm |
-| 5 | Vận động sàn, chùy, ngoài trời, HYROX (11 bài), 15 cách tập, chia 3 lượt | 75 phút | | | ⬜ Chưa làm |
+| 4 | Dây kháng lực, bàn ghế, đồ trong nhà (21 bài), chia 5 lượt | 130 phút | 2026-12-25 18:00 | 2026-12-25 18:59 | ✅ Hoàn thành |
+| 5 | Vận động sàn, chùy, ngoài trời, HYROX (11 bài), 15 cách tập, chia 3 lượt | 75 phút | 2026-12-25 18:59 | 2026-12-25 19:26 | ✅ Hoàn thành |
 
 ### Trang chủ đề
 | Chủ đề | Bài mới | Bài đã có, dùng lại | Tổng | Hiện trên web |
@@ -192,7 +192,7 @@ Khu chủ đề ở Thư viện chỉ hiện chủ đề đã có từ 3 bài tr
 | `flow-arts` | Flow arts (poi, gậy, vòng) | Ngoài trời và thi đấu | Tư thế mới: xoay poi | Ở nhà, công viên |
 | `hyrox` | HYROX | Ngoài trời và thi đấu | Bài `wall-ball` | Phòng tập, giải đấu |
 
-Gyrotonic, Animal Flow, HYROX và Kangoo Jumps là tên thương hiệu: chỉ dùng tên để giới thiệu, không dùng logo hay ảnh của họ, có câu "Gym A4 không liên kết với thương hiệu này" và link tới trang chính thức.
+Gyrotonic, Animal Flow, HYROX và Kangoo Jumps là tên thương hiệu: chỉ dùng tên để giới thiệu, không dùng logo hay ảnh của họ, có câu "Gym A4 không liên kết với thương hiệu này" và link tới trang chính thức. Riêng Kangoo Jumps: ngày 2026-12-25 kangoojumps.ch đã thành trang mẹo cá cược và kangoojumps.com có chèn quảng cáo cờ bạc, nên trang Giày bật dẫn bài của BC Medical Journal thay cho trang hãng.
 
 ## Tổng quan phân công Model
 | Model | Số việc | Công sức (điểm) | Tỷ lệ công sức |
@@ -281,31 +281,31 @@ Gyrotonic, Animal Flow, HYROX và Kangoo Jumps là tên thương hiệu: chỉ d
 - **Lý do cần Opus:** như T6, thêm dụng cụ mới
 - **Mô tả:** dựng thêm mini band, xô nước, thớt, balo; dây phải bám tay chân trong cả động tác.
 - **Tiêu chí hoàn thành:** như T6.
-- **Trạng thái:** 🔄 Đang làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T15. Đợt 4: nội dung, render, chép `[SONNET]`
 - **AC:** AC-1, AC-2, AC-13 · **Công sức:** 5 · **Phụ thuộc:** T14
 - **Mô tả:** viết en + vi, render (khoảng 2,0 giờ máy), 2 chương trình Mini band và Đồ trong nhà, chép. Ghi rõ: đổ ít nước trước, xô phải có quai chắc, bàn ghế không có bánh xe.
 - **Tiêu chí hoàn thành:** như T7.
-- **Trạng thái:** 🔄 Đang làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T16. Đợt 5: tư thế 3D cho 11 bài và 8 tư thế Xu hướng `[OPUS]`
 - **AC:** AC-2, AC-9 · **Công sức:** 5 · **Phụ thuộc:** T14
 - **Lý do cần Opus:** như T6, thêm dụng cụ mới
 - **Mô tả:** dựng chùy, bóng, dây slackline, võng, giày bật, bạt nhảy, ván, poi ở mức đơn giản.
 - **Tiêu chí hoàn thành:** như T6.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 #### T17. Đợt 5: nội dung bài tập và 15 trang Xu hướng `[OPUS]`
 - **AC:** AC-1, AC-2, AC-9, AC-10, AC-12 · **Công sức:** 5 · **Phụ thuộc:** T5, T16
 - **Lý do cần Opus:** nghiên cứu nhiều nguồn, bộ môn có rủi ro chấn thương
 - **Mô tả:** tra nguồn chính thức cho từng bộ môn, viết en + vi, render (khoảng 0,8 giờ máy), chép.
 - **Tiêu chí hoàn thành:** mỗi trang có nguồn và cảnh báo.
-- **Trạng thái:** ⬜ Chưa làm
+- **Trạng thái:** ✅ Hoàn thành
 
 ### Phần Kiểm tra
 #### T18. Kiểm tra trên trình duyệt sau mỗi đợt `[SONNET]`
 - **AC:** AC-1 → AC-14 · **Công sức:** 3 · **Phụ thuộc:** T7, T9, T10, T12, T13, T15, T17
 - **Mô tả:** build, chạy test, xem ở 1280, 390 và 360px; so mã băm sau khi chép.
 - **Tiêu chí hoàn thành:** test đạt, không tràn chữ.
-- **Trạng thái:** 🔄 Đang làm
+- **Trạng thái:** ✅ Hoàn thành
 
 ## Câu cần người chuyên môn duyệt (đợt 3)
 Ba trang dưới đây đang ẩn trên web. Xem bằng `npm run dev`. Duyệt xong trang nào thì thêm dòng `reviewed: true` vào file của trang đó.

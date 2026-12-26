@@ -1,0 +1,46 @@
+reviewed: false
+pairs:
+- id: pike
+  mistake: 0
+refs:
+- type: article
+  title: 'Mountain climbers: how to do them right'
+  publisher: CBC Life
+  url: https://amp.cbc.ca/life/wellness/why-you-need-mountain-climbers-in-your-life-and-how-to-do-them-right-1.4036035
+  lang: en
+  seen: '2026-12-25'
+- type: article
+  title: How to do mountain climbers
+  publisher: TODAY
+  url: https://www.today.com/health/diet-fitness/mountain-climbers-exercise-rcna25346
+  lang: en
+  seen: '2026-12-25'
+- type: guide
+  title: Mountain climbers
+  publisher: ACE
+  url: https://www.acefitness.org/resources/everyone/exercise-library/258/mountain-climbers/
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: 'Exercises with an athletic trainer: mountain climbers with sliders'
+  publisher: Children's Hospital Colorado
+  youtube: Ck_hRt6HMC8
+  url: https://www.youtube.com/watch?v=Ck_hRt6HMC8
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+i18n:
+  en:
+    hint: Hold your body like a high plank while your knees drive in.
+    pairs:
+    - title: Hips too high
+      right: Shoulders, hips and back heel in one line.
+      why: High hips take the work away from your abs, so the exercise does less for you.
+      fix: Lower your hips to the line between shoulders and heel and keep your abs tight. If you cannot hold it, slow down and step one foot at a time.
+  vi:
+    hint: Giữ thân như plank thẳng tay trong lúc kéo gối.
+    pairs:
+    - title: Đẩy hông lên cao
+      right: Vai, hông và gót chân sau thẳng hàng.
+      why: Hông nhô cao làm bụng bớt làm việc, bài tập kém hiệu quả.
+      fix: Hạ hông về ngang vai và gót, giữ bụng siết. Không giữ được thì làm chậm lại, bước từng chân.

@@ -1,0 +1,50 @@
+reviewed: false
+pairs:
+- id: sag
+  mistake: 0
+- id: flare
+  mistake: 1
+refs:
+- type: guide
+  title: Push-up, Exercise Library
+  publisher: NASM
+  url: https://www.nasm.org/resource-center/exercise-library/push-up
+  lang: en
+  seen: '2026-12-25'
+- type: video
+  title: Push-up
+  publisher: NASM
+  youtube: WDIpL0pjun0
+  url: https://www.nasm.org/resource-center/exercise-library/push-up
+  lang: en
+  seen: '2026-12-25'
+  watched: false
+- type: guide
+  title: Push-up, Exercise Library
+  publisher: ACE
+  url: https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/
+  lang: en
+  seen: '2026-12-25'
+i18n:
+  en:
+    hint: Keep your body straight like a board, elbows moderately close.
+    pairs:
+    - title: Hips sagging
+      right: Body straight from head to heels, hips neither sagging nor piking up.
+      why: Sagging hips show that your abs are no longer holding your body.
+      fix: Tighten your abs and glutes before you go down. If it is too hard, put your hands on a table or wall.
+    - title: Elbows flared out
+      right: Elbows angled back, about 45 degrees from your body.
+      why: NASM advises against it because elbows that open too wide put more stress on the shoulders. ACE lets the elbows open in the standard version, but also says keeping them close may be easier on the shoulders.
+      fix: Place your hands a little closer and point your elbows back as you go down.
+  vi:
+    hint: Giữ thân thẳng như tấm ván, khuỷu tay khép vừa phải.
+    pairs:
+    - title: Võng hông
+      right: Thân thẳng từ đầu đến gót chân, không võng hông cũng không chổng mông.
+      why: Hông võng xuống cho thấy bụng không còn giữ thân người.
+      fix: Siết bụng và mông trước khi hạ người. Quá nặng thì chống tay lên bàn hoặc tường.
+    - title: Khuỷu tay bẻ ngang
+      right: Khuỷu tay chếch ra sau, cách thân khoảng 45 độ.
+      why: NASM khuyên khép khuỷu vì mở quá rộng làm vai chịu thêm áp lực. ACE vẫn cho mở khuỷu ở kiểu thường, nhưng cũng nói khép khuỷu có thể nhẹ vai hơn.
+      fix: Đặt tay gần thân hơn một chút, hướng khuỷu ra sau khi hạ người.

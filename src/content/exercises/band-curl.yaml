@@ -1,0 +1,35 @@
+places: [home, office, outdoor, gym]
+equipment: [band]
+primary: [biceps]
+secondary: [forearms]
+level: beginner
+minutes: 2
+sets: { beginner: "2 × 10", intermediate: "3 × 15" }
+order: 159
+i18n:
+  en:
+    title: "Band curl"
+    summary: "Biceps curls that fit in a drawer."
+    steps:
+      - "Stand on the middle of the band and hold both ends."
+      - "Keep your elbows next to your ribs."
+      - "Curl your hands to your shoulders."
+      - "Lower slowly until your arms are straight."
+    mistakes:
+      - "Swinging your body"
+      - "Elbows moving forward"
+    easier: "Stand on the band with one foot"
+    harder: "Take three seconds to lower"
+  vi:
+    title: "Cuốn tay với dây"
+    summary: "Bài tập bắp tay trước chỉ cần một sợi dây cất gọn trong ngăn kéo."
+    steps:
+      - "Giẫm lên giữa dây và cầm hai đầu."
+      - "Giữ khuỷu tay sát sườn."
+      - "Cuốn hai tay lên vai."
+      - "Hạ chậm đến khi tay thẳng."
+    mistakes:
+      - "Lắc người lấy đà"
+      - "Khuỷu tay đưa ra trước"
+    easier: "Chỉ giẫm dây bằng một chân"
+    harder: "Hạ xuống trong ba giây"

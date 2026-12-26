@@ -1,0 +1,27 @@
+kind: outdoor
+figure: ginga
+intensity: moderate-high
+minutes: 30–90
+equipment: [none]
+places: [home, outdoor, gym]
+exercises: [ginga, lateral-ape-hop, side-lunge]
+order: 4
+sources:
+  - { title: "UNESCO: Capoeira circle", url: "https://ich.unesco.org/en/RL/capoeira-in-brazil-00892" }
+i18n:
+  en:
+    title: Capoeira
+    summary: "A Brazilian mix of fight, dance and music."
+    lead: "Capoeira was shaped by Afro-Brazilian communities. Two people play in a circle while others sing, clap and make music. UNESCO listed the capoeira circle as cultural heritage in 2014."
+    why: "You get rhythm, agility and a community. The base step, ginga, is easy to start at home."
+    sessions: ["Ginga with music, 5 rounds of 30 seconds.", "Ginga with a low squat between steps.", "Visit a beginner class and watch a circle."]
+    fits: ["You love music and movement", "You want to learn with a group"]
+    cautions: ["Your knees, wrists or shoulders hurt: stay with the base step", "Learn kicks and acrobatics only with a teacher"]
+  vi:
+    title: Capoeira
+    summary: "Sự kết hợp giữa võ, múa và âm nhạc của Brazil."
+    lead: "Capoeira hình thành từ cộng đồng người Brazil gốc Phi. Hai người chơi trong vòng tròn, những người khác hát, vỗ tay và chơi nhạc. UNESCO ghi danh vòng tròn capoeira là di sản văn hóa năm 2014."
+    why: "Bạn có nhịp điệu, sự nhanh nhẹn và một cộng đồng. Bước nền ginga rất dễ bắt đầu ở nhà."
+    sessions: ["Ginga theo nhạc, 5 lượt 30 giây.", "Ginga thêm ngồi xổm thấp giữa các bước.", "Đến một lớp cho người mới và xem vòng tròn capoeira."]
+    fits: ["Yêu âm nhạc và chuyển động", "Muốn học cùng nhóm"]
+    cautions: ["Đau gối, cổ tay hoặc vai: chỉ tập bước nền", "Chỉ học đòn đá và nhào lộn khi có thầy hướng dẫn"]

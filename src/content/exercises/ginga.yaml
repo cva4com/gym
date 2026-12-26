@@ -1,0 +1,35 @@
+places: [home, outdoor, gym]
+equipment: [none]
+primary: [quads, glutes]
+secondary: [calves, cardio, abs]
+level: beginner
+minutes: 3
+sets: { beginner: "3 × 20 s", intermediate: "3 × 60 s" }
+order: 177
+i18n:
+  en:
+    title: "Ginga"
+    summary: "The swinging base step of Capoeira. Put some music on."
+    steps:
+      - "Stand with your feet wide and your knees bent."
+      - "Step one foot back and bring the arm on that side in front of your face."
+      - "Step back to the wide stance."
+      - "Step the other foot back and switch arms. Keep a steady rhythm."
+    mistakes:
+      - "Standing up between steps"
+      - "Stepping back in a straight line behind you with stiff legs"
+    easier: "Do the steps without your arms"
+    harder: "Go lower and add rhythm"
+  vi:
+    title: "Ginga (bước nền Capoeira)"
+    summary: "Bước đung đưa cơ bản của Capoeira. Bật nhạc lên nhé."
+    steps:
+      - "Đứng hai chân rộng, gập gối."
+      - "Bước một chân ra sau, đưa tay cùng bên lên trước mặt."
+      - "Trở về thế đứng rộng."
+      - "Bước chân kia ra sau và đổi tay. Giữ nhịp đều."
+    mistakes:
+      - "Đứng thẳng lên giữa các bước"
+      - "Chân cứng khi bước ra sau"
+    easier: "Chỉ tập bước chân, chưa dùng tay"
+    harder: "Hạ người thấp hơn và theo nhịp nhanh hơn"
